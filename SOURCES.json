@@ -1,0 +1,1237 @@
+[
+ {
+  "id": "additional_lights",
+  "version": "3.1.4",
+  "file": "additional_lights.hmod",
+  "tag": "additional_lights-3.1.4",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/additional_lights-3.1.4/additional_lights.hmod",
+  "source_used": "https://github.com/AdLf0208/additional_lights/releases/download/additional_lights-0.1.0/additional_lights.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/additional_lights",
+  "source_tag": "additional_lights-0.1.0",
+  "size": 262863,
+  "sha256": "9fc4f2f9e2a259d475202749c269673301da13a9d2ff0cec6346947becaacb83",
+  "license": "MIT",
+  "authors": [
+   "mgen256",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/additional_lights"
+ },
+ {
+  "id": "arsenal",
+  "version": "0.2.1",
+  "file": "arsenal-0.2.1.hmod",
+  "tag": "arsenal-0.2.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/arsenal-0.2.1/arsenal-0.2.1.hmod",
+  "source_used": "https://github.com/stwbzy/horizon-arsenal/releases/download/v0.2.1/arsenal.hmod",
+  "source_kind": "release",
+  "source_repo": "stwbzy/horizon-arsenal",
+  "source_tag": "v0.2.1",
+  "size": 29102,
+  "sha256": "ea778a1ef0c33dd74398a83c4ee49e02a08705a4e49a41f4a7bc10f400f98555",
+  "license": "MIT",
+  "authors": [
+   "stwby"
+  ],
+  "project_source": "https://github.com/stwbzy/horizon-arsenal"
+ },
+ {
+  "id": "betterdeserttemples",
+  "version": "0.2.0",
+  "file": "betterdeserttemples.hmod",
+  "tag": "betterdeserttemples-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterdeserttemples-0.2.0/betterdeserttemples.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_desert_temples/releases/download/betterdeserttemples-0.2.0/betterdeserttemples.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_desert_temples",
+  "source_tag": "betterdeserttemples-0.2.0",
+  "size": 653542,
+  "sha256": "7cdc7c265425a404c06014a6a495a32854e10acfb1d58b49615ac541b5c4dd31",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_desert_temples"
+ },
+ {
+  "id": "betterendisland",
+  "version": "0.2.0",
+  "file": "betterendisland.hmod",
+  "tag": "betterendisland-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterendisland-0.2.0/betterendisland.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_end_island/releases/download/betterendisland-0.2.0/betterendisland.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_end_island",
+  "source_tag": "betterendisland-0.2.0",
+  "size": 216203,
+  "sha256": "93c7105f41889c4a392ea9ec0b035a484e46cb5fa3f736c7409f21cba315cdcf",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "YUNGNICKYOUNG",
+   "Acarii",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_end_island"
+ },
+ {
+  "id": "betterfortresses",
+  "version": "0.2.0",
+  "file": "betterfortresses.hmod",
+  "tag": "betterfortresses-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterfortresses-0.2.0/betterfortresses.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_nether_fortresses/releases/download/betterfortresses-0.2.0/betterfortresses.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_nether_fortresses",
+  "source_tag": "betterfortresses-0.2.0",
+  "size": 427611,
+  "sha256": "d03c879a0c22cecd858570c7cf8992bd8c38f0b6a5cdfc55cc6fcbfb7c67778e",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "YUNGNICKYOUNG",
+   "Acarii",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_nether_fortresses"
+ },
+ {
+  "id": "betterjungletemples",
+  "version": "0.2.0",
+  "file": "betterjungletemples.hmod",
+  "tag": "betterjungletemples-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterjungletemples-0.2.0/betterjungletemples.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_jungle_temples/releases/download/betterjungletemples-0.2.0/betterjungletemples.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_jungle_temples",
+  "source_tag": "betterjungletemples-0.2.0",
+  "size": 632013,
+  "sha256": "74394afa0ebd90f1b24d017ec427dfd744fc8c23da83b33ea3f5c283e9729615",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_jungle_temples"
+ },
+ {
+  "id": "betteroceanmonuments",
+  "version": "0.2.0",
+  "file": "betteroceanmonuments.hmod",
+  "tag": "betteroceanmonuments-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betteroceanmonuments-0.2.0/betteroceanmonuments.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_ocean_monuments/releases/download/betteroceanmonuments-0.2.0/betteroceanmonuments.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_ocean_monuments",
+  "source_tag": "betteroceanmonuments-0.2.0",
+  "size": 882626,
+  "sha256": "7d96c43b53c11e687c018ab4114748708b90544e9d7a877106ea16d51555c52a",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_ocean_monuments"
+ },
+ {
+  "id": "betterstrongholds",
+  "version": "0.2.0",
+  "file": "betterstrongholds.hmod",
+  "tag": "betterstrongholds-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterstrongholds-0.2.0/betterstrongholds.hmod",
+  "source_used": "https://github.com/AdLf0208/betterstrongholds/releases/download/betterstrongholds-0.2.0/betterstrongholds.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/betterstrongholds",
+  "source_tag": "betterstrongholds-0.2.0",
+  "size": 271035,
+  "sha256": "af46f8648342f25380cfe0739a819e15f8a768dc31e3e1c5c7b02797fc214022",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "YUNGNICKYOUNG",
+   "Acarii",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/betterstrongholds"
+ },
+ {
+  "id": "betterwitchhuts",
+  "version": "0.2.0",
+  "file": "betterwitchhuts.hmod",
+  "tag": "betterwitchhuts-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/betterwitchhuts-0.2.0/betterwitchhuts.hmod",
+  "source_used": "https://github.com/AdLf0208/yungs_better_witch_huts/releases/download/betterwitchhuts-0.2.0/betterwitchhuts.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/yungs_better_witch_huts",
+  "source_tag": "betterwitchhuts-0.2.0",
+  "size": 36403,
+  "sha256": "a3e8391ddc8ccc87a122256e0b10e86751e396dca8829783a16858bc9fda9a87",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "YUNGNICKYOUNG",
+   "Acarii",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/yungs_better_witch_huts"
+ },
+ {
+  "id": "cratedelight",
+  "version": "26.07.01-horizon.3",
+  "file": "cratedelight.hmod",
+  "tag": "cratedelight-26.07.01-horizon.3",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/cratedelight-26.07.01-horizon.3/cratedelight.hmod",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/cratedelight-v26.07.01-horizon.3/cratedelight.hmod",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "cratedelight-v26.07.01-horizon.3",
+  "size": 194718,
+  "sha256": "77f2fd261c1dc23378a7f80c6e8fe3f5b43a99b751f8c2b07c22850f44fda8a8",
+  "license": "MIT",
+  "authors": [
+   "lavoide",
+   "Axperty"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/cratedelight"
+ },
+ {
+  "id": "daybreak",
+  "version": "0.4.0",
+  "file": "daybreak-0.4.0.hshader",
+  "tag": "daybreak-0.4.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/daybreak-0.4.0/daybreak-0.4.0.hshader",
+  "source_used": "https://github.com/hildlabs/horizon-shaders/releases/download/v0.4.0/daybreak-0.4.0.hshader",
+  "source_kind": "release",
+  "source_repo": "hildlabs/horizon-shaders",
+  "source_tag": "v0.4.0",
+  "size": 271467,
+  "sha256": "f73cbd7a460afb353d08ff84e2141c36138d9fb7a5e5356b07c6da57c356c8ab",
+  "license": "MIT",
+  "authors": [
+   "hildlabs"
+  ],
+  "project_source": "https://github.com/hildlabs/horizon-shaders"
+ },
+ {
+  "id": "emojiful_twemoji",
+  "version": "0.1.1",
+  "file": "emojiful_twemoji-0.1.1.zip",
+  "tag": "emojiful_twemoji-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/emojiful_twemoji-0.1.1/emojiful_twemoji-0.1.1.zip",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/emojiful-v0.1.1/emojiful_twemoji-0.1.1.zip",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "emojiful-v0.1.1",
+  "size": 2590777,
+  "sha256": "3352ee13d1f07122bca40252c62cf52de04d4c30c74b13518c32321c90dd5faf",
+  "license": "CC-BY-4.0",
+  "authors": [
+   "lavoide",
+   "HorizonStudio"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/emojiful"
+ },
+ {
+  "id": "ender_undertow",
+  "version": "0.1.1",
+  "file": "ender-undertow-0.1.1.zip",
+  "tag": "ender_undertow-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/ender_undertow-0.1.1/ender-undertow-0.1.1.zip",
+  "source_used": "https://github.com/Fnux8890/ender-undertow/releases/download/v0.1.1/ender-undertow-0.1.1.zip",
+  "source_kind": "release",
+  "source_repo": "Fnux8890/ender-undertow",
+  "source_tag": "v0.1.1",
+  "size": 11584,
+  "sha256": "f985e8a12fed1d527883796eab213d4b397d4d752180ed0f12a868cc6b08e8c7",
+  "license": "MIT",
+  "authors": [
+   "Fnux8890"
+  ],
+  "project_source": "https://github.com/Fnux8890/ender-undertow"
+ },
+ {
+  "id": "ender_undertow",
+  "version": "0.2.0-beta.1",
+  "file": "ender-undertow-horizon-data-26.3-beta.1.zip",
+  "tag": "ender_undertow-0.2.0-beta.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/ender_undertow-0.2.0-beta.1/ender-undertow-horizon-data-26.3-beta.1.zip",
+  "source_used": "https://github.com/Fnux8890/ender-undertow/releases/download/horizon-26.3-beta.2/ender-undertow-horizon-data-26.3-beta.2.zip",
+  "source_kind": "release",
+  "source_repo": "Fnux8890/ender-undertow",
+  "source_tag": "horizon-26.3-beta.2",
+  "size": 91178,
+  "sha256": "b4cc7c793a72ef9b47972e24889c91bb10aa3cf5586f43f5e6f2ba826aff0276",
+  "license": "MIT",
+  "authors": [
+   "Fnux8890"
+  ],
+  "project_source": "https://github.com/Fnux8890/ender-undertow"
+ },
+ {
+  "id": "ender_undertow_focus",
+  "version": "0.1.1",
+  "file": "ender_undertow_focus.hshader",
+  "tag": "ender_undertow_focus-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/ender_undertow_focus-0.1.1/ender_undertow_focus.hshader",
+  "source_used": "https://github.com/Fnux8890/ender-undertow/releases/download/horizon-26.3-beta.2/ender_undertow_focus.hshader",
+  "source_kind": "release",
+  "source_repo": "Fnux8890/ender-undertow",
+  "source_tag": "horizon-26.3-beta.2",
+  "size": 1617,
+  "sha256": "a222505a3d39ceca10e8aee107e40c60196afa6cceab6cf8bdbcbf4ecb200024",
+  "license": "MIT",
+  "authors": [
+   "Fnux8890"
+  ],
+  "project_source": "https://github.com/Fnux8890/ender-undertow/tree/2c5491918c87dcce0e9e8ae3527d238beb14da5f"
+ },
+ {
+  "id": "ender_undertow_resources",
+  "version": "0.1.0-beta.2",
+  "file": "ender-undertow-horizon-resources-26.3-beta.2.zip",
+  "tag": "ender_undertow_resources-0.1.0-beta.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/ender_undertow_resources-0.1.0-beta.2/ender-undertow-horizon-resources-26.3-beta.2.zip",
+  "source_used": "https://github.com/Fnux8890/ender-undertow/releases/download/horizon-26.3-beta.2/ender-undertow-horizon-resources-26.3-beta.2.zip",
+  "source_kind": "release",
+  "source_repo": "Fnux8890/ender-undertow",
+  "source_tag": "horizon-26.3-beta.2",
+  "size": 49410,
+  "sha256": "52e7a4ef0f6a14eba05dd8956112c63e61e1170338f407bf0cebbf61b39d06b5",
+  "license": "MIT",
+  "authors": [
+   "Fnux8890"
+  ],
+  "project_source": "https://github.com/Fnux8890/ender-undertow/tree/2c5491918c87dcce0e9e8ae3527d238beb14da5f"
+ },
+ {
+  "id": "ends_delight",
+  "version": "2.5-horizon.4",
+  "file": "ends_delight.hmod",
+  "tag": "ends_delight-2.5-horizon.4",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/ends_delight-2.5-horizon.4/ends_delight.hmod",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/ends_delight-v2.5-horizon.4/ends_delight.hmod",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "ends_delight-v2.5-horizon.4",
+  "size": 210208,
+  "sha256": "f5b2d292107a6c161d6d49ebe2cb3942b99275b882d3917915a269b01e505c25",
+  "license": "MIT",
+  "authors": [
+   "lavoide",
+   "FoggyHillside"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/ends_delight"
+ },
+ {
+  "id": "factory_blocks",
+  "version": "1.4.2",
+  "file": "factory_blocks.hmod",
+  "tag": "factory_blocks-1.4.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/factory_blocks-1.4.2/factory_blocks.hmod",
+  "source_used": "https://github.com/AdLf0208/factory_blocks_forge_fabric_neoforge/releases/download/factory_blocks-0.1.0/factory_blocks.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/factory_blocks",
+  "source_tag": "factory_blocks-0.1.0",
+  "size": 776638,
+  "sha256": "520ad2ca64d2d4a0711a56f538074be64ab9a19337dae018bfee625e8672e43b",
+  "license": "MIT",
+  "authors": [
+   "slaincow",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/factory_blocks"
+ },
+ {
+  "id": "fluxxy_pvp",
+  "version": "1.0.0",
+  "file": "fluxxy_pvp-1.0.0.hmod",
+  "tag": "fluxxy_pvp-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/fluxxy_pvp-1.0.0/fluxxy_pvp-1.0.0.hmod",
+  "source_used": "https://github.com/fluxxy33/fluxxy-pvp-pack/releases/download/1.0.0/fluxxy_pvp-1.0.0.hmod",
+  "source_kind": "release",
+  "source_repo": "fluxxy33/fluxxy-pvp-pack",
+  "source_tag": "1.0.0",
+  "size": 2901013,
+  "sha256": "437aa0fccaf9d39f56d7c3bfaa0b5dd98af56735e9de5a9cbe0848507b77d61c",
+  "license": "MIT",
+  "authors": [
+   "fluxxy33"
+  ],
+  "project_source": "https://github.com/fluxxy33/fluxxy-pvp-pack"
+ },
+ {
+  "id": "fluxxy_pvp",
+  "version": "1.0.1",
+  "file": "fluxxy_pvp-1.0.1.hmod",
+  "tag": "fluxxy_pvp-1.0.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/fluxxy_pvp-1.0.1/fluxxy_pvp-1.0.1.hmod",
+  "source_used": "https://github.com/fluxxy33/fluxxy-pvp-pack/releases/download/1.0.1/fluxxy_pvp-1.0.1.hmod",
+  "source_kind": "release",
+  "source_repo": "fluxxy33/fluxxy-pvp-pack",
+  "source_tag": "1.0.1",
+  "size": 2901491,
+  "sha256": "0c765746ebdfc8737495861af2ea93c4e15cc0c7b3df4049f2fa7047b47bab1b",
+  "license": "MIT",
+  "authors": [
+   "fluxxy33"
+  ],
+  "project_source": "https://github.com/fluxxy33/fluxxy-pvp-pack"
+ },
+ {
+  "id": "founders_journal",
+  "version": "1.1.2-beta.1",
+  "file": "founders_journal-1.1.2-beta.1.zip",
+  "tag": "founders_journal-1.1.2-beta.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/founders_journal-1.1.2-beta.1/founders_journal-1.1.2-beta.1.zip",
+  "source_used": "https://github.com/Fnux8890/chapterloom/releases/download/v1.1.2-beta.1/founders_journal-1.1.2-beta.1.zip",
+  "source_kind": "release",
+  "source_repo": "Fnux8890/chapterloom",
+  "source_tag": "v1.1.2-beta.1",
+  "size": 7224,
+  "sha256": "e869b78fc0bfd0dec0b17bad5c228b9034a48c19b0abf15de68b2580702205b5",
+  "license": "MIT",
+  "authors": [
+   "Fnux8890"
+  ],
+  "project_source": "https://github.com/Fnux8890/chapterloom/tree/v1.1.2-beta.1"
+ },
+ {
+  "id": "galaxy_sky",
+  "version": "1.0.0",
+  "file": "galaxy_sky-1.0.0.hshader",
+  "tag": "galaxy_sky-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/galaxy_sky-1.0.0/galaxy_sky-1.0.0.hshader",
+  "source_used": "https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.0.0/galaxy_sky-1.0.0.hshader",
+  "source_kind": "release",
+  "source_repo": "HippedPainter68/hippeds-galaxie-shader",
+  "source_tag": "v1.0.0",
+  "size": 2872830,
+  "sha256": "0ae1c1a858e63710af198bdbb981f749e3e0401c3ca1b9456ae71bc58f21db28",
+  "license": "CC-BY-NC-SA-4.0",
+  "authors": [
+   "HippedPainter68"
+  ],
+  "project_source": "https://github.com/HippedPainter68/hippeds-galaxie-shader"
+ },
+ {
+  "id": "galaxy_sky",
+  "version": "1.1.0",
+  "file": "galaxy_sky-1.1.0.hshader",
+  "tag": "galaxy_sky-1.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/galaxy_sky-1.1.0/galaxy_sky-1.1.0.hshader",
+  "source_used": "https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.1.0/galaxy_sky-1.1.0.hshader",
+  "source_kind": "release",
+  "source_repo": "HippedPainter68/hippeds-galaxie-shader",
+  "source_tag": "v1.1.0",
+  "size": 2873712,
+  "sha256": "2ef6c01f0bc508aba4aec90b81b43efe25c94451ed644dbb18407ac9dc97f084",
+  "license": "CC-BY-NC-SA-4.0",
+  "authors": [
+   "HippedPainter68"
+  ],
+  "project_source": "https://github.com/HippedPainter68/hippeds-galaxie-shader"
+ },
+ {
+  "id": "gleaming_ores",
+  "version": "1.0.0",
+  "file": "gleaming_ores-1.0.0.zip",
+  "tag": "gleaming_ores-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/gleaming_ores-1.0.0/gleaming_ores-1.0.0.zip",
+  "source_used": "https://github.com/selfmonoraque5/gleaming-ores/releases/download/v1.0.0/gleaming_ores-1.0.0.zip",
+  "source_kind": "release",
+  "source_repo": "selfmonoraque5/gleaming-ores",
+  "source_tag": "v1.0.0",
+  "size": 60224,
+  "sha256": "22674c39067cbe136c947640765c5514c75433b00abf39bd466f056926abe517",
+  "license": "MIT",
+  "authors": [
+   "selfmonoraque5"
+  ],
+  "project_source": "https://github.com/selfmonoraque5/gleaming-ores"
+ },
+ {
+  "id": "gravestone",
+  "version": "1.0.0",
+  "file": "gravestone-1.0.0.hmod",
+  "tag": "gravestone-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/gravestone-1.0.0/gravestone-1.0.0.hmod",
+  "source_used": "https://raw.githubusercontent.com/wareal-nah/gravestone-horizon/cfc44f447ba4fb137193e676faf40c1fd18acbee/gravestone.hmod",
+  "source_kind": "raw",
+  "source_repo": "",
+  "source_tag": "",
+  "size": 8018,
+  "sha256": "2695c4885fedfe252271229cc33e771720c44b3c9b5f9230cb10b0b20e9da78f",
+  "license": "MIT",
+  "authors": [
+   "wareal-nah",
+   "PneumonoIsNotAvailable"
+  ],
+  "project_source": "https://github.com/wareal-nah/gravestone-horizon#english"
+ },
+ {
+  "id": "guard_villagers",
+  "version": "0.8.0",
+  "file": "guard_villagers-0.8.0.hmod",
+  "tag": "guard_villagers-0.8.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/guard_villagers-0.8.0/guard_villagers-0.8.0.hmod",
+  "source_used": "https://github.com/CGR-Labs/guard-villagers/releases/download/v0.8.0-hmod/guard_villagers-0.8.0.hmod",
+  "source_kind": "release",
+  "source_repo": "CGRLabs/guard-villagers",
+  "source_tag": "v0.8.0-hmod",
+  "size": 2671202,
+  "sha256": "733c371035aa40b148abdaace7c5979b9e3f2314c4aab67e4b3e3545cc1922f7",
+  "license": "MIT",
+  "authors": [
+   "CGRLabs"
+  ],
+  "project_source": "https://github.com/CGRLabs/guard-villagers/tree/v0.8.0-hmod/hmod"
+ },
+ {
+  "id": "jade_horizon",
+  "version": "0.1.1",
+  "file": "jade_horizon-0.1.1.hmod",
+  "tag": "jade_horizon-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/jade_horizon-0.1.1/jade_horizon-0.1.1.hmod",
+  "source_used": "https://github.com/Pierddev/jade-horizon/releases/download/v0.1.1/jade_horizon-0.1.1.hmod",
+  "source_kind": "release",
+  "source_repo": "Pierddev/jade-horizon",
+  "source_tag": "v0.1.1",
+  "size": 2940602,
+  "sha256": "5a5add34467793053d0e59d12e3d3da7efa422f46d99512983213192609a4aa5",
+  "license": "CC-BY-NC-SA-4.0",
+  "authors": [
+   "Pierddev"
+  ],
+  "project_source": "https://github.com/Pierddev/jade-horizon"
+ },
+ {
+  "id": "karak_house",
+  "version": "0.2.0",
+  "file": "karak_house-0.2.0.hmod",
+  "tag": "karak_house-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/karak_house-0.2.0/karak_house-0.2.0.hmod",
+  "source_used": "https://github.com/Kian-hdr/karak-tea-minecraft/releases/download/v0.2.0/Karak_Tea_0.2.0.hmod",
+  "source_kind": "release",
+  "source_repo": "Kian-hdr/karak-tea-minecraft",
+  "source_tag": "v0.2.0",
+  "size": 104846,
+  "sha256": "ea0db324ecfab441994811829cd3cd544b522576438a2f597a9f956b71f57b64",
+  "license": "MIT",
+  "authors": [
+   "Kian Konrad"
+  ],
+  "project_source": "https://github.com/Kian-hdr/karak-tea-minecraft"
+ },
+ {
+  "id": "kotost_gems",
+  "version": "0.2.0",
+  "file": "kotost_gems-0.2.0.hmod",
+  "tag": "kotost_gems-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/kotost_gems-0.2.0/kotost_gems-0.2.0.hmod",
+  "source_used": "https://github.com/Leks2000/kotost-skilltree/releases/download/v0.2.0/kotost_gems-0.2.0.hmod",
+  "source_kind": "release",
+  "source_repo": "Leks2000/kotost-skilltree",
+  "source_tag": "v0.2.0",
+  "size": 60790,
+  "sha256": "e3aad2eebf6d82ffdd367e28db1f76f56d3c5339bf019175a12893d1fd11412c",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "Kotost Games"
+  ],
+  "project_source": "https://github.com/Leks2000/kotost-skilltree"
+ },
+ {
+  "id": "kotost_mage_items",
+  "version": "0.6.2",
+  "file": "kotost_mage_items-0.6.2.hmod",
+  "tag": "kotost_mage_items-0.6.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/kotost_mage_items-0.6.2/kotost_mage_items-0.6.2.hmod",
+  "source_used": "https://raw.githubusercontent.com/Leks2000/kotost-mage/2a4e5327acec0fba74df5d85b29cb70f6c1cddab/catalog/kotost_mage_items-0.6.2.hmod",
+  "source_kind": "raw",
+  "source_repo": "",
+  "source_tag": "",
+  "size": 8749,
+  "sha256": "30ac207a97283ec84af6cc49dc4e5494c183aad2e568e1568560a535e8f121ce",
+  "license": "MIT",
+  "authors": [
+   "Kotost Games"
+  ],
+  "project_source": "https://github.com/Leks2000/kotost-mage"
+ },
+ {
+  "id": "kotost_skins",
+  "version": "1.0.1",
+  "file": "kotost_skins-1.0.1.zip",
+  "tag": "kotost_skins-1.0.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/kotost_skins-1.0.1/kotost_skins-1.0.1.zip",
+  "source_used": "https://raw.githubusercontent.com/Leks2000/kotost-skins/fce711cf5e24289f0ca0bbda4d58a01afc4fe04b/catalog/kotost_skins-1.0.1.zip",
+  "source_kind": "raw",
+  "source_repo": "",
+  "source_tag": "",
+  "size": 4032,
+  "sha256": "d9bcd1492086775ead572d171958339c944a8021a42882fc2ad7a212d8559e85",
+  "license": "MIT",
+  "authors": [
+   "Kotost Games"
+  ],
+  "project_source": "https://github.com/Leks2000/kotost-skins"
+ },
+ {
+  "id": "lumina",
+  "version": "1.1.0",
+  "file": "lumina-1.1.0.hshader",
+  "tag": "lumina-1.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/lumina-1.1.0/lumina-1.1.0.hshader",
+  "source_used": "https://github.com/cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust/releases/download/v1.1.0/lumina-1.1.0.hshader",
+  "source_kind": "release",
+  "source_repo": "cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust",
+  "source_tag": "v1.1.0",
+  "size": 43217,
+  "sha256": "bfcdf31a12913bc97b0440391a7f37774a2467e7c7b4b3f2efad9f5a04e02837",
+  "license": "GPL-3.0",
+  "authors": [
+   "cosmo-jar"
+  ],
+  "project_source": "https://github.com/cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust"
+ },
+ {
+  "id": "mcwfences",
+  "version": "1.0.1",
+  "file": "mcwfences-1.0.1.hmod",
+  "tag": "mcwfences-1.0.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/mcwfences-1.0.1/mcwfences-1.0.1.hmod",
+  "source_used": "https://github.com/unnamed0631/mcwfences/releases/download/v1.0.1/mcwfences.hmod",
+  "source_kind": "release",
+  "source_repo": "unnamed0631/mcwfences",
+  "source_tag": "v1.0.1",
+  "size": 515365,
+  "sha256": "2613024a492f3a566eedd94c5218876271ded4506871e97a5f4474cf7932ee4b",
+  "license": "MIT",
+  "authors": [
+   "Sketch Macaw",
+   "Peachy Macaw",
+   "unnamed0631"
+  ],
+  "project_source": "https://github.com/unnamed0631/mcwfences"
+ },
+ {
+  "id": "mcwtrpdoors",
+  "version": "1.1.5",
+  "file": "mcwtrpdoors.hmod",
+  "tag": "mcwtrpdoors-1.1.5",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/mcwtrpdoors-1.1.5/mcwtrpdoors.hmod",
+  "source_used": "https://github.com/AdLf0208/macaws_trapdoors/releases/download/mcwtrpdoors-0.1.0/mcwtrpdoors.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/mcwtrpdoors",
+  "source_tag": "mcwtrpdoors-0.1.0",
+  "size": 605483,
+  "sha256": "c75926e47c2649be36cc86880ac3e09a40035b5134ae96dfb4403be3c2d95905",
+  "license": "MIT",
+  "authors": [
+   "Sketch Macaw",
+   "Peachy Macaw",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/mcwtrpdoors"
+ },
+ {
+  "id": "menu_panorama",
+  "version": "1.0.0",
+  "file": "menu_panorama-1.0.0.zip",
+  "tag": "menu_panorama-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/menu_panorama-1.0.0/menu_panorama-1.0.0.zip",
+  "source_used": "https://github.com/form1t/menu-panorama/releases/download/v1.0.0/menu-panorama-1.0.0.zip",
+  "source_kind": "release",
+  "source_repo": "form1t/menu-panorama",
+  "source_tag": "v1.0.0",
+  "size": 467828,
+  "sha256": "e0403b003e6c93dec683037202cebb47880025cfe21e2d8fc7818321ee362401",
+  "license": "MIT",
+  "authors": [
+   "form1t"
+  ],
+  "project_source": "https://github.com/form1t/menu-panorama"
+ },
+ {
+  "id": "montarc",
+  "version": "1.7.1",
+  "file": "montarc-1.7.1.hshader",
+  "tag": "montarc-1.7.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/montarc-1.7.1/montarc-1.7.1.hshader",
+  "source_used": "https://github.com/Muurrcc/montarc/releases/download/v1.7.1/montarc-1.7.1.hshader",
+  "source_kind": "release",
+  "source_repo": "Muurrcc/montarc",
+  "source_tag": "v1.7.1",
+  "size": 26409,
+  "sha256": "16c3260987a2ef5794924b6de4ba3c51b9df4f968d130b52f2a7b64cb30f8518",
+  "license": "MIT",
+  "authors": [
+   "Muurrcc"
+  ],
+  "project_source": "https://github.com/Muurrcc/montarc"
+ },
+ {
+  "id": "nethersdelight",
+  "version": "4.1.1-horizon.3",
+  "file": "nethersdelight.hmod",
+  "tag": "nethersdelight-4.1.1-horizon.3",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/nethersdelight-4.1.1-horizon.3/nethersdelight.hmod",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/nethersdelight-v4.1.1-horizon.3/nethersdelight.hmod",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "nethersdelight-v4.1.1-horizon.3",
+  "size": 226461,
+  "sha256": "f5ba156e9031572108ed9d2d8fb5f36ce66761558e4d3d49090cd0ca935425fe",
+  "license": "LGPL-2.1-only",
+  "authors": [
+   "lavoide",
+   "RaymondBlaze",
+   "Umpaz",
+   "SoyTutta",
+   "Sammy"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/nethersdelight"
+ },
+ {
+  "id": "netherstarrecipe",
+  "version": "1.0.0",
+  "file": "netherstarrecipe-1.0.0.hmod",
+  "tag": "netherstarrecipe-1.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/netherstarrecipe-1.0.0/netherstarrecipe-1.0.0.hmod",
+  "source_used": "https://github.com/MyaJP/Nether-Star-Crafting-Horizon/releases/download/v1.0.0/netherstarrecipe.hmod",
+  "source_kind": "release",
+  "source_repo": "MyaJP/Nether-Star-Crafting-Horizon",
+  "source_tag": "v1.0.0",
+  "size": 2726,
+  "sha256": "8ce5770dc39156b64f872938e810e6cc037b8d711a82374eaf4e228adda9b266",
+  "license": "MIT",
+  "authors": [
+   "Mya"
+  ],
+  "project_source": "https://github.com/MyaJP/Nether-Star-Crafting-Horizon"
+ },
+ {
+  "id": "oceansdelight",
+  "version": "1.0.2-horizon.3",
+  "file": "oceansdelight.hmod",
+  "tag": "oceansdelight-1.0.2-horizon.3",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/oceansdelight-1.0.2-horizon.3/oceansdelight.hmod",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/oceansdelight-v1.0.2-horizon.3/oceansdelight.hmod",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "oceansdelight-v1.0.2-horizon.3",
+  "size": 70629,
+  "sha256": "6be176a2666a0fdda1bf9cdd69136f83c263240faadb28d13914e0679d9e4df2",
+  "license": "MIT",
+  "authors": [
+   "lavoide",
+   "Scouter"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/oceansdelight"
+ },
+ {
+  "id": "petalveil",
+  "version": "2.0.0",
+  "file": "petalveil-2.0.0.hshader",
+  "tag": "petalveil-2.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/petalveil-2.0.0/petalveil-2.0.0.hshader",
+  "source_used": "https://github.com/Givemegitpls/Petalveil/releases/download/v2.0.0/petalveil-2.0.0.hshader",
+  "source_kind": "release",
+  "source_repo": "Givemegitpls/Petalveil",
+  "source_tag": "v2.0.0",
+  "size": 30334,
+  "sha256": "ce89265f785143b87498963e31f6a5be736734c10ab1eed086df4b388ab637e0",
+  "license": "MIT",
+  "authors": [
+   "BarmaleyVIP"
+  ],
+  "project_source": "https://github.com/Givemegitpls/Petalveil"
+ },
+ {
+  "id": "projecte",
+  "version": "0.1.0",
+  "file": "projecte-0.1.0.hmod",
+  "tag": "projecte-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/projecte-0.1.0/projecte-0.1.0.hmod",
+  "source_used": "https://github.com/d3xc0/projecte-horizon/releases/download/v0.1.0/projecte-0.1.0.hmod",
+  "source_kind": "release",
+  "source_repo": "d3xc0/projecte-horizon",
+  "source_tag": "v0.1.0",
+  "size": 344286,
+  "sha256": "da08dffc1d021463e43576db233bc79e943aaf4e76a8a1ea37b66aa8ebab883f",
+  "license": "MIT",
+  "authors": [
+   "Arthur Black"
+  ],
+  "project_source": "https://github.com/d3xc0/projecte-horizon"
+ },
+ {
+  "id": "regions_unexplored",
+  "version": "0.5.9",
+  "file": "regions_unexplored.hmod",
+  "tag": "regions_unexplored-0.5.9",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/regions_unexplored-0.5.9/regions_unexplored.hmod",
+  "source_used": "https://github.com/AdLf0208/regions_unexplored/releases/download/regions_unexplored-0.5.9/regions_unexplored.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/regions_unexplored",
+  "source_tag": "regions_unexplored-0.5.9",
+  "size": 4689397,
+  "sha256": "25a44d072cba73c1947aad4d181bcace57b6ec8e1587045582a9595c54f7ba5a",
+  "license": "MIT",
+  "authors": [
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/regions_unexplored"
+ },
+ {
+  "id": "repurposed_structures",
+  "version": "0.1.0",
+  "file": "repurposed_structures.hmod",
+  "tag": "repurposed_structures-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/repurposed_structures-0.1.0/repurposed_structures.hmod",
+  "source_used": "https://github.com/AdLf0208/repurposed_structures/releases/download/repurposed_structures-0.1.0/repurposed_structures.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/repurposed_structures",
+  "source_tag": "repurposed_structures-0.1.0",
+  "size": 644576,
+  "sha256": "7391044b6574e3b932d515ccb3145aec2c2f5349d1f6314787e253e801eec3de",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/repurposed_structures"
+ },
+ {
+  "id": "right_click_crops",
+  "version": "2.0.1",
+  "file": "right_click_crops-2.0.1.hmod",
+  "tag": "right_click_crops-2.0.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/right_click_crops-2.0.1/right_click_crops-2.0.1.hmod",
+  "source_used": "https://github.com/AyanoKaito/horizon-right-click-crops/releases/download/v2.0.1/right_click_crops-2.0.1.hmod",
+  "source_kind": "release",
+  "source_repo": "AyanoKaito/horizon-right-click-crops",
+  "source_tag": "v2.0.1",
+  "size": 2989232,
+  "sha256": "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1",
+  "license": "MIT",
+  "authors": [
+   "AyanoKaito"
+  ],
+  "project_source": "https://github.com/AyanoKaito/horizon-right-click-crops"
+ },
+ {
+  "id": "salvage",
+  "version": "1.2.0",
+  "file": "salvage-1.2.0.hmod",
+  "tag": "salvage-1.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/salvage-1.2.0/salvage-1.2.0.hmod",
+  "source_used": "https://github.com/CGR-Labs/salvage/releases/download/v1.2.0/salvage.hmod",
+  "source_kind": "release",
+  "source_repo": "CGRLabs/salvage",
+  "source_tag": "v1.2.0",
+  "size": 9398,
+  "sha256": "6aa95ed89c3e23f20c47a87543eafa123b96bc3e1c3f231e6fc72359c26726f6",
+  "license": "MIT",
+  "authors": [
+   "CGRLabs"
+  ],
+  "project_source": "https://github.com/CGRLabs/salvage"
+ },
+ {
+  "id": "silentgems",
+  "version": "5.2.0",
+  "file": "silentgems.hmod",
+  "tag": "silentgems-5.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/silentgems-5.2.0/silentgems.hmod",
+  "source_used": "https://github.com/AdLf0208/silents_gems/releases/download/silentgems-5.2.0/silentgems.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/silentgems",
+  "source_tag": "silentgems-5.2.0",
+  "size": 302704,
+  "sha256": "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b",
+  "license": "MIT",
+  "authors": [
+   "SilentChaos512",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/silentgems"
+ },
+ {
+  "id": "silk_spawners",
+  "version": "1.3.0",
+  "file": "silk_spawners-1.3.0.hmod",
+  "tag": "silk_spawners-1.3.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/silk_spawners-1.3.0/silk_spawners-1.3.0.hmod",
+  "source_used": "https://github.com/Haidar3x3/Silk-spawners/releases/download/1.3.0/silk_spawners.hmod",
+  "source_kind": "release",
+  "source_repo": "Haidar3x3/Silk-spawners",
+  "source_tag": "1.3.0",
+  "size": 4710,
+  "sha256": "8e5299ed7459298290303d44cb5f45407f21c0e7fd995a8980457468c55b6f82",
+  "license": "MIT",
+  "authors": [
+   "Dex"
+  ],
+  "project_source": "https://github.com/Haidar3x3/Silk-spawners"
+ },
+ {
+  "id": "simplylight",
+  "version": "0.2.0",
+  "file": "simplylight.hmod",
+  "tag": "simplylight-0.2.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/simplylight-0.2.0/simplylight.hmod",
+  "source_used": "https://github.com/AdLf0208/simply_light/releases/download/simplylight-0.2.0/simplylight.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/simply_light",
+  "source_tag": "simplylight-0.2.0",
+  "size": 689910,
+  "sha256": "433705de1d8467c0ab076ae02a0b7ed447e65b068032414db694dc46992c5c50",
+  "license": "MIT",
+  "authors": [
+   "Flanks255",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/simply_light"
+ },
+ {
+  "id": "simplylight",
+  "version": "0.2.1",
+  "file": "simplylight.hmod",
+  "tag": "simplylight-0.2.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/simplylight-0.2.1/simplylight.hmod",
+  "source_used": "https://github.com/AdLf0208/simply_light/releases/download/simplylight-0.2.1/simplylight.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/simply_light",
+  "source_tag": "simplylight-0.2.1",
+  "size": 689910,
+  "sha256": "7bbf9c31943b0641ff313178d0ce479426339879b528bdb47c959ef65b99118b",
+  "license": "MIT",
+  "authors": [
+   "Flanks255",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/simply_light"
+ },
+ {
+  "id": "trinketlantern",
+  "version": "1.0.1-horizon.2",
+  "file": "trinketlantern.hmod",
+  "tag": "trinketlantern-1.0.1-horizon.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/trinketlantern-1.0.1-horizon.2/trinketlantern.hmod",
+  "source_used": "https://github.com/lavoide/horizon-ports/releases/download/trinketlantern-v1.0.1-horizon.2/trinketlantern.hmod",
+  "source_kind": "release",
+  "source_repo": "lavoide/horizon-ports",
+  "source_tag": "trinketlantern-v1.0.1-horizon.2",
+  "size": 16736,
+  "sha256": "4ab242bef2f37798d434be16112e4cff131a51d30c38d3091ae7d97f9d21b6c2",
+  "license": "MIT",
+  "authors": [
+   "lavoide",
+   "tsuki",
+   "Absent Abigail"
+  ],
+  "project_source": "https://github.com/lavoide/horizon-ports/tree/main/trinketlantern"
+ },
+ {
+  "id": "vanilla_horizon",
+  "version": "2.11.0",
+  "file": "vanilla_horizon-2.11.0.hshader",
+  "tag": "vanilla_horizon-2.11.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vanilla_horizon-2.11.0/vanilla_horizon-2.11.0.hshader",
+  "source_used": "https://github.com/PureEvilValera/vanilla-horizon-shader/releases/download/v2.11.0/vanilla_horizon-2.11.0.hshader",
+  "source_kind": "release",
+  "source_repo": "PureEvilValera/vanilla-horizon-shader",
+  "source_tag": "v2.11.0",
+  "size": 30963,
+  "sha256": "f734a1344f058ba54b4a790250d9d85c991c48f8d6a087a88d567180a13149ee",
+  "license": "MIT",
+  "authors": [
+   "PureEvilValera"
+  ],
+  "project_source": "https://github.com/PureEvilValera/vanilla-horizon-shader"
+ },
+ {
+  "id": "vanilla_horizon",
+  "version": "2.11.1",
+  "file": "vanilla_horizon-2.11.1.hshader",
+  "tag": "vanilla_horizon-2.11.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vanilla_horizon-2.11.1/vanilla_horizon-2.11.1.hshader",
+  "source_used": "https://github.com/PureEvilValera/vanilla-horizon-shader/releases/download/v2.11.1/vanilla_horizon-2.11.1.hshader",
+  "source_kind": "release",
+  "source_repo": "PureEvilValera/vanilla-horizon-shader",
+  "source_tag": "v2.11.1",
+  "size": 31346,
+  "sha256": "a502e6cf3584b732f7e49dec74300b5fcbe051596ee604d387abddce85c7b1e3",
+  "license": "MIT",
+  "authors": [
+   "PureEvilValera"
+  ],
+  "project_source": "https://github.com/PureEvilValera/vanilla-horizon-shader"
+ },
+ {
+  "id": "vastcompressed",
+  "version": "0.1.0",
+  "file": "vastcompressed-0.1.0.hmod",
+  "tag": "vastcompressed-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastcompressed-0.1.0/vastcompressed-0.1.0.hmod",
+  "source_used": "https://github.com/voltzz900/vast-compressed/releases/download/v0.1.0/vastcompressed-0.1.0.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-compressed",
+  "source_tag": "v0.1.0",
+  "size": 2037452,
+  "sha256": "6adfe7efd3aa8aaacae918ac014030b15cee51945df8fbd70b320382a3a4712d",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-compressed"
+ },
+ {
+  "id": "vastcompressed",
+  "version": "0.1.1",
+  "file": "vastcompressed-0.1.1.hmod",
+  "tag": "vastcompressed-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastcompressed-0.1.1/vastcompressed-0.1.1.hmod",
+  "source_used": "https://github.com/voltzz900/vast-compressed/releases/download/v0.1.1/vastcompressed-0.1.1.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-compressed",
+  "source_tag": "v0.1.1",
+  "size": 2035457,
+  "sha256": "827bacfddf297e32480eb5fce18904dc1724b4470debf5f667f0b6ad67c15cdf",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-compressed"
+ },
+ {
+  "id": "vastdepths",
+  "version": "0.4.2",
+  "file": "vastdepths-0.4.2.hmod",
+  "tag": "vastdepths-0.4.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastdepths-0.4.2/vastdepths-0.4.2.hmod",
+  "source_used": "https://github.com/voltzz900/vast-ores/releases/download/v0.4.2/vastdepths-0.4.2.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-ores",
+  "source_tag": "v0.4.2",
+  "size": 143710,
+  "sha256": "295bdcfe744f61acbabcdae483f4faa9dab7115b3f8f19f04bba00f740ce0d02",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-ores"
+ },
+ {
+  "id": "vastores",
+  "version": "0.4.1",
+  "file": "vastores-0.4.1.hmod",
+  "tag": "vastores-0.4.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastores-0.4.1/vastores-0.4.1.hmod",
+  "source_used": "https://github.com/voltzz900/vast-ores/releases/download/v0.4.1/vastores-0.4.1.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-ores",
+  "source_tag": "v0.4.1",
+  "size": 416653,
+  "sha256": "d50a6839ce8f52d0961ba5887431e194a6f7e9756c7958562e2e6d615af36af4",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-ores"
+ },
+ {
+  "id": "vastpacks",
+  "version": "0.1.0",
+  "file": "vastpacks-0.1.0.hmod",
+  "tag": "vastpacks-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastpacks-0.1.0/vastpacks-0.1.0.hmod",
+  "source_used": "https://github.com/voltzz900/vast-packs/releases/download/v0.1.0/vastpacks-0.1.0.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-packs",
+  "source_tag": "v0.1.0",
+  "size": 14543,
+  "sha256": "13e5a6fe5eaf6ed9c1f971b8f4665bdbf561fe257c59149ea9fd818b6a9dd595",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-packs"
+ },
+ {
+  "id": "vaststar",
+  "version": "0.1.0",
+  "file": "vaststar-0.1.0.hmod",
+  "tag": "vaststar-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vaststar-0.1.0/vaststar-0.1.0.hmod",
+  "source_used": "https://github.com/voltzz900/vast-star/releases/download/v0.1.0/vaststar-0.1.0.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-star",
+  "source_tag": "v0.1.0",
+  "size": 22423,
+  "sha256": "44f33e627369478a5601043f9c46c7dc828ddaf828294b8094b61589bb8b88a9",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-star"
+ },
+ {
+  "id": "vaststar",
+  "version": "0.1.1",
+  "file": "vaststar-0.1.1.hmod",
+  "tag": "vaststar-0.1.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vaststar-0.1.1/vaststar-0.1.1.hmod",
+  "source_used": "https://github.com/voltzz900/vast-star/releases/download/v0.1.1/vaststar-0.1.1.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-star",
+  "source_tag": "v0.1.1",
+  "size": 22423,
+  "sha256": "65fad9ffe488b425dd5ee1ac02c86e5edafb784a57ca2b3fa5f396ae178b6c7c",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-star"
+ },
+ {
+  "id": "vastunify",
+  "version": "0.1.0",
+  "file": "vastunify-0.1.0.hmod",
+  "tag": "vastunify-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vastunify-0.1.0/vastunify-0.1.0.hmod",
+  "source_used": "https://github.com/voltzz900/vast-unify/releases/download/v0.1.0/vastunify-0.1.0.hmod",
+  "source_kind": "release",
+  "source_repo": "voltzz900/vast-unify",
+  "source_tag": "v0.1.0",
+  "size": 24192,
+  "sha256": "ddd150ec10aacc2b07fc2230056f187999cccf30dcdd746accaf018afce6c411",
+  "license": "MIT",
+  "authors": [
+   "voltzz900"
+  ],
+  "project_source": "https://github.com/voltzz900/vast-unify"
+ },
+ {
+  "id": "vivid_horizon",
+  "version": "1.2.2",
+  "file": "vivid_horizon-1.2.2.hshader",
+  "tag": "vivid_horizon-1.2.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vivid_horizon-1.2.2/vivid_horizon-1.2.2.hshader",
+  "source_used": "https://github.com/Evan-lhm/vivid-horizon/releases/download/v1.2.2/vivid_horizon-1.2.2.hshader",
+  "source_kind": "release",
+  "source_repo": "Evan-lhm/vivid-horizon",
+  "source_tag": "v1.2.2",
+  "size": 115832,
+  "sha256": "731461533405d0dc65800e43e9bd1b514e392217c5aa72c7c41972a27e9a319d",
+  "license": "MIT",
+  "authors": [
+   "Evan-lhm"
+  ],
+  "project_source": "https://github.com/Evan-lhm/vivid-horizon"
+ },
+ {
+  "id": "vivid_horizon_raytracing",
+  "version": "0.9.0",
+  "file": "vivid_horizon_raytracing-0.9.0.hshader",
+  "tag": "vivid_horizon_raytracing-0.9.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vivid_horizon_raytracing-0.9.0/vivid_horizon_raytracing-0.9.0.hshader",
+  "source_used": "https://github.com/Evan-lhm/vivid-horizon-raytracing/releases/download/v0.9.0/vivid_horizon_raytracing-0.9.0.hshader",
+  "source_kind": "release",
+  "source_repo": "Evan-lhm/vivid-horizon-raytracing",
+  "source_tag": "v0.9.0",
+  "size": 61032,
+  "sha256": "112f9feb66d41930d5eae4917726060fcd1e48161427631f37f1403f13f83071",
+  "license": "MIT",
+  "authors": [
+   "Evan-lhm"
+  ],
+  "project_source": "https://github.com/Evan-lhm/vivid-horizon-raytracing"
+ },
+ {
+  "id": "vivid_horizon_raytracing",
+  "version": "0.9.1",
+  "file": "vivid_horizon_raytracing-0.9.1.hshader",
+  "tag": "vivid_horizon_raytracing-0.9.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/vivid_horizon_raytracing-0.9.1/vivid_horizon_raytracing-0.9.1.hshader",
+  "source_used": "https://github.com/Evan-lhm/vivid-horizon-raytracing/releases/download/v0.9.1/vivid_horizon_raytracing-0.9.1.hshader",
+  "source_kind": "release",
+  "source_repo": "Evan-lhm/vivid-horizon-raytracing",
+  "source_tag": "v0.9.1",
+  "size": 61609,
+  "sha256": "18df11a11e8d7856358657f9ba772a64d9716322ae19ebc1c6c66ebde5a6fad1",
+  "license": "MIT",
+  "authors": [
+   "Evan-lhm"
+  ],
+  "project_source": "https://github.com/Evan-lhm/vivid-horizon-raytracing"
+ },
+ {
+  "id": "voltz",
+  "version": "0.3.0",
+  "file": "voltz-0.3.0.hmod",
+  "tag": "voltz-0.3.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/voltz-0.3.0/voltz-0.3.0.hmod",
+  "source_used": "https://github.com/d3xc0/voltz-horizon/releases/download/v0.3.0/voltz-0.3.0.hmod",
+  "source_kind": "release",
+  "source_repo": "d3xc0/voltz-horizon",
+  "source_tag": "v0.3.0",
+  "size": 720920,
+  "sha256": "241548ff66203b4587bdbe5f48d04e8ac24b61ffc8773ea6714b1bd494f96c0a",
+  "license": "MIT",
+  "authors": [
+   "Arthur Black"
+  ],
+  "project_source": "https://github.com/d3xc0/voltz-horizon"
+ },
+ {
+  "id": "world_atlas",
+  "version": "0.4.1",
+  "file": "world_atlas-0.4.1.hmod",
+  "tag": "world_atlas-0.4.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/world_atlas-0.4.1/world_atlas-0.4.1.hmod",
+  "source_used": "https://github.com/publicusr/atlas/releases/download/v0.4.1/world_atlas-0.4.1.hmod",
+  "source_kind": "release",
+  "source_repo": "publicusr/atlas",
+  "source_tag": "v0.4.1",
+  "size": 3241611,
+  "sha256": "67418dede45bed64a8284e9a04011fff43f6bc6b1ba74a89716c8f385ddfe158",
+  "license": "MIT",
+  "authors": [
+   "publicusr"
+  ],
+  "project_source": "https://github.com/publicusr/atlas"
+ },
+ {
+  "id": "xtonesreworked",
+  "version": "1.1.1-1.21.1",
+  "file": "xtonesreworked.hmod",
+  "tag": "xtonesreworked-1.1.1-1.21.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/xtonesreworked-1.1.1-1.21.1/xtonesreworked.hmod",
+  "source_used": "https://github.com/AdLf0208/xtonesreworked/releases/download/xtonesreworked-1.1.1-1.21.1/xtonesreworked.hmod",
+  "source_kind": "release",
+  "source_repo": "AdLf0208/xtonesreworked",
+  "source_tag": "xtonesreworked-1.1.1-1.21.1",
+  "size": 1465028,
+  "sha256": "5952a00793cfc9b1eb999569a3e69be7a5a1cd4e1fb6e4453e3c06ed1198ea00",
+  "license": "MIT",
+  "authors": [
+   "TobsenD",
+   "AdLf0208"
+  ],
+  "project_source": "https://github.com/AdLf0208/xtonesreworked"
+ },
+ {
+  "id": "zenith",
+  "version": "0.1.0",
+  "file": "zenith-0.1.0.hshader",
+  "tag": "zenith-0.1.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/zenith-0.1.0/zenith-0.1.0.hshader",
+  "source_used": "https://github.com/scomicon/Zenith/releases/download/v0.1.0/zenith-0.1.0.hshader",
+  "source_kind": "release",
+  "source_repo": "scomicon/Zenith",
+  "source_tag": "v0.1.0",
+  "size": 118695,
+  "sha256": "e64925aeea3d140b11d0a1d5d5f6c1fa0b9d7e3f6e7a596c5f001fc6de8b79a4",
+  "license": "MIT",
+  "authors": [
+   "Zenith Contributors"
+  ],
+  "project_source": "https://github.com/scomicon/Zenith"
+ }
+]
