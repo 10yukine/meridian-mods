@@ -77,6 +77,17 @@ Every file in this catalogue is a byte-for-byte mirror, checked against the size
 | xtonesreworked | 1.1.1-1.21.1 | xtonesreworked.hmod | MIT | [AdLf0208/xtonesreworked](https://github.com/AdLf0208/xtonesreworked/releases/download/xtonesreworked-1.1.1-1.21.1/xtonesreworked.hmod) | 1465028 | `5952a00793cfc9b1eb999569a3e69be7a5a1cd4e1fb6e4453e3c06ed1198ea00` |
 | zenith | 0.1.0 | zenith-0.1.0.hshader | MIT | [scomicon/Zenith](https://github.com/scomicon/Zenith/releases/download/v0.1.0/zenith-0.1.0.hshader) | 118695 | `e64925aeea3d140b11d0a1d5d5f6c1fa0b9d7e3f6e7a596c5f001fc6de8b79a4` |
 
+## Rebuilt from MIT source (4)
+
+Horizon's four official WebAssembly mods. Their files died with Horizon's registry, so they were rebuilt from their MIT source (kept in [sources/](sources/)) with Meridian's `cargo-horizon-mod`. They are new builds with new SHA-256s, not the original files, and carry no signature.
+
+| Entry | Version | File | Licence | Source | Size | SHA-256 |
+|---|---|---|---|---|---|---|
+| coords_hud | 3.0.0 | coords_hud-3.0.0.hmod | MIT | [sources/coords_hud](sources/coords_hud) | 2898493 | `485b880ab26626850293330b006a9cf964c3ae55be6e0becafb4643e2cbe2213` |
+| fps_overlay | 3.0.2 | fps_overlay-3.0.2.hmod | MIT | [sources/fps_overlay](sources/fps_overlay) | 2919174 | `834e72b6b3788aadcb8fbb8050dcd3a141219607a452367e983b8658908b1470` |
+| keystrokes | 3.0.1 | keystrokes-3.0.1.hmod | MIT | [sources/keystrokes](sources/keystrokes) | 2923597 | `baea8d70e9871825205fd0b44957be0c725ffc6fd2c56023d4a6ab87c4c06974` |
+| zoom | 3.0.3 | zoom-3.0.3.hmod | MIT | [sources/zoom](sources/zoom) | 2910222 | `c5dd140f0d6507cec98cee82c76f12249c974f1aa049d558ef6279b2d844fc28` |
+
 ## Left out
 
 ### Whole projects
@@ -84,19 +95,15 @@ Every file in this catalogue is a byte-for-byte mirror, checked against the size
 | Entry | Reason |
 |---|---|
 | abelha_skull | All Rights Reserved: no permission to redistribute |
-| coords_hud | official Horizon WebAssembly mod: files gone, rebuilt in M1a |
 | day_counter | every version file is gone (authors replaced or removed the release assets) |
 | deepbore_quarry | every version file is gone (authors replaced or removed the release assets) |
 | flesh_to_leather | every version file is gone (authors replaced or removed the release assets) |
 | fluxxy_shader | LicenseRef-Chocapic13-Shaders: redistribution requires the original's title scheme and that download links go through Chocapic13's official thread; not met by a mirror |
-| fps_overlay | official Horizon WebAssembly mod: files gone, rebuilt in M1a |
-| keystrokes | official Horizon WebAssembly mod: files gone, rebuilt in M1a |
 | mcwdoors | every version file is gone (authors replaced or removed the release assets) |
 | mcwpaths | every version file is gone (authors replaced or removed the release assets) |
 | mvs | every version file is gone (authors replaced or removed the release assets) |
 | scriptura_1 | every version file is gone (authors replaced or removed the release assets) |
 | wayfarer_stones | every version file is gone (authors replaced or removed the release assets) |
-| zoom | official Horizon WebAssembly mod: files gone, rebuilt in M1a |
 
 ### Versions of kept projects
 

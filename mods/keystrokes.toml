@@ -1,0 +1,34 @@
+id = "keystrokes"
+kind = "mod"
+name = "Keystrokes"
+summary = "Your movement keys, mouse buttons and space bar in a corner, lit while held, with clicks per second."
+description = """
+Horizon's own keystrokes overlay, an official Horizon Extra, formerly an extra in Options > Horizon Extras.
+
+- Forward, left, back and right as you bound them, the two mouse buttons and the space bar, lit while held.
+- Clicks per second under each mouse button (can be turned off).
+- Settings: Options > Mods > Keystrokes > Config (corner; clicks per second).
+
+It reads which keys you hold and your clicks, and draws on the HUD: nothing else.
+
+Now a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings carry over
+from earlier versions, and the first time from Options > Horizon Extras. Its source is
+[sources/keystrokes](https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes).
+"""
+authors = ["Horizon"]
+owners = ["10yukine"]
+owner_ids = [85951057]
+license = "MIT"
+source = "https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes"
+icon = "icons/keystrokes.png"
+categories = ["utility"]
+tags = ["keystrokes", "hud", "cps", "pvp"]
+
+[[versions]]
+version = "3.0.1"
+published = "2026-11-30"
+game = "26.3"
+file = "keystrokes-3.0.1.hmod"
+sha256 = "baea8d70e9871825205fd0b44957be0c725ffc6fd2c56023d4a6ab87c4c06974"
+changelog = "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file. A mouse click and a key bound to attack or use in the same frame now count as two clicks per second, not one. Takes the old Horizon Extras settings again on the next start when one of them wasn't kept."
+

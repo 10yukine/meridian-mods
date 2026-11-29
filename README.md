@@ -1,7 +1,7 @@
 # Meridian mods
 
 The mod catalogue for [Meridian](https://github.com/10yukine/meridian), the phone version of Horizon.
-It lists **59 projects** (42 mods, 10 shaders, 5 resource packs, 2 data packs) in **67 files**, all of which
+It lists **63 projects** (46 mods, 10 shaders, 5 resource packs, 2 data packs) in **71 files**, all of which
 run without a compiler, so they work on a phone.
 
 The catalogue is one file, [`index.json`](https://10yukine.github.io/meridian-mods/index.json), on GitHub Pages.
@@ -10,7 +10,7 @@ Each file it lists is a release asset of this repository (tag `<id>-<version>`).
 ## Where the mods come from
 
 These mods were made for Horizon and were listed in Horizon's mod registry, which is offline. This catalogue
-keeps the ones Meridian can use and **mirrors each file unchanged**, checked against the size and SHA-256 the
+keeps the ones Meridian can use and **mirrors each file unchanged** (except Horizon's four official mods, which were rebuilt from their MIT source: see [sources/](sources/)), checked against the size and SHA-256 the
 entry pins. Where every file came from is in [SOURCES.md](SOURCES.md).
 
 - **Every mod keeps its own licence and belongs to its authors.** The licence, authors and a link to the

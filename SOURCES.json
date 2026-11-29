@@ -171,6 +171,22 @@
   "project_source": "https://github.com/AdLf0208/yungs_better_witch_huts"
  },
  {
+  "id": "coords_hud",
+  "version": "3.0.0",
+  "file": "coords_hud-3.0.0.hmod",
+  "tag": "coords_hud-3.0.0",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/coords_hud-3.0.0/coords_hud-3.0.0.hmod",
+  "source_used": "https://github.com/10yukine/meridian-mods/tree/main/sources/coords_hud",
+  "source_kind": "rebuilt",
+  "size": 2898493,
+  "sha256": "485b880ab26626850293330b006a9cf964c3ae55be6e0becafb4643e2cbe2213",
+  "license": "MIT",
+  "authors": [
+   "Horizon"
+  ],
+  "project_source": "https://github.com/10yukine/meridian-mods/tree/main/sources/coords_hud"
+ },
+ {
   "id": "cratedelight",
   "version": "26.07.01-horizon.3",
   "file": "cratedelight.hmod",
@@ -391,6 +407,22 @@
   "project_source": "https://github.com/Fnux8890/chapterloom/tree/v1.1.2-beta.1"
  },
  {
+  "id": "fps_overlay",
+  "version": "3.0.2",
+  "file": "fps_overlay-3.0.2.hmod",
+  "tag": "fps_overlay-3.0.2",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/fps_overlay-3.0.2/fps_overlay-3.0.2.hmod",
+  "source_used": "https://github.com/10yukine/meridian-mods/tree/main/sources/fps_overlay",
+  "source_kind": "rebuilt",
+  "size": 2919174,
+  "sha256": "834e72b6b3788aadcb8fbb8050dcd3a141219607a452367e983b8658908b1470",
+  "license": "MIT",
+  "authors": [
+   "Horizon"
+  ],
+  "project_source": "https://github.com/10yukine/meridian-mods/tree/main/sources/fps_overlay"
+ },
+ {
   "id": "galaxy_sky",
   "version": "1.0.0",
   "file": "galaxy_sky-1.0.0.hshader",
@@ -516,6 +548,22 @@
    "Kian Konrad"
   ],
   "project_source": "https://github.com/Kian-hdr/karak-tea-minecraft"
+ },
+ {
+  "id": "keystrokes",
+  "version": "3.0.1",
+  "file": "keystrokes-3.0.1.hmod",
+  "tag": "keystrokes-3.0.1",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/keystrokes-3.0.1/keystrokes-3.0.1.hmod",
+  "source_used": "https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes",
+  "source_kind": "rebuilt",
+  "size": 2923597,
+  "sha256": "baea8d70e9871825205fd0b44957be0c725ffc6fd2c56023d4a6ab87c4c06974",
+  "license": "MIT",
+  "authors": [
+   "Horizon"
+  ],
+  "project_source": "https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes"
  },
  {
   "id": "kotost_gems",
@@ -1233,5 +1281,21 @@
    "Zenith Contributors"
   ],
   "project_source": "https://github.com/scomicon/Zenith"
+ },
+ {
+  "id": "zoom",
+  "version": "3.0.3",
+  "file": "zoom-3.0.3.hmod",
+  "tag": "zoom-3.0.3",
+  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/zoom-3.0.3/zoom-3.0.3.hmod",
+  "source_used": "https://github.com/10yukine/meridian-mods/tree/main/sources/zoom",
+  "source_kind": "rebuilt",
+  "size": 2910222,
+  "sha256": "c5dd140f0d6507cec98cee82c76f12249c974f1aa049d558ef6279b2d844fc28",
+  "license": "MIT",
+  "authors": [
+   "Horizon"
+  ],
+  "project_source": "https://github.com/10yukine/meridian-mods/tree/main/sources/zoom"
  }
 ]

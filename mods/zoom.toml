@@ -1,0 +1,35 @@
+id = "zoom"
+kind = "mod"
+name = "Zoom"
+summary = "Hold a key to zoom in; the mouse wheel zooms further while you hold it."
+description = """
+Horizon's own zoom, formerly an extra in Options > Horizon Extras.
+
+- Hold the key (Z by default) to zoom in at the starting zoom; let go and the view comes back.
+- While you hold it, the mouse wheel zooms further in or out (up to 10x) and the hotbar stays put.
+- Smooth zoom eases in and out like the spyglass; slower turning keeps aiming steady.
+- Settings: the key in Options > Controls; starting zoom, smooth zoom and slower turning in Options > Mods > Zoom.
+
+It hears its own key and the mouse wheel while you hold it, and zooms the camera: nothing else.
+
+Now a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings and
+key carry over from earlier versions. Its source is
+[sources/zoom](https://github.com/10yukine/meridian-mods/tree/main/sources/zoom).
+"""
+authors = ["Horizon"]
+owners = ["10yukine"]
+owner_ids = [85951057]
+license = "MIT"
+source = "https://github.com/10yukine/meridian-mods/tree/main/sources/zoom"
+icon = "icons/zoom.png"
+categories = ["utility"]
+tags = ["zoom", "camera", "spyglass"]
+
+[[versions]]
+version = "3.0.3"
+published = "2026-11-30"
+game = "26.3"
+file = "zoom-3.0.3.hmod"
+sha256 = "c5dd140f0d6507cec98cee82c76f12249c974f1aa049d558ef6279b2d844fc28"
+changelog = "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file."
+

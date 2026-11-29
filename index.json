@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T15:16:52Z",
+  "generated": "",
   "projects": [
     {
       "id": "additional_lights",
@@ -394,6 +394,49 @@
             "url": "https://github.com/10yukine/meridian-mods/releases/download/betterwitchhuts-0.2.0/betterwitchhuts.hmod",
             "size": 36403,
             "sha256": "a3e8391ddc8ccc87a122256e0b10e86751e396dca8829783a16858bc9fda9a87"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coords_hud",
+      "kind": "mod",
+      "name": "Coordinates HUD",
+      "summary": "Your coordinates and facing in a corner of the screen.",
+      "description": "Your block position and the direction you face in the top-left corner of the screen.\n\n- `/where` puts your coordinates and dimension in chat.\n- `/coords` hides or shows the box, and the game keeps your choice.\n- Settings: Options > Mods > Coordinates HUD > Config (shown).\n\nIt reads the player's position, draws on the HUD and writes to chat: nothing else.\n\nNow a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your choice carries over\nfrom earlier versions. Its source is\n[sources/coords_hud](https://github.com/10yukine/meridian-mods/tree/main/sources/coords_hud).\n",
+      "authors": [
+        "Horizon"
+      ],
+      "owners": [
+        "10yukine"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/10yukine/meridian-mods/tree/main/sources/coords_hud",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/coords_hud.png?v=c80d0296edba",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "coordinates",
+        "hud",
+        "position"
+      ],
+      "versions": [
+        {
+          "version": "3.0.0",
+          "published": "2026-11-30",
+          "changelog": "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file. WebAssembly mod on the new mod SDK: no build needed; same box, lines, /where and /coords, and the same settings file; the Shown setting is on the Config page, and the chat box completes /where and /coords. Gives way to the debug screen (F3) as 2.0.0 did.",
+          "api": "0.2",
+          "side": "client",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "coords_hud-3.0.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/coords_hud-3.0.0/coords_hud-3.0.0.hmod",
+            "size": 2898493,
+            "sha256": "485b880ab26626850293330b006a9cf964c3ae55be6e0becafb4643e2cbe2213"
           }
         }
       ]
@@ -878,6 +921,50 @@
       ]
     },
     {
+      "id": "fps_overlay",
+      "kind": "mod",
+      "name": "FPS Counter",
+      "summary": "Frames per second in a corner of the screen, with the minimum and the 1% low.",
+      "description": "Horizon's own FPS counter, an official Horizon Extra, formerly an extra in Options > Horizon Extras.\n\n- Frames in the last second, in a small box in the corner you pick.\n- Optionally the slowest frame and the 1% low of the last 5 seconds.\n- Settings: Options > Mods > FPS Counter > Config (corner; minimum and 1% low).\n- Gives way to the debug screen (F3), as 2.0.0 did.\n\nIt counts the game's frames and draws on the HUD: nothing else.\n\nNow a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings carry over\nfrom earlier versions, and the first time from Options > Horizon Extras. Its source is\n[sources/fps_overlay](https://github.com/10yukine/meridian-mods/tree/main/sources/fps_overlay).\n",
+      "authors": [
+        "Horizon"
+      ],
+      "owners": [
+        "10yukine"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/10yukine/meridian-mods/tree/main/sources/fps_overlay",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/fps_overlay.png?v=62e2b48a5dc9",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "fps",
+        "hud",
+        "performance",
+        "frame-time"
+      ],
+      "versions": [
+        {
+          "version": "3.0.2",
+          "published": "2026-11-30",
+          "changelog": "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file. Takes the old Horizon Extras settings again on the next start when one of them wasn't kept, instead of marking them read.",
+          "api": "0.2",
+          "side": "client",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "fps_overlay-3.0.2.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/fps_overlay-3.0.2/fps_overlay-3.0.2.hmod",
+            "size": 2919174,
+            "sha256": "834e72b6b3788aadcb8fbb8050dcd3a141219607a452367e983b8658908b1470"
+          }
+        }
+      ]
+    },
+    {
       "id": "galaxy_sky",
       "kind": "shader",
       "name": "Hipped´s Galaxie Shader",
@@ -1198,6 +1285,50 @@
             "size": 104846,
             "sha256": "ea0db324ecfab441994811829cd3cd544b522576438a2f597a9f956b71f57b64",
             "signature": "untrusted comment: signature from minisign secret key\nRURU1Ij+ElkOcalIWusIf9AeNh0s8HRJUKIK5nDI6KP/nVWCC/+Nae4zIzIiHTtyZiKmhaufqAgmVNMkTSy+N/dc4Hvivk2fWQY=\ntrusted comment: Karak Tea 0.2.0\nx0XJ/brngHYqU7mTfj930gEr90/jjBpMGhToBLwGsaZ3MuhkwG+2v4IpY8wLVe1kAFMsWi7qCnEnn8iEj4egDw=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "keystrokes",
+      "kind": "mod",
+      "name": "Keystrokes",
+      "summary": "Your movement keys, mouse buttons and space bar in a corner, lit while held, with clicks per second.",
+      "description": "Horizon's own keystrokes overlay, an official Horizon Extra, formerly an extra in Options > Horizon Extras.\n\n- Forward, left, back and right as you bound them, the two mouse buttons and the space bar, lit while held.\n- Clicks per second under each mouse button (can be turned off).\n- Settings: Options > Mods > Keystrokes > Config (corner; clicks per second).\n\nIt reads which keys you hold and your clicks, and draws on the HUD: nothing else.\n\nNow a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings carry over\nfrom earlier versions, and the first time from Options > Horizon Extras. Its source is\n[sources/keystrokes](https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes).\n",
+      "authors": [
+        "Horizon"
+      ],
+      "owners": [
+        "10yukine"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/10yukine/meridian-mods/tree/main/sources/keystrokes",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/keystrokes.png?v=89a5e0049584",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "keystrokes",
+        "hud",
+        "cps",
+        "pvp"
+      ],
+      "versions": [
+        {
+          "version": "3.0.1",
+          "published": "2026-11-30",
+          "changelog": "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file. A mouse click and a key bound to attack or use in the same frame now count as two clicks per second, not one. Takes the old Horizon Extras settings again on the next start when one of them wasn't kept.",
+          "api": "0.2",
+          "side": "client",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "keystrokes-3.0.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/keystrokes-3.0.1/keystrokes-3.0.1.hmod",
+            "size": 2923597,
+            "sha256": "baea8d70e9871825205fd0b44957be0c725ffc6fd2c56023d4a6ab87c4c06974"
           }
         }
       ]
@@ -2865,6 +2996,49 @@
             "url": "https://github.com/10yukine/meridian-mods/releases/download/zenith-0.1.0/zenith-0.1.0.hshader",
             "size": 118695,
             "sha256": "e64925aeea3d140b11d0a1d5d5f6c1fa0b9d7e3f6e7a596c5f001fc6de8b79a4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "kind": "mod",
+      "name": "Zoom",
+      "summary": "Hold a key to zoom in; the mouse wheel zooms further while you hold it.",
+      "description": "Horizon's own zoom, formerly an extra in Options > Horizon Extras.\n\n- Hold the key (Z by default) to zoom in at the starting zoom; let go and the view comes back.\n- While you hold it, the mouse wheel zooms further in or out (up to 10x) and the hotbar stays put.\n- Smooth zoom eases in and out like the spyglass; slower turning keeps aiming steady.\n- Settings: the key in Options > Controls; starting zoom, smooth zoom and slower turning in Options > Mods > Zoom.\n\nIt hears its own key and the mouse wheel while you hold it, and zooms the camera: nothing else.\n\nNow a WebAssembly mod (3.0.0): install it on the launcher's Mods page, with nothing to build. Your settings and\nkey carry over from earlier versions. Its source is\n[sources/zoom](https://github.com/10yukine/meridian-mods/tree/main/sources/zoom).\n",
+      "authors": [
+        "Horizon"
+      ],
+      "owners": [
+        "10yukine"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/10yukine/meridian-mods/tree/main/sources/zoom",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/zoom.png?v=466b2a902e43",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "zoom",
+        "camera",
+        "spyglass"
+      ],
+      "versions": [
+        {
+          "version": "3.0.3",
+          "published": "2026-11-30",
+          "changelog": "Rebuilt from the MIT source for Meridian's catalogue; not Horizon's original file.",
+          "api": "0.2",
+          "side": "client",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "zoom-3.0.3.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/zoom-3.0.3/zoom-3.0.3.hmod",
+            "size": 2910222,
+            "sha256": "c5dd140f0d6507cec98cee82c76f12249c974f1aa049d558ef6279b2d844fc28"
           }
         }
       ]
