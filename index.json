@@ -1,0 +1,2874 @@
+{
+  "schema": 1,
+  "generated": "2026-11-29T15:16:52Z",
+  "projects": [
+    {
+      "id": "additional_lights",
+      "kind": "mod",
+      "name": "Additional Lights",
+      "summary": "80 decorative lamps, floor torches and wall torches with the mod's own light levels and recipes.",
+      "description": "A port of [Additional Lights](https://github.com/mgen256/AdditionalLights) by\nmgen256 for Horizon. This slice carries the 80 plain decorative light blocks —\n24 lamps (light 15), 28 floor torches (light 14) and 28 wall torches (light 14)\n— with their materials, shapes, recipes and drops, 1,548 block states in all.\n\n- Place lamps and torches like their vanilla templates; they keep the upstream\n  light levels, including the soul variants' dimmer light.\n- Every block drops itself and is craftable from the mod's own recipes.\n\nThe standing-torch and fire-pit pedestals, the fire blocks and the two wands are\nlater slices. MIT — original copyright and licence notices are kept in the port\nrepository; see LICENSE and LICENSE-NOTICE.md there.\n",
+      "authors": [
+        "mgen256",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/additional_lights",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/additional_lights.png?v=b8d2aa44603f",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "port",
+        "lighting",
+        "decoration",
+        "blocks"
+      ],
+      "versions": [
+        {
+          "version": "3.1.4",
+          "published": "2026-11-09",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "additional_lights.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/additional_lights-3.1.4/additional_lights.hmod",
+            "size": 262863,
+            "sha256": "9fc4f2f9e2a259d475202749c269673301da13a9d2ff0cec6346947becaacb83"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arsenal",
+      "kind": "mod",
+      "name": "Arsenal (assets)",
+      "summary": "Ítems, modelos 3D, texturas, recetas y textos de Arsenal. Necesita el mod nativo Arsenal.",
+      "description": "**Esta es una de las dos partes de [Arsenal](https://playhorizon.dev/mods/arsenal_core), y sola no hace nada.** Instala las dos: esta, los assets, y la parte nativa.\n\nContiene los ítems, modelos 3D, texturas, textos, recetas y la pestaña creativa de Arsenal. No tiene código: el código, y la descripción de lo que hace el mod, están en Arsenal.\n\nTodo el arte es original, hecho para este proyecto (los modelos de las armas los genera `tools/gun_models.py`). No incluye assets de Minecraft ni de otros mods. MIT.",
+      "authors": [
+        "stwby"
+      ],
+      "owners": [
+        "stwbzy"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/stwbzy/horizon-arsenal",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/arsenal.png?v=eb3bc3d71ba0",
+      "categories": [
+        "equipment",
+        "library"
+      ],
+      "tags": [
+        "weapons",
+        "guns",
+        "assets"
+      ],
+      "versions": [
+        {
+          "version": "0.2.1",
+          "published": "2026-11-15",
+          "changelog": "Primera publicación en el registro. Assets de Arsenal; necesita Arsenal (arsenal_core).",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "arsenal-0.2.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/arsenal-0.2.1/arsenal-0.2.1.hmod",
+            "size": 29102,
+            "sha256": "ea778a1ef0c33dd74398a83c4ee49e02a08705a4e49a41f4a7bc10f400f98555"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterdeserttemples",
+      "kind": "mod",
+      "name": "betterdeserttemples",
+      "summary": "The desert temple: 198 carried templates, its jigsaw pools and its loot, generating in game.",
+      "description": "A Horizon port of [YUNG's Better Desert Temples](https://github.com/YUNG-GANG/YUNGs-Better-Desert-Temples) (LGPL-3.0, by **YUNGNICKYOUNG** and **Acarii**) for Horizon. This is a **content carry**: the temple's 198 structure templates, its jigsaw pools, its structure set and its loot, with the Java pieces rewritten as data.\n\n**What works**\n\n- The temple generates: `locate structure betterdeserttemples:desert_temple` finds one, and `/place structure` writes it — measured at **1,262 cut sandstone, 302 smooth sandstone, 174 blue terracotta, 119 yellow terracotta, 11 sandstone walls, 10 iron chains and 2 spawners** placed, with the processors' removals applied (no diorite, no stained glass, no blue or yellow concrete survive).\n- Its chests roll the carried loot tables (14 stacks measured in one chest).\n- The placement rule keeps upstream's intent — random spread with a salt and spacing, and no temple within 48 blocks of a river or ocean at y 120.\n\n**Not carried**\n\n- the entity processors (banner, armour stand, item frame, pharaoh) — no data form at this target;\n- four approximations: sponge clusters, the purple/quartz pillar and yellow-glass fills below each piece, and acacia waterlogging;\n- vanilla desert pyramids still generate (the target has no key to disable another mod's structure set), and the mod's mining-fatigue effect is not applied.\n\nLicence: LGPL-3.0. `LICENSE`, the GPL-3.0 text and a NOTICE naming both authors, the upstream URL and the jar's SHA-256 travel inside the package.",
+      "authors": [
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_desert_temples",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterdeserttemples.png?v=ac8a9d8099b0",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "port",
+        "horizon"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-10",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterdeserttemples.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterdeserttemples-0.2.0/betterdeserttemples.hmod",
+            "size": 653542,
+            "sha256": "7cdc7c265425a404c06014a6a495a32854e10acfb1d58b49615ac541b5c4dd31"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterendisland",
+      "kind": "mod",
+      "name": "YUNG's Better End Island",
+      "summary": "A complete redesign of the End island: 41 arena structure templates, the dragon-immune arena tag and the mod's strings",
+      "description": "A complete redesign of the End island: 41 arena structure templates, the dragon-immune arena tag and the mod's strings\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.",
+      "authors": [
+        "YUNGNICKYOUNG",
+        "Acarii",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_end_island",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterendisland.png?v=8f1ca054257a",
+      "categories": [
+        "adventure"
+      ],
+      "tags": [
+        "port",
+        "worldgen",
+        "structures"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterendisland.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterendisland-0.2.0/betterendisland.hmod",
+            "size": 216203,
+            "sha256": "93c7105f41889c4a392ea9ec0b035a484e46cb5fa3f736c7409f21cba315cdcf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterfortresses",
+      "kind": "mod",
+      "name": "YUNG's Better Nether Fortresses",
+      "summary": "A complete redesign of Minecraft's Nether fortresses: one structure (keep, halls, bridges, blaze towers), 18 template pools, 167 templates and 9 loot…",
+      "description": "A complete redesign of Minecraft's Nether fortresses: one structure (keep, halls, bridges, blaze towers), 18 template pools, 167 templates and 9 loot tables, carried as content.\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.",
+      "authors": [
+        "YUNGNICKYOUNG",
+        "Acarii",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_nether_fortresses",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterfortresses.png?v=c1d726f72f4b",
+      "categories": [
+        "adventure"
+      ],
+      "tags": [
+        "port",
+        "worldgen",
+        "structures"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterfortresses.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterfortresses-0.2.0/betterfortresses.hmod",
+            "size": 427611,
+            "sha256": "d03c879a0c22cecd858570c7cf8992bd8c38f0b6a5cdfc55cc6fcbfb7c67778e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterjungletemples",
+      "kind": "mod",
+      "name": "betterjungletemples",
+      "summary": "The jungle temple: 127 templates, its pools and loot, with the Java processors rewritten as data.",
+      "description": "A Horizon port of [YUNG's Better Jungle Temples](https://github.com/YUNG-GANG/YUNGs-Better-Jungle-Temples) (LGPL-3.0, by **YUNGNICKYOUNG** and **Acarii**) for Horizon. A **content carry**: 127 structure templates, 17 jigsaw pools, two processor lists, its structure set and its loot.\n\n**Measured in game:** `/place structure` writes **20,026 cobblestone, 9,003 mossy cobblestone, 2,188 mossy stone bricks, 1,538 infested cobblestone**, and **zero** of the templates' granite/red-sandstone/glass placeholders — which is the proof the mod's own processors ran; a chest rolls 6 stacks from its loot tables; `locate structure` answers from a **world-generated** temple 242 blocks out. Controls: a vanilla jungle pyramid places with none of our markers, and without the content our id is refused at both `/place` and `/locate`.\n\n**Not carried:** dispensers are empty (up to nine random arrows), cave vines do not fruit, four of 39 replacements lose their random facing/half, placed water does not flow, vanilla jungle pyramids still generate (the target has no key to disable another mod's structure set), and the Create/Supplementaries/Alex's Mobs rooms are absent exactly as upstream is without those mods.\n\nLicence: LGPL-3.0; the LGPL text and a NOTICE naming both authors, the upstream URL and the jar's SHA-256 travel with the package.",
+      "authors": [
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_jungle_temples",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterjungletemples.png?v=ef773730237c",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "port",
+        "horizon"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-10",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterjungletemples.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterjungletemples-0.2.0/betterjungletemples.hmod",
+            "size": 632013,
+            "sha256": "74394afa0ebd90f1b24d017ec427dfd744fc8c23da83b33ea3f5c283e9729615"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betteroceanmonuments",
+      "kind": "mod",
+      "name": "YUNG's Better Ocean Monuments",
+      "summary": "YUNG's Better Ocean Monuments as carried worldgen: a deep-ocean jigsaw structure, 13 template pools, 59 templates and the jar's ten processors.",
+      "description": "A Horizon port of [YUNG's Better Ocean Monuments 4.1.2](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) by YUNG GANG (**LGPL-3.0-only**), carried as worldgen data.\n\nThis is a **content-only** package: `kind = \"mod\"`, `api = \"0.2\"`, no Rust source and no `[native]` block. It carries the mod's own worldgen — one deep-ocean jigsaw structure, 13 template pools, 59 structure templates and one loot table — unchanged.\n\n**What the port does.** Upstream's ten Java structure processors flood the monument's interior with water, waterlog its slabs and stairs, and decorate it with prismarine slabs, oxidised copper, seagrass and sponges. This port expresses them as the game's own processor types (`horizon:flood_air`, `horizon:waterlog`, `horizon:keep_world_block`, `horizon:pick`, `horizon:yung_pillar`, `minecraft:rule`) instead of shipping Java, so the monument builds from the carried data with no code of its own.\n\n**Not yet ported.** There is no code to port — the mod is data plus ten processors. The one place this port could differ from upstream is a processor whose behaviour the engine does not offer exactly, and each mapping is recorded in the port's `notes.md`.\n\nUpstream's licence and notice travel inside the package. Pinned to Horizon `0b14f8a` and horizon-mixins `e59da90`.\n",
+      "authors": [
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_ocean_monuments",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betteroceanmonuments.png?v=731f5a57aa0b",
+      "categories": [
+        "adventure"
+      ],
+      "tags": [
+        "port",
+        "worldgen",
+        "structures"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betteroceanmonuments.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betteroceanmonuments-0.2.0/betteroceanmonuments.hmod",
+            "size": 882626,
+            "sha256": "7d96c43b53c11e687c018ab4114748708b90544e9d7a877106ea16d51555c52a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterstrongholds",
+      "kind": "mod",
+      "name": "YUNG's Better Strongholds",
+      "summary": "YUNG's Better Strongholds as carried worldgen: the jar's structure, pools, templates and vanilla rule processors, upgraded to Minecraft 26.3.",
+      "description": "A Horizon port of [YUNG's Better Strongholds 5.1.3](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) by **YUNGNICKYOUNG and Acarii** (**LGPL-3.0-only**), carried as worldgen data.\n\nThis is a **content-only** package: `kind = \"mod\"`, `api = \"0.2\"`, no Rust source and no `[native]` block. The jar's `assets/` and `data/` are upgraded to Minecraft 26.3, and the structure is carried as written — YUNG's jigsaw, size 15, start pool and start jigsaw, absolute `start_height` from −30 to 11, `max_distance_from_center` 116.\n\n**What still runs.** The vanilla `minecraft:rule` processors the port's lists precede are kept, so the mossy, cracked and infested weathering and the red-glass to TNT swap still happen.\n\n**Not yet ported**\n\n- **Vanilla strongholds still generate alongside ours.** Upstream suppresses them in a mixin; this pin has no `horizon:disables` key for a structure set, so both are placed.\n- **Eight Java structure processors are dropped** (ruin, banner, ore, armor stand, item frame, rare block, redstone, leg): a processor list holding an unknown type is refused whole, so the carry drops the unknown entries and keeps the vanilla rules they precede.\n- **`/locate structure stronghold` is not redirected** to `betterstrongholds:stronghold`; that is command behaviour, not data.\n- **`max_y: 60` and YUNG's `enhanced_terrain_adaptation` do not run** — only vanilla terrain adaptation applies, so the structure is not buried by its own kernel.\n\nUpstream's licence and notice travel inside the package. Pinned to Horizon `0b14f8a` and horizon-mixins `e59da90`.\n",
+      "authors": [
+        "YUNGNICKYOUNG",
+        "Acarii",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/betterstrongholds",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterstrongholds.png?v=f05a5d94031b",
+      "categories": [
+        "adventure"
+      ],
+      "tags": [
+        "port",
+        "worldgen",
+        "structures"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterstrongholds.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterstrongholds-0.2.0/betterstrongholds.hmod",
+            "size": 271035,
+            "sha256": "af46f8648342f25380cfe0739a819e15f8a768dc31e3e1c5c7b02797fc214022"
+          }
+        }
+      ]
+    },
+    {
+      "id": "betterwitchhuts",
+      "kind": "mod",
+      "name": "YUNG's Better Witch Huts",
+      "summary": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the…",
+      "description": "YUNG's Better Witch Huts, carried to Horizon: two jigsaw structures (witch huts and witch circles) with their templates, legs, mobs and chest loot, in the swamps.\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.",
+      "authors": [
+        "YUNGNICKYOUNG",
+        "Acarii",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/yungs_better_witch_huts",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/betterwitchhuts.png?v=dde37b6b8926",
+      "categories": [
+        "adventure"
+      ],
+      "tags": [
+        "port",
+        "worldgen",
+        "structures"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "betterwitchhuts.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/betterwitchhuts-0.2.0/betterwitchhuts.hmod",
+            "size": 36403,
+            "sha256": "a3e8391ddc8ccc87a122256e0b10e86751e396dca8829783a16858bc9fda9a87"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cratedelight",
+      "kind": "mod",
+      "name": "Crate Delight",
+      "summary": "Storage crates and bags for crops, fish and other foods: nine of an item in one block.",
+      "description": "Storage crates and bags for crops, fish and other foods: each holds nine of an item and crafts back into the nine.\n\n**Works on its own.** With [farmersdelight](https://playhorizon.dev/mods/farmersdelight) 0.5 or later installed too, the pumpkin slice crate is crafted from its pumpkin slices; with [expandeddelight](https://playhorizon.dev/mods/expandeddelight) 0.6 or later, the peanut crate and the salt and cinnamon bags from its peanuts, salt and ground cinnamon. Both are declared as optional dependencies.\n\n**Differences from the original:** The blueberry crate has a block model: the original jar has none, so it showed as the missing-model block. The recipes for Expanded Delight's items are in Crate Delight's namespace instead of Expanded Delight's, because a content package may only add files in its own namespaces. The blueberry crate is listed last in the creative tab.\n\nA port of [Crate Delight](https://github.com/axperty/cratedelight) 26.07.01-1.20-fabric by Axperty, published under its licence, MIT. The original copyright and licence notices are kept in the file (LICENSE, NOTICE).\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "Axperty"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/cratedelight",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/cratedelight.png?v=e7f70850b8e7",
+      "categories": [
+        "food",
+        "storage"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "26.07.01-horizon.3",
+          "published": "2026-11-19",
+          "changelog": "A content package checked against the unified farmersdelight 0.5.1. It no longer points at the retired farmersdelight_native: farmersdelight and expandeddelight are optional dependencies, used only by eight recipes. LICENSE and NOTICE are inside the package. The blueberry crate gets the block model the original lacks. The categories Food and Storage are back. Supersedes #698.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "cratedelight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/cratedelight-26.07.01-horizon.3/cratedelight.hmod",
+            "size": 194718,
+            "sha256": "77f2fd261c1dc23378a7f80c6e8fe3f5b43a99b751f8c2b07c22850f44fda8a8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "daybreak",
+      "kind": "shader",
+      "name": "Daybreak",
+      "summary": "Sun shadows, reflective water, waving plants, coloured light, sun rays and bloom, built to cost as little GPU time as possible.",
+      "description": "Daybreak is a shader pack in Horizon's own format. It runs inside Horizon's renderer, so Horizon's culling, batching and LOD stay in charge, and it adds as little GPU time as it can.\n\n- Sun and moon shadows with smooth edges\n- Warm sunlight, blue sky light in the shade, a dim blue night\n- Coloured block light: soul fire blue, redstone red, copper green, froglights\n- Light from torches in your hand (turn on Horizon's Dynamic lights in Extras)\n- Waving leaves, grass, flowers and crops\n- Water with waves, reflections, refraction and the sun's glint\n- A deeper sky with warm sunsets, sun rays, sun glare and haze\n- Mobs take the sun's shadow; the Nether and the End get their own light\n- Linear light and HDR on Horizon's final shader API 0.2\n\nEvery effect can be changed or turned off in the game: Options > Horizon Settings > Shader Packs > Shader Options. The quality is yours to pick there too: turn shadows off for the least GPU time, or choose the shadow map's detail (1024 to 4096) and distance (48 to 160 blocks). The defaults are soft shadows over 64 blocks with screen-space water reflections; the full water mirror is one switch away.\n\n## Which version do I take?\n\n- **0.4.0** is for Horizon Nightly 2026-11-18 or newer (the final shader API 0.2).\n- **0.3.0** is for older builds that still serve shader API 0.1. The Nightly no longer loads it.\nThe launcher offers the one your game can run.\n\nOriginal code, no Minecraft assets. Source: https://github.com/hildlabs/horizon-shaders",
+      "authors": [
+        "hildlabs"
+      ],
+      "owners": [
+        "hildlabs"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/hildlabs/horizon-shaders",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/daybreak.png?v=c62a02e20951",
+      "categories": [
+        "semi-realistic",
+        "shadows",
+        "medium"
+      ],
+      "tags": [
+        "shadows",
+        "water",
+        "reflections",
+        "waving-plants",
+        "sun-rays",
+        "bloom",
+        "lightweight"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/daybreak/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/daybreak/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/daybreak/3.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "published": "2026-11-18",
+          "changelog": "Daybreak 0.4.0 is Daybreak 0.3.0 for Horizon's final shader API 0.2, for the Horizon Nightly of 2026-11-18 and newer. That Nightly no longer loads API 0.1 packs, Daybreak 0.3 and older among them.\n\n- **Linear light and HDR.** API 0.2 hands every stage linear colours. Daybreak keeps its look by lighting and grading in the same space as before, bloom is filtered and added in linear light, and highlights above white are kept for HDR displays. Ported by Abeansits.\n- **Final API 0.2 inputs.** Daybreak draws terrain from `shaded_tint` and finds the water's surface by its normal, so it stays off the terrain look storage that reading `tint`, `shade`, `ao` or `face` turns on (more terrain memory and a world reload when the pack starts).\n- Everything 0.3.0 brought: coloured light only where it is coloured (fewer stutters), screen-space water reflections, sharper and cheaper shadows.\n\nOn the Nightly of 2026-11-13 and older, stay on Daybreak 0.3.0.\n\nRelease notes: https://github.com/hildlabs/horizon-shaders/releases/tag/v0.4.0",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "daybreak-0.4.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/daybreak-0.4.0/daybreak-0.4.0.hshader",
+            "size": 271467,
+            "sha256": "f73cbd7a460afb353d08ff84e2141c36138d9fb7a5e5356b07c6da57c356c8ab"
+          }
+        }
+      ]
+    },
+    {
+      "id": "emojiful_twemoji",
+      "kind": "resourcepack",
+      "name": "Emojiful (Twemoji pack)",
+      "summary": ":short_name: in chat shows the emoji (Twemoji), with completions as you type.",
+      "description": "**This mod has two parts, and you need both.** This is the resource pack (the emoji images); install [the other one](https://playhorizon.dev/mods/emojiful) too.\n\n:short_name: in chat shows the emoji (Twemoji), with completions as you type.\n\n**Differences from the original:** Emoji codes become images only in chat messages, not on signs, books, names or in the chat box while typing. The images come in a separate resource pack that has to be enabled. There is no emoji picker button, no Emojiful custom or GIF emoji, no datapack emoji and no profanity filter. A code split across text colours stays as text.\n\nA port of [Emojiful](https://github.com/InnovativeOnlineIndustries/Emojiful) 4.2.0 by HorizonStudio, published under its licence, MIT. Original copyright and licence notices are kept in the file.\n\nEmoji graphics: Twemoji, Copyright 2020 Twitter, Inc and other contributors, and jdecked/twemoji contributors, licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/), taken from iamcal/emoji-data's sheet_twitter_32_clean.png (https://github.com/iamcal/emoji-data, MIT). The images are cut into font sheets by tools/emojiful_port.py; they are otherwise unchanged.\n\nNo Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "HorizonStudio"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/emojiful",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/emojiful_twemoji.png?v=501f51934d46",
+      "categories": [
+        "fonts",
+        "gui"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "published": "2026-11-11",
+          "changelog": "First release.",
+          "api": "97",
+          "game": "26.3",
+          "file": {
+            "name": "emojiful_twemoji-0.1.1.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/emojiful_twemoji-0.1.1/emojiful_twemoji-0.1.1.zip",
+            "size": 2590777,
+            "sha256": "3352ee13d1f07122bca40252c62cf52de04d4c30c74b13518c32321c90dd5faf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ender_undertow",
+      "kind": "datapack",
+      "name": "Ender Undertow",
+      "summary": "An Enderman behind an underground miner can lift them off the floor and blink them into a nearby cave.",
+      "description": "In Overworld survival, mining stone or ore with an Enderman close behind you can trigger an eight-tick lift followed by a short teleport. Turning to face it or keeping a wall between you prevents the pickup.\n\nThe pack looks for solid ground, headroom and an adjacent walkable space, then checks the destination again before arrival. If the original Enderman moves away, the carry ends. Each pickup starts a two-minute cooldown. Modpack authors can tune the default one-in-eight chance with a scoreboard setting.\n\n\n**Installing Ender Undertow on Horizon 26.3**\n\n- **Ender Undertow** (this listing) — World data pack for the mining and teleport encounter. It works on its own.\n- [Cinematic](https://playhorizon.dev/mods/ender_undertow_cinematic) — Native mod for the camera turn, lowered hands and color fade. Install on the host and each participating client, then opt in with `/trigger eu.scene set 1`.\n- [Resources](https://playhorizon.dev/mods/ender_undertow_resources) — Client resource pack for the Gentleman’s voice and wardrobe and the lingering portal sound. Enable it in Resource Packs.\n- [Focus](https://playhorizon.dev/mods/ender_undertow_focus) — Optional client shader for blur and warble during the cinematic. Select it in Shader Packs.\n\n[Download all four in one ZIP and see installation instructions](https://michado.dk/projects/ender-undertow/#install).",
+      "authors": [
+        "Fnux8890"
+      ],
+      "owners": [
+        "Fnux8890"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Fnux8890/ender-undertow",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/ender_undertow.png?v=e091174edea1",
+      "categories": [
+        "game-mechanics"
+      ],
+      "tags": [
+        "enderman",
+        "mining",
+        "survival",
+        "teleportation"
+      ],
+      "key": "RWTXlLLUSOJS7XRVRqmgOEH3c0rwDY/1CqXd64/Debkiy6bJOe0mzt4K",
+      "versions": [
+        {
+          "version": "0.2.0-beta.1",
+          "published": "2026-11-21",
+          "changelog": "Adds Rift and Gentleman encounters, safe home and diamond overlook landings, and optional cinematic cues.",
+          "api": "121",
+          "game": "26.3",
+          "file": {
+            "name": "ender-undertow-horizon-data-26.3-beta.1.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/ender_undertow-0.2.0-beta.1/ender-undertow-horizon-data-26.3-beta.1.zip",
+            "size": 91178,
+            "sha256": "b4cc7c793a72ef9b47972e24889c91bb10aa3cf5586f43f5e6f2ba826aff0276",
+            "signature": "untrusted comment: signature from minisign secret key\nRUTXlLLUSOJS7Z/fwlABadX5crEEzwp9iwZpFZWDkGnNRwB2kPWg1WA0kvF7/xg4TXPoWRy/R6skebGkOcV1v751pq4gbW6j0Ag=\ntrusted comment: timestamp:1795260625\tfile:ender-undertow-horizon-data-26.3-beta.1.zip\thashed\n+B6u2OOmk3QN/neGH8CFReREod8ZWVezL1vs3xqdaBy+uG9vqh/6PzSBxLaR5xBzl7A4RkRbVXic6kLjz/LTAw==\n"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "published": "2026-11-20",
+          "changelog": "First public release. Checks Enderman identity, reach and cave landing safety.",
+          "api": "121",
+          "game": "26.3",
+          "file": {
+            "name": "ender-undertow-0.1.1.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/ender_undertow-0.1.1/ender-undertow-0.1.1.zip",
+            "size": 11584,
+            "sha256": "f985e8a12fed1d527883796eab213d4b397d4d752180ed0f12a868cc6b08e8c7",
+            "signature": "untrusted comment: signature from minisign secret key\nRUTXlLLUSOJS7Xq7a7wX3tisdjYKyixVdfWXDz/A/2f3df+INCjtYQo5h80gQTFR6ur/qiicpz/FE/3tYYfUoKlvm7cmEYHX/w4=\ntrusted comment: timestamp:1795259527\tfile:ender-undertow-0.1.1.zip\thashed\na1PORGcZJKP7HLgnuASp/S/mWOAF6Ptk7ETIt/XXBlJTJx4CVzfV4mNmq+QhLziswkEHJ9mrDX/W1YeAkOnEBw==\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ender_undertow_focus",
+      "kind": "shader",
+      "name": "Ender Undertow Focus",
+      "summary": "Optional teleport blur and warble for Ender Undertow Cinematic. Your sight clears from the center outward.",
+      "description": "Focus adds a brief screen effect to the Ender Undertow teleport. The cave wavers, then sharpens from the center out. Outside the encounter it passes the scene through unchanged. [Watch the animated effect on a still cave scene](https://github.com/Fnux8890/ender-undertow/blob/23b193cc5d7c5e100919fe6612bdd8e7e4854fc4/media/listings/focus-recovery.gif).\n\nThe targeted Horizon 26.3 Nightly lets you select one shader pack at a time. Select Focus for this effect, or keep your usual shader selected to play the encounter with its camera turn, hand motion and color fade.\n\n**Installing Ender Undertow on Horizon 26.3**\n\n- [Ender Undertow](https://playhorizon.dev/mods/ender_undertow) — World data pack for the mining and teleport encounter. It works on its own.\n- [Cinematic](https://playhorizon.dev/mods/ender_undertow_cinematic) — Native mod for the camera turn, lowered hands and color fade. Install on the host and each participating client, then opt in with `/trigger eu.scene set 1`.\n- [Resources](https://playhorizon.dev/mods/ender_undertow_resources) — Client resource pack for the Gentleman’s voice and wardrobe and the lingering portal sound. Enable it in Resource Packs.\n- **Focus** (this listing) — Optional client shader for blur and warble during the cinematic. Select it in Shader Packs.\n\n[Download all four in one ZIP and see installation instructions](https://michado.dk/projects/ender-undertow/#install).",
+      "authors": [
+        "Fnux8890"
+      ],
+      "owners": [
+        "Fnux8890"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Fnux8890/ender-undertow/tree/2c5491918c87dcce0e9e8ae3527d238beb14da5f",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/ender_undertow_focus.png?v=e091174edea1",
+      "categories": [
+        "atmosphere"
+      ],
+      "tags": [
+        "enderman",
+        "mining",
+        "survival",
+        "teleportation"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/ender_undertow_focus/recovery.jpg"
+      ],
+      "key": "RWTXlLLUSOJS7XRVRqmgOEH3c0rwDY/1CqXd64/Debkiy6bJOe0mzt4K",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "published": "2026-11-21",
+          "changelog": "Cinematic beta with the full MIT notice in this standalone download.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "ender_undertow_focus.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/ender_undertow_focus-0.1.1/ender_undertow_focus.hshader",
+            "size": 1617,
+            "sha256": "a222505a3d39ceca10e8aee107e40c60196afa6cceab6cf8bdbcbf4ecb200024",
+            "signature": "untrusted comment: signature from minisign secret key\nRUTXlLLUSOJS7QJU6zAkaxerMFyYIN/IGZUj02JtbL6+zqfAeq+/A5nSKZpSokYpSbiQvBnTUQvM02cFBmTJr/F5A+3xU+mlbQk=\ntrusted comment: timestamp:1795292611\tfile:ender_undertow_focus.hshader\thashed\nJFbd/9ciHCjRtJh5aJhLL9I1UqaZY/OHSbOLmXX3/TBI/Tul7TM5vbDfvRFPHUoXqUJakw9kaEu+/TohYbzOAg==\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ender_undertow_resources",
+      "kind": "resourcepack",
+      "name": "Ender Undertow Resources",
+      "summary": "The Gentleman brings his bowler hat, moustache and a very polite apology to Ender Undertow.",
+      "description": "Enable this companion resource pack alongside the Ender Undertow beta world data pack for the encounter sounds and wardrobe.\n\n**Installing Ender Undertow on Horizon 26.3**\n\n- [Ender Undertow](https://playhorizon.dev/mods/ender_undertow) — World data pack for the mining and teleport encounter. It works on its own.\n- [Cinematic](https://playhorizon.dev/mods/ender_undertow_cinematic) — Native mod for the camera turn, lowered hands and color fade. Install on the host and each participating client, then opt in with `/trigger eu.scene set 1`.\n- **Resources** (this listing) — Client resource pack for the Gentleman’s voice and wardrobe and the lingering portal sound. Enable it in Resource Packs.\n- [Focus](https://playhorizon.dev/mods/ender_undertow_focus) — Optional client shader for blur and warble during the cinematic. Select it in Shader Packs.\n\n[Download all four in one ZIP and see installation instructions](https://michado.dk/projects/ender-undertow/#install).",
+      "authors": [
+        "Fnux8890"
+      ],
+      "owners": [
+        "Fnux8890"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Fnux8890/ender-undertow/tree/2c5491918c87dcce0e9e8ae3527d238beb14da5f",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/ender_undertow_resources.png?v=e091174edea1",
+      "categories": [
+        "audio",
+        "entities"
+      ],
+      "tags": [
+        "enderman",
+        "mining",
+        "survival",
+        "teleportation"
+      ],
+      "key": "RWTXlLLUSOJS7XRVRqmgOEH3c0rwDY/1CqXd64/Debkiy6bJOe0mzt4K",
+      "versions": [
+        {
+          "version": "0.1.0-beta.2",
+          "published": "2026-11-21",
+          "changelog": "Cinematic beta with the full MIT notice in this standalone download.",
+          "api": "97.1",
+          "game": "26.3",
+          "file": {
+            "name": "ender-undertow-horizon-resources-26.3-beta.2.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/ender_undertow_resources-0.1.0-beta.2/ender-undertow-horizon-resources-26.3-beta.2.zip",
+            "size": 49410,
+            "sha256": "52e7a4ef0f6a14eba05dd8956112c63e61e1170338f407bf0cebbf61b39d06b5",
+            "signature": "untrusted comment: signature from minisign secret key\nRUTXlLLUSOJS7SaFJNanTW7V9kOFuTPCoydbobcS/eVThX5b/3Iqry6VooacHbKtz6dgJwSraMDEerJCqALHNCBXfYMA8TMTegk=\ntrusted comment: timestamp:1795292611\tfile:ender-undertow-horizon-resources-26.3-beta.2.zip\thashed\n78snhfqKU0GhxEmtNO8sEJjS3z8YCpeE6PLLX1aAY80Ak1Z26gZETSqeRl792hIanU4/Y6qCqzmXpaCm9icxCQ==\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ends_delight",
+      "kind": "mod",
+      "name": "End's Delight",
+      "summary": "End foods for Farmer's Delight: shulker, dragon and chorus dishes, the End Stove, knives (needs Farmer's Delight 0.5 or later).",
+      "description": "End foods for Farmer's Delight: shulker, dragon, endermite and chorus dishes, the End Stove, three feasts, the dragon leg, the chorus fruit pie, the chorus succulent and four knives.\n\n**Needs** [farmersdelight](https://playhorizon.dev/mods/farmersdelight) 0.5 or later installed too (declared as a dependency, so the game names it if it's missing). Its End Stove, feasts, sneak-teleporting foods, recipes and mob drops run on that package's code.\n\n**Differences from the original:** The dragon tooth knife does no extra damage to End mobs. Enderman gristle teleports you like a chorus fruit, up to 16 blocks around, where the Java mod sends you higher with less fall damage. Teleporting foods have no cooldown afterwards. The chorus succulent gives the same light at every size.\n\nA port of [End's Delight](https://github.com/FoggyHillside/End-s-Delight) refabricated-1.20.1-2.5 by FoggyHillside, published under its licence, MIT. The original copyright and licence notices are kept in the file (LICENSE, NOTICE).\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "FoggyHillside"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/ends_delight",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/ends_delight.png?v=1daceb452aa4",
+      "categories": [
+        "food"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "2.5-horizon.4",
+          "published": "2026-11-19",
+          "changelog": "A content package for the unified farmersdelight 0.5: the dependency is declared (`farmersdelight = \"^0.5\"`) in place of the retired farmersdelight_native, the upstream link is filled in, LICENSE (the original repository's) and NOTICE are inside the package, and it was tested with farmersdelight 0.5.1. Supersedes #700.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "ends_delight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/ends_delight-2.5-horizon.4/ends_delight.hmod",
+            "size": 210208,
+            "sha256": "f5b2d292107a6c161d6d49ebe2cb3942b99275b882d3917915a269b01e505c25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "factory_blocks",
+      "kind": "mod",
+      "name": "Factory Blocks",
+      "summary": "49 industrial decorative blocks — panels, grates, vents, pipes and hazard stripes — for Horizon.",
+      "description": "A port of [Factory Blocks](https://github.com/matthewperiut/factory_blocks) by\nslaincow for Horizon: 49 industrial decorative blocks — factory panels, grating,\nvents, pipes, hazard stripes, riveted plates and machinery faces.\n\n- Craft them from the mod's own recipes and build with them; every block is a\n  full cube with the upstream textures and models.\n- The OptiFine CTM (connected-texture) data is carried, so connected-texture\n  resource packs shade them like the original.\n\nThis is a data-tier carry: no block entity and no behaviour hooks. MIT — the\nmod's own loader metadata declares MIT, its Modrinth page lists CC0-1.0, and the\ndiscrepancy is recorded in the port repository's LICENSE and LICENSE-NOTICE.md;\noriginal copyright and licence notices are kept there.\n",
+      "authors": [
+        "slaincow",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/factory_blocks",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/factory_blocks.png?v=fb182ec21ee5",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "port",
+        "building",
+        "blocks",
+        "industrial"
+      ],
+      "versions": [
+        {
+          "version": "1.4.2",
+          "published": "2026-11-09",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "factory_blocks.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/factory_blocks-1.4.2/factory_blocks.hmod",
+            "size": 776638,
+            "sha256": "520ad2ca64d2d4a0711a56f538074be64ab9a19337dae018bfee625e8672e43b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fluxxy_pvp",
+      "kind": "mod",
+      "name": "Fluxxy's PvP Pack",
+      "summary": "PvP helpers in one mod: low fire, food info, armour HUD, item counters, damage indicator and elytra pitch.",
+      "description": "Client-side helpers for PvP, each with its own switch in Options > Mods > Fluxxy's PvP Pack.\n\n- **Low fire**: while you burn, the fire overlay is drawn lower on the screen, so it hides less of the view (Low,\n  Lower or Lowest).\n- **Food info**, as AppleSkin shows it: the saturation outlines over the hunger bar and the exhaustion bar under it,\n  both from the server; with food in hand, the hunger, saturation and hearts eating it would give, flashing; a food's\n  hunger and saturation in its tooltip. The exhaustion bar needs the mod on the server too (single player has it).\n- **Elytra pitch**: while gliding, the angle you look at under the crosshair.\n- **Armor HUD**: the armour you wear and its durability in slots left of the hotbar (only drawn, never clickable).\n- **Item counters**: golden apples, ender pearls, totems, arrows, potions and cobwebs you carry, bottom right.\n- **Damage indicator**: how many hearts a hit took, above your hearts, for a moment.\n\nIt only draws on your screen: nothing changes how the game plays. Food info is ported from\n[AppleSkin](https://github.com/squeek502/AppleSkin) by squeek502 (public domain, the Unlicense): its pixels and its\nlayout. The other helpers are this mod's own code, on ideas from PVP Essentials, \"low fire\" packs and elytra HUD mods. English and French.\n\nA WebAssembly mod: install it from the launcher's Mods page, with nothing to build.\n",
+      "authors": [
+        "fluxxy33"
+      ],
+      "owners": [
+        "fluxxy33"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/fluxxy33/fluxxy-pvp-pack",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/fluxxy_pvp.png?v=32c8e3ccce83",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "pvp",
+        "hud",
+        "fire",
+        "hunger",
+        "saturation",
+        "elytra",
+        "armor",
+        "counter"
+      ],
+      "key": "RWQnIFtA7/srIncsnAajOFynZXh4zjq4YeCe/WPETz7FaDl6TzCVvf55",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "published": "2026-11-22",
+          "changelog": "The health estimate ends on a food with next to no saturation (a data pack's), where it could loop until the sandbox stopped the mod.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "fluxxy_pvp-1.0.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/fluxxy_pvp-1.0.1/fluxxy_pvp-1.0.1.hmod",
+            "size": 2901491,
+            "sha256": "0c765746ebdfc8737495861af2ea93c4e15cc0c7b3df4049f2fa7047b47bab1b",
+            "signature": "untrusted comment: signature from minisign secret key\nRUQnIFtA7/srIrQDRaxDz1QyxMDdg/7d+MZuobDUwLHyuJBUE68fVzyn9sjtK5FchyTcHSgf7cSNduWvZgCIuyDYzr9U/7WAcwo=\ntrusted comment: timestamp:1795339964\tfile:fluxxy_pvp-1.0.1.hmod\thashed\nWoJ85k7OYY+3RjFMeue6IQ9xabfp3QXqv9ApaMTvsPkuDUySop09bQKtZTRdSPz98i6LWglEwxmF8MI2I/kECA=="
+          }
+        },
+        {
+          "version": "1.0.0",
+          "published": "2026-11-20",
+          "changelog": "First version: low fire, food info, elytra pitch, armour HUD, item counters and damage indicator.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "fluxxy_pvp-1.0.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/fluxxy_pvp-1.0.0/fluxxy_pvp-1.0.0.hmod",
+            "size": 2901013,
+            "sha256": "437aa0fccaf9d39f56d7c3bfaa0b5dd98af56735e9de5a9cbe0848507b77d61c",
+            "signature": "untrusted comment: signature from minisign secret key\nRUQnIFtA7/srIiZZMxsEl7zqKt8UlxT0XRMt6/i63/+EYj+u/G/Ie07oAmUf+BE7Sajgli00P7u4ywG88KrV2gC4SJnn0YzhigU=\ntrusted comment: timestamp:1795268093\tfile:fluxxy_pvp-1.0.0.hmod\thashed\nSgVfVxq7JG3CJFXSGlaUsuGQcCLPwLTOvjpYWrNtWLCS6Nhs19LxAoI3Deen9mrk0cby5HQQx+7XkhXo9IJKBQ=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "founders_journal",
+      "kind": "datapack",
+      "name": "Chapterloom: Founders",
+      "summary": "Optional settlement quests for Horizon 26.3. Recipes stay available unless a modpack author adds a quest requirement.",
+      "description": "You can play Founders at your own pace. The chapter leaves your crafting recipes available even if you skip every quest.\n\nStart a settlement and follow its progress from a crafting table to tools, a hearth and fields. Obtain a crafting table to complete Set Up Camp and earn 10 XP.\n\nThis download installs the Founders chapter data in your world. For the book and its Claim reward button, build the [matching Chapterloom runtime](https://github.com/Fnux8890/chapterloom/tree/v1.1.2-beta.1#build-the-beta-runtime). Press L to open it. Single-player works offline after setup. Multiplayer uses the same patched build on the host and clients.\n\nModpack authors can choose which recipes require a completed quest. The second screenshot shows the Expert example, where completing Set Up Camp unlocks the blast furnace. Players can claim their reward later. [See the crafting rule and how to add it to a modpack](https://github.com/Fnux8890/chapterloom/blob/v1.1.2-beta.1/docs/quest-gated-crafting.md).\n",
+      "authors": [
+        "Fnux8890"
+      ],
+      "owners": [
+        "Fnux8890"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Fnux8890/chapterloom/tree/v1.1.2-beta.1",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/founders_journal.png?v=6e6c0a1289da",
+      "categories": [
+        "game-mechanics",
+        "utility"
+      ],
+      "tags": [
+        "quests",
+        "progression",
+        "settlement",
+        "journal"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/founders_journal/journal.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/founders_journal/expert-crafting.png"
+      ],
+      "versions": [
+        {
+          "version": "1.1.2-beta.1",
+          "published": "2026-11-20",
+          "changelog": "First public beta of the Founders settlement chapter.",
+          "api": "121",
+          "game": "26.3",
+          "file": {
+            "name": "founders_journal-1.1.2-beta.1.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/founders_journal-1.1.2-beta.1/founders_journal-1.1.2-beta.1.zip",
+            "size": 7224,
+            "sha256": "e869b78fc0bfd0dec0b17bad5c228b9034a48c19b0abf15de68b2580702205b5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy_sky",
+      "kind": "shader",
+      "name": "Hipped´s Galaxie Shader",
+      "summary": "A galaxy night sky with turning planets, volumetric clouds, sun shafts, rainbows, puddles, water waves and glowing Nether and End skies.",
+      "description": "A shader pack for Horizon (shader API 0.2) that turns the sky into a galaxy and brings weather, light and water to life.\n\n**Sky**\n- Night: a painted galaxy with glowing nebulae, a blue gas giant with four turning moons, twinkling stars, rare shooting stars and an aurora in cold biomes.\n- The moon: a round, cratered moon with dark seas and real phases (full, half, crescent, new) instead of Minecraft's square one, with a soft terminator and earthshine.\n- Now and then a great comet that stays for several nights: a bright head in a green coma, a broad curved dust tail with striations and a faint blue ion tail.\n- Day: a deep blue scattered-light sky with volumetric clouds. Some days are clear, some overcast; clouds cast shadows and let sun shafts through their gaps.\n- After rain: rainbows (sometimes a double one), fog bows on damp mornings, rare solar and lunar eclipses with a corona.\n\n**World**\n- Sun and moon shadows; torches and other light sources fill the shadows around them.\n- Coloured block light (lava orange, soul fire blue, redstone red) and light from held torches with Horizon's Dynamic lights.\n- Leaves, grass and flowers sway in the wind; sunlight shines through leaves.\n- Rain darkens the ground and leaves reflecting puddles that dry over a few minutes; rain rings and sheet lightning in storms.\n- Water with waves, refraction, depth colour, foam, caustics and a mirror; light shafts and floating specks under water.\n- Bloom, biome-tinted haze, auto exposure and a filmic tone curve; optional depth of field, motion blur and chromatic aberration.\n\n**Nether and End**\n- The Nether glows in each biome's colour, lit from below by the lava sea, with heat shimmer, rising embers and an animated portal.\n- The End gets a black hole with a glowing accretion disc over a drifting violet nebula.\n\nEvery effect has its own option on the pack's options page. Needs a Horizon build that serves shader API 0.2; it is made for a strong GPU (tested on an RTX 4060 Ti).\n\nAll textures are painted by the pack's own generator (skygen, in the source repository); nothing comes from Minecraft.",
+      "authors": [
+        "HippedPainter68"
+      ],
+      "owners": [
+        "HippedPainter68"
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "source": "https://github.com/HippedPainter68/hippeds-galaxie-shader",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/galaxy_sky.png?v=9535ded6af2b",
+      "categories": [
+        "fantasy",
+        "atmosphere",
+        "high"
+      ],
+      "tags": [
+        "galaxy",
+        "sky",
+        "clouds",
+        "planets",
+        "stars",
+        "water",
+        "rain",
+        "weather",
+        "nether",
+        "end"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/galaxy_sky/6.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "published": "2026-11-22",
+          "changelog": "- A round, cratered moon with real phases instead of Minecraft's square moon, with a soft terminator and earthshine.\n- A fuller comet: a broad, curved dust tail with striations, a green coma and a faint blue ion tail.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "galaxy_sky-1.1.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/galaxy_sky-1.1.0/galaxy_sky-1.1.0.hshader",
+            "size": 2873712,
+            "sha256": "2ef6c01f0bc508aba4aec90b81b43efe25c94451ed644dbb18407ac9dc97f084"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "published": "2026-11-18",
+          "changelog": "First release.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "galaxy_sky-1.0.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/galaxy_sky-1.0.0/galaxy_sky-1.0.0.hshader",
+            "size": 2872830,
+            "sha256": "0ae1c1a858e63710af198bdbb981f749e3e0401c3ca1b9456ae71bc58f21db28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gleaming_ores",
+      "kind": "resourcepack",
+      "name": "Gleaming Ores",
+      "summary": "Animated, glowing ores: a shine sweeps across every ore, so you spot them in the dark. No mods needed",
+      "description": "Ores that shine. Every ore gets new, animated specks that glow in their own colours, so they stand out in a dark cave: cyan diamonds, green emeralds, gold nuggets, red redstone and more.\n\n- **Every ore**: coal, iron, copper, gold, redstone, emerald, lapis and diamond (stone and deepslate), Nether gold and Nether quartz.\n- **Animated shine**: every few seconds a band of light sweeps across each ore, each block at its own moment, so a vein shimmers in waves.\n- **Glow**: the specks are drawn at full brightness in the dark. They don't light up the cave around them.\n- **Variety**: two layouts per ore, turned at random, so veins don't repeat.\n- **Your stone stays yours**: the stone, deepslate and netherrack under the specks are your game's own (or your texture pack's), so ores always match the blocks around them.\n- **No mods needed**: it works in Horizon as it is.\n\n**Fair play:** only ores you can already see gleam; nothing shows through stone, so it's not an X-ray pack. Some servers have their own rules about ore-highlighting packs: check them before you play there.\n\nAll the speck art and the icon are Gleaming Ores' own: the pack contains no Minecraft textures.\n\nSource: https://github.com/selfmonoraque5/gleaming-ores",
+      "authors": [
+        "selfmonoraque5"
+      ],
+      "owners": [
+        "selfmonoraque5"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/selfmonoraque5/gleaming-ores",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/gleaming_ores.png?v=1f22669cc62a",
+      "categories": [
+        "blocks",
+        "16x",
+        "vanilla-like"
+      ],
+      "tags": [
+        "ores",
+        "glowing",
+        "animated",
+        "emissive",
+        "mining",
+        "shine"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "published": "2026-11-11",
+          "changelog": "First release",
+          "api": "84",
+          "game": "26.3",
+          "file": {
+            "name": "gleaming_ores-1.0.0.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/gleaming_ores-1.0.0/gleaming_ores-1.0.0.zip",
+            "size": 60224,
+            "sha256": "22674c39067cbe136c947640765c5514c75433b00abf39bd466f056926abe517"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gravestone",
+      "kind": "mod",
+      "name": "Gravestone (assets)",
+      "summary": "Gravestone block, 3D model, obituary item, textures, and EN/RU localizations for Gravestone. Requires the Gravestone native mod.",
+      "description": "The content module (`gravestone.hmod`) for **Gravestone**, providing the `gravestone:gravestone` block, 3D gravestone model, `gravestone:obituary` item, GUI assets, and English/Russian localizations.\n\n> **Important:** This is the asset/content pack only. For grave spawning on death, inventory restoration, and the readable obituary book screen to work, you must also install the **`gravestone_core`** native mod (`.hnmod`).\n\n### Credits & License\n- **wareal-nah** — Horizon implementation & obituary textures (MIT)\n- **PneumonoIsNotAvailable** — Gravestone 3D model and block/item textures from [Gravestones](https://github.com/PneumonoIsNotAvailable/Gravestones) (MIT)",
+      "authors": [
+        "wareal-nah",
+        "PneumonoIsNotAvailable"
+      ],
+      "owners": [
+        "wareal-nah"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/wareal-nah/gravestone-horizon#english",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/gravestone.png?v=1c0fbcf449b7",
+      "categories": [
+        "game-mechanics",
+        "storage",
+        "utility"
+      ],
+      "tags": [
+        "gravestone",
+        "grave",
+        "death",
+        "inventory",
+        "obituary",
+        "qol"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/gravestone/1.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/gravestone/2.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "published": "2026-11-15",
+          "changelog": "Initial release (v1.0.0).\n- Gravestone block, 3D model, obituary item, textures, and EN/RU localizations (requires `gravestone_core` native mod).",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "gravestone-1.0.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/gravestone-1.0.0/gravestone-1.0.0.hmod",
+            "size": 8018,
+            "sha256": "2695c4885fedfe252271229cc33e771720c44b3c9b5f9230cb10b0b20e9da78f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guard_villagers",
+      "kind": "mod",
+      "name": "Guard Villagers",
+      "summary": "Villages raise iron-armored guards who defend the town and rally when one of their own is hit.",
+      "description": "Your villages can fight back. Guard Villagers adds armed guards on top of the villagers a town already has: two for every three residents. Farmers, librarians and toolsmiths keep their trades while patrols form around them.\n\nGuards wear iron armour and carry a sword, a sword and shield, or a crossbow. They hunt hostile mobs, and striking one brings the rest of that village running. Villages share spare guards when one has lost residents, and babies born near a garrison can become guards when it is short-handed.\n\nThis release is a sandboxed WebAssembly mod: install it on the launcher's Mods page with nothing to build. It runs on both the client and the server; host and guests need it installed for the same village rules to apply. Built on the pinned Horizon `0b14f8a` SDK.\n\n*WebAssembly mods are sandboxed and cannot touch your files or the network.*\n\nSource and build guide: https://github.com/CGRLabs/guard-villagers/tree/v0.8.0-hmod/hmod\n",
+      "authors": [
+        "CGRLabs"
+      ],
+      "owners": [
+        "CGRLabs"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/CGRLabs/guard-villagers/tree/v0.8.0-hmod/hmod",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/guard_villagers.png?v=7db88f5f4709",
+      "categories": [
+        "game-mechanics",
+        "utility"
+      ],
+      "tags": [
+        "villagers",
+        "village",
+        "guards",
+        "combat",
+        "defence",
+        "survival",
+        "vanilla-friendly"
+      ],
+      "key": "RWSjKGIJUKKXHvvhxzNN2VPPrXSEr47JXVgGpCwrOOHoneuQjTWWvk1g",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "published": "2026-11-21",
+          "changelog": "First WebAssembly `.hmod` release after the `.hnmod` format was retired. Full village grouping, guard hiring, iron gear, combat goals, baby promotion and surplus rebalancing ported to the mod API. Combat goals are now installed once per live entity rather than on every server tick, so a loaded village no longer grows its goal selectors without bound, and village reassignment clears every coordinate tag so a guard can no longer read back a mixed village key. 15 unit tests, source check and signed package check pass.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "guard_villagers-0.8.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/guard_villagers-0.8.0/guard_villagers-0.8.0.hmod",
+            "size": 2671202,
+            "sha256": "733c371035aa40b148abdaace7c5979b9e3f2314c4aab67e4b3e3545cc1922f7",
+            "signature": "untrusted comment: signature from minisign secret key\nRUSjKGIJUKKXHhnq/4WoqSujIUpMn1v+8BzSvZoBt/57LV2ZWyfL+47TCLWnuyJasW8HGPVZKJYQiAMxgIKy8RaNMLUkOpJc/g4=\ntrusted comment: timestamp:1795252721\tfile:guard_villagers-0.8.0.hmod\thashed\nO5e2fbjP6RWr8DE7Slyxbw/OHgNzHVpOC0Ii2EVxry5M3C+tvv3TAecqfakyuZNeHauOdkMIq72qvIxBwwcnAg=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "jade_horizon",
+      "kind": "mod",
+      "name": "Jade for Horizon",
+      "summary": "Shows what you are looking at: the block or entity under the crosshair, its mod, and details like growth, health and contents.",
+      "description": "An unofficial Horizon port of [Jade](https://github.com/Snownee/Jade) by Snownee. Jade is a Java NeoForge mod that can't run in Horizon: this port rewrites its main features in Rust, as a WebAssembly mod on the mod SDK.\n\nA tooltip at the top of the screen shows what the crosshair is on:\n\n- **Blocks**: icon, name, originating mod; crop growth; beehive honey and bees, composter level, respawn anchor charges, farmland moisture, egg hatching, cake slices; redstone power, repeater delay, comparator mode, lever state; note block, jukebox disc, spawner mob; container contents (merged by item, up to 18 icons); furnace and brewing stand progress; whether your held item can harvest the block; a mining progress bar.\n- **Entities**: name, health, originating mod; animal growth, breeding cooldown and love mode, time to the next egg; tamed animal owner; horse speed and jump height, llama strength; villager profession and level, zombie villager cure time; active effects; item frame contents; primed TNT fuse.\n\nNumpad 0 shows or hides the tooltip (rebindable in Options > Controls). Theme (Vanilla, Dark, Light, Waila), position, size and one toggle per kind of information are in Options > Mods > Jade for Horizon > Config.\n\n**What it does and doesn't do.** On the client it only reads what the player is looking at and draws on the HUD. Health, animal, villager and horse data, effects, container contents and furnace/brewing progress are only known to the server: when the mod is also installed on the server, the client asks for them a few times per second over the mod's own payloads (`jade_horizon:peek_entity` and `jade_horizon:peek_block`, answered with `jade_horizon:entity_info` and `jade_horizon:block_info`), only for a target within 24 blocks, and the server answers with that target's data. A locked container (vanilla `lock`, on it or on the other half of a double chest) has its contents left out, for every player. Nothing else is sent, and it makes no other network access. Without the mod on the server, the tooltip still works without those lines. It doesn't change the world or any block, item or entity.\n\nNot ported from Jade: its hundreds of integrations with other Java mods (Create, Mekanism…), which have no Horizon counterpart.\n\nLicence: CC BY-NC-SA 4.0, like Jade. Jade is the work of Snownee and contributors; the original licence and credits are in the package's LICENSE and NOTICE files. Not affiliated with Snownee.\n",
+      "authors": [
+        "Pierddev"
+      ],
+      "owners": [
+        "Pierddev"
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "source": "https://github.com/Pierddev/jade-horizon",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/jade_horizon.png?v=3731c62c932c",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "hud",
+        "tooltip",
+        "waila",
+        "jade",
+        "port",
+        "qol"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/jade_horizon/1.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/jade_horizon/2.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/jade_horizon/3.png"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "published": "2026-11-21",
+          "changelog": "First release, for Horizon Nightly 0a875da. A locked container's contents are never sent.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "jade_horizon-0.1.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/jade_horizon-0.1.1/jade_horizon-0.1.1.hmod",
+            "size": 2940602,
+            "sha256": "5a5add34467793053d0e59d12e3d3da7efa422f46d99512983213192609a4aa5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "karak_house",
+      "kind": "mod",
+      "name": "Karak Tea",
+      "summary": "Discover Karak Houses in villages and enjoy six drinks with special powers.",
+      "description": "Discover Karak Houses in newly generated villages, with five designs inspired by their surroundings. Meet the Karak Seller and choose from six drinks with distinct powers. A regular Karak Tea costs one emerald, and sellers sometimes offer a complimentary cup. Drinks have individual timers and can be combined.\n\nInstall the mod in Horizon 26.3, enable Karak Tea under Options > Mods, restart, and explore newly generated terrain. Tested on Horizon nightly 66f3981.",
+      "authors": [
+        "Kian Konrad"
+      ],
+      "owners": [
+        "Kian-hdr"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Kian-hdr/karak-tea-minecraft",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/karak_house.png?v=bd4854ad1f62",
+      "categories": [
+        "food",
+        "magic",
+        "worldgen"
+      ],
+      "tags": [
+        "tea",
+        "karak",
+        "villages",
+        "drinks"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/6.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/7.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/karak_house/8.jpg"
+      ],
+      "key": "RWRU1Ij+ElkOcSfAwfoL9w7yRrX2JjdT2MuP0R3zXvJo5wF7lY7j/sXy",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-07",
+          "changelog": "First public release: five village-specific Karak Houses and six drinks.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "karak_house-0.2.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/karak_house-0.2.0/karak_house-0.2.0.hmod",
+            "size": 104846,
+            "sha256": "ea0db324ecfab441994811829cd3cd544b522576438a2f597a9f956b71f57b64",
+            "signature": "untrusted comment: signature from minisign secret key\nRURU1Ij+ElkOcalIWusIf9AeNh0s8HRJUKIK5nDI6KP/nVWCC/+Nae4zIzIiHTtyZiKmhaufqAgmVNMkTSy+N/dc4Hvivk2fWQY=\ntrusted comment: Karak Tea 0.2.0\nx0XJ/brngHYqU7mTfj930gEr90/jjBpMGhToBLwGsaZ3MuhkwG+2v4IpY8wLVe1kAFMsWi7qCnEnn8iEj4egDw=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "kotost_gems",
+      "kind": "mod",
+      "name": "Kotost Gems",
+      "summary": "Gems for Kotost Skill Tree: citrine, iriscite, jade, ruby and sapphire in six tiers, and vacucite.",
+      "description": "The gem items for the native mod **Kotost Skill Tree** (`kotost_skilltree` 0.2.0): citrine, iriscite, jade, ruby and sapphire, each in six tiers from \"crumbled\" to \"exceptional\", and vacucite, with their icons and Russian and English names, in their own creative tab.\n\nThis pack has only the items. Drops from ores, sockets in tools, weapons and armour, socketing on the anvil, tooltips and bonuses are the skill tree's: install both, on the server and the client.\n\nThe textures and names come from Passive Skill Tree 0.6.14a by Daripher (GPL-3.0), baked by `tools/bake.py` in the source repository. No Minecraft code or assets are included.",
+      "authors": [
+        "Kotost Games"
+      ],
+      "owners": [
+        "Leks2000"
+      ],
+      "license": "GPL-3.0-or-later",
+      "source": "https://github.com/Leks2000/kotost-skilltree",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/kotost_gems.png?v=2ab5be18a7ae",
+      "categories": [
+        "equipment"
+      ],
+      "tags": [
+        "gems",
+        "sockets",
+        "skill",
+        "tree",
+        "rpg",
+        "items"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_gems/1.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_gems/2.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_gems/3.png"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "published": "2026-11-14",
+          "changelog": "First release.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "kotost_gems-0.2.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/kotost_gems-0.2.0/kotost_gems-0.2.0.hmod",
+            "size": 60790,
+            "sha256": "e3aad2eebf6d82ffdd367e28db1f76f56d3c5339bf019175a12893d1fd11412c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kotost_mage_items",
+      "kind": "mod",
+      "name": "Kotost Mage Items",
+      "summary": "The Mage's Hat, Dress and Staff with recipes, and the spells' sound events, for Kotost Mage.",
+      "description": "The items of Kotost Mage: the **Mage's Hat**, the **Mage's Dress** and the **Mage's Staff**, their crafting recipes, a creative tab, English and Russian names, and the sound events of the six spells (they point at the game's own sounds, no audio files are shipped).\n\nInstall it together with the native mod **Kotost Mage** (kotost_mage), which draws them on your model and adds the spells. Content only: no code.",
+      "authors": [
+        "Kotost Games"
+      ],
+      "owners": [
+        "Leks2000"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Leks2000/kotost-mage",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/kotost_mage_items.png?v=87ea22812bfa",
+      "categories": [
+        "magic",
+        "equipment"
+      ],
+      "tags": [
+        "magic",
+        "mage",
+        "staff",
+        "hat",
+        "dress"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_mage_items/1.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_mage_items/2.png"
+      ],
+      "versions": [
+        {
+          "version": "0.6.2",
+          "published": "2026-11-12",
+          "changelog": "The .hmod now ships its MIT LICENSE. Content unchanged.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "kotost_mage_items-0.6.2.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/kotost_mage_items-0.6.2/kotost_mage_items-0.6.2.hmod",
+            "size": 8749,
+            "sha256": "30ac207a97283ec84af6cc49dc4e5494c183aad2e568e1568560a535e8f121ce"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kotost_skins",
+      "kind": "resourcepack",
+      "name": "Kotost Skins",
+      "summary": "Replaces two of the game's default skins with Kotost Games' own.",
+      "description": "A resource pack that swaps two of the game's **default skins** (the ones players get when they have no skin of their own): the slim *Makena* becomes the ginger **Bolvanchik**, the slim *Noor* becomes **KotostGames**.\n\n**Heads up: this pack changes the game's standard skins**, so anyone who is shown a default Makena or Noor skin sees these instead. It does not touch skins people have chosen themselves. The source skins are in the repository.",
+      "authors": [
+        "Kotost Games"
+      ],
+      "owners": [
+        "Leks2000"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Leks2000/kotost-skins",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/kotost_skins.png?v=1521ece508a7",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "skin",
+        "default-skin",
+        "resource-pack"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/kotost_skins/1.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "published": "2026-11-12",
+          "changelog": "The pack now ships its MIT LICENSE.",
+          "api": "97.1",
+          "game": "26.3",
+          "file": {
+            "name": "kotost_skins-1.0.1.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/kotost_skins-1.0.1/kotost_skins-1.0.1.zip",
+            "size": 4032,
+            "sha256": "d9bcd1492086775ead572d171958339c944a8021a42882fc2ad7a212d8559e85"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lumina",
+      "kind": "shader",
+      "name": "Lumina",
+      "summary": "High performance with real-time shadows, physical water, roof overhang occlusion, volumetric 3D clouds, and sharp anti-aliasing",
+      "description": "Native shaders designed for high frame rates and clean, balanced visuals without post-processing blur. All options are fully configurable directly in the shader settings menu.\n\n**Lighting & Overhang Shading**\n- Balanced daytime lighting with warm sun and clean azure shadows.\n- Directional sky dome occlusion: accurate contrast between ground, walls, and ceilings.\n- Non-linear ambient occlusion under house roofs, eaves, porches, and balconies.\n- Selective midtone vibrance on grass and foliage without clipping bright highlights.\n- Foliage subsurface scattering and sun-facing rim lighting.\n\n**Shadows**\n- Real-time sun and moon shadow maps with distortion-aware filtering.\n- Acne-free shadows on terrain, blocks, and thin grass at any distance.\n- Selectable shadow map resolution: 512, 1024, 1536, or 2048.\n\n**Clarity Anti-Aliasing (FXAA)**\n- Edge-selective geometric smoothing on block silhouettes, roofs, and stairs.\n- Flat surfaces, textures, wood, stone, and UI remain 100% sharp with zero blurring.\n- Modes: Sharp, Smooth, or Off.\n\n**Water & Underwater**\n- High-speed Screen Space Reflections (SSR) combined with planar mirror reflections.\n- Physics-based Beer-Lambert light absorption with depth-dependent color transition.\n- Snell's window when looking up from underwater with total internal reflection.\n- Animated seabed caustics, wave refraction, and underwater depth fog.\n\n**Clouds & Atmosphere**\n- Raymarched procedural 3D cumulus clouds with Fast, Balanced, and Cinematic presets.\n- Volumetric god rays through terrain and trees.\n- Procedural rain puddles on grass and dirt with raindrop impact ripples.\n- Custom weather rendering for rain and snow particles.\n- Native block emission and dynamic colored lighting support.\n\n**Setup Note:**\nSet Clouds to OFF in your video settings to let the custom 3D clouds render properly.",
+      "authors": [
+        "cosmo-jar"
+      ],
+      "owners": [
+        "cosmo-jar"
+      ],
+      "license": "GPL-3.0",
+      "source": "https://github.com/cosmo-jar/Lumina-Shader-Pack-for-Horizon-Minecraft-on-Rust",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/lumina.png?v=b5ccdc07f893",
+      "categories": [
+        "atmosphere",
+        "shadows",
+        "semi-realistic"
+      ],
+      "tags": [
+        "shadows",
+        "water",
+        "reflections",
+        "volumetric",
+        "clouds",
+        "atmosphere",
+        "optimized",
+        "lighting",
+        "god",
+        "rays"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/lumina/6.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "published": "2026-11-21",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "lumina-1.1.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/lumina-1.1.0/lumina-1.1.0.hshader",
+            "size": 43217,
+            "sha256": "bfcdf31a12913bc97b0440391a7f37774a2467e7c7b4b3f2efad9f5a04e02837"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcwfences",
+      "kind": "mod",
+      "name": "Macaw's Fences and Walls",
+      "summary": "All 150 of Macaw's Fences and Walls — hedges, fences, gates and walls in eleven woods and a range of stone finishes.",
+      "description": "A port of [Macaw's Fences and Walls](https://github.com/sketchmacaw/Fences) 1.1.2 by\nSketch Macaw and Peachy Macaw for Horizon: 150 blocks — 10 leaf hedges, 47 fences (picket,\nstockade, horse and wired), 37 gates (highley, pyramid and railing) and 56 walls (modern,\nrailing, pillared and grass-topped) — in eleven woods and a range of stone finishes.\n\n- Every block keeps the original mod's blockstate, model, texture, item model, name, loot\n  table and tags, with hardness, blast resistance, sounds, map colour and the pickaxe\n  requirement read from the original's own source.\n- The 192 recipes (150 crafting, 42 stonecutting) and five language files are the mod's own.\n\nNot carried, as it needs native code: the 11 wired fences deal no damage (the original hurts\nfor 2.0). Everything else is here: the hedges and grass-topped walls keep their own outline\nshape, the wooden fences burn in a furnace, and crafting and drops work. Nothing else is known\nto differ.\n\nThe full MIT licence and copyright notice are inside the .hmod too\n(assets/mcwfences/license.txt and notice.txt), so every downloaded copy carries them.\n\nThis is a content-only port: no native code and no hooks. MIT — the original copyright and\nlicence notices are also kept in the port repository; see LICENSE and LICENSE-NOTICE.md.",
+      "authors": [
+        "Sketch Macaw",
+        "Peachy Macaw",
+        "unnamed0631"
+      ],
+      "owners": [
+        "unnamed0631"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/unnamed0631/mcwfences",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/mcwfences.png?v=008036b41c81",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "port",
+        "fences",
+        "walls",
+        "gates",
+        "hedges",
+        "building",
+        "blocks"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/mcwfences/1.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "published": "2026-11-13",
+          "changelog": "Include the full MIT licence and copyright notice inside the .hmod\n(assets/mcwfences/license.txt and notice.txt), so the licence travels with every\ndistributed copy.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "mcwfences-1.0.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/mcwfences-1.0.1/mcwfences-1.0.1.hmod",
+            "size": 515365,
+            "sha256": "2613024a492f3a566eedd94c5218876271ded4506871e97a5f4474cf7932ee4b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcwtrpdoors",
+      "kind": "mod",
+      "name": "Macaw's Trapdoors",
+      "summary": "All 179 of Macaw's Trapdoors — vanilla-matched woods plus glass, metal and themed sets.",
+      "description": "A port of [Macaw's Trapdoors](https://github.com/sketchmacaw/Trapdoors) by\nSketch Macaw and Peachy Macaw for Horizon: all 179 trapdoors — the\nvanilla-matched woods plus the glass, metal, barn, beach, cottage and themed\nsets — with their blockstates, models, textures, recipes, loot, advancements and\nlanguage files.\n\n- Every trapdoor is declared from its vanilla trapdoor template with all 64\n  states and its own model; the 191 recipes (179 trapdoors plus 12 prints) and\n  179 loot tables are the mod's own.\n- The 12 print items are carried with their recipes, and the lang files name all\n  179 blocks.\n\nThis is a data-tier carry: no native code and no hooks. MIT — original copyright\nand licence notices are kept in the port repository; see LICENSE and\nLICENSE-NOTICE.md there.\n",
+      "authors": [
+        "Sketch Macaw",
+        "Peachy Macaw",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/mcwtrpdoors",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/mcwtrpdoors.png?v=b0c4ca4b6867",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "port",
+        "trapdoors",
+        "building",
+        "blocks"
+      ],
+      "versions": [
+        {
+          "version": "1.1.5",
+          "published": "2026-11-09",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "mcwtrpdoors.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/mcwtrpdoors-1.1.5/mcwtrpdoors.hmod",
+            "size": 605483,
+            "sha256": "c75926e47c2649be36cc86880ac3e09a40035b5134ae96dfb4403be3c2d95905"
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu_panorama",
+      "kind": "resourcepack",
+      "name": "Menu Panorama",
+      "summary": "Put your own wallpaper behind the main menu in Horizon — Minecraft 26.3, rewritten in Rust.",
+      "description": "Menu Panorama is a resource pack for **Horizon** — Minecraft: Java Edition 26.3, rewritten from scratch in **Rust**.\n\nIt replaces the six textures of the main-menu background with a picture you choose. It is a plain resource pack, not a Java mod: no mod loader, no Java, and no code from the pack is executed. Horizon loads it natively.\n\n- **Any photo** in the `room` mode: the picture is shown whole on the four walls, with mirrored seams and soft colours above and below.\n- **A 360° equirectangular panorama** in the `360` mode: the sphere is cut into six cube faces, so the view stays seamless when the camera turns.\n- **Auto** picks the mode from the image's aspect ratio.\n\nBuild a pack in the browser with `panorama-maker.html`: drop an image, choose a face size, download the `.zip`. Everything runs locally; the picture never leaves the computer. `make_panorama.py` does the same from the command line.\n\nThe pack only changes `assets/minecraft/textures/gui/title/background/panorama_0..5.png`; gameplay, sounds and other textures are untouched. `pack.mcmeta` is made for Horizon 26.3 (resource format 97) and also declares formats 15–999, so the same file loads in Minecraft Java 1.21+. A demo pack is attached to every release.\n\nMIT licensed. Source, the browser generator and the CLI are in the repository.",
+      "authors": [
+        "form1t"
+      ],
+      "owners": [
+        "form1t"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/form1t/menu-panorama",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/menu_panorama.png?v=3a6ea90e31d7",
+      "categories": [
+        "gui",
+        "themed"
+      ],
+      "tags": [
+        "panorama",
+        "main-menu",
+        "title-screen",
+        "wallpaper",
+        "background"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "published": "2026-10-31",
+          "changelog": "First release.\n\n- Demo sunset pack: six 1024×1024 faces and a 128×128 icon.\n- `panorama-maker.html`: browser generator with drag & drop, auto/room/360 modes and 512/1024/2048 face sizes.\n- `make_panorama.py`: CLI with the same modes, preview output and `--description`.\n- `pack.mcmeta` for Horizon 26.3: resource format 97, `pack_format` 34, formats 15–999.\n- MIT licence.",
+          "api": "34",
+          "game": "26.3",
+          "file": {
+            "name": "menu_panorama-1.0.0.zip",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/menu_panorama-1.0.0/menu_panorama-1.0.0.zip",
+            "size": 467828,
+            "sha256": "e0403b003e6c93dec683037202cebb47880025cfe21e2d8fc7818321ee362401"
+          }
+        }
+      ]
+    },
+    {
+      "id": "montarc",
+      "kind": "shader",
+      "name": "Montarc",
+      "summary": "Bright, colorful shader pack: soft shadows, colored light, living water, wind, and own look for the Nether and the End.",
+      "description": "Bright, colorful shader pack for Horizon. Horizon had no shaders on the registry, so I made one. Style is close to Complementary Reimagined, but the code is mine, written from scratch in WGSL.\n\n## What you get\n\n- **Soft shadows.** Sun and moon cast them. Water and stained glass tint the light that goes through.\n- **Sky and fog match.** Blue day, orange sunsets, dark blue night. Far terrain fades into the sky, no hard line at the horizon.\n- **Colored light.** Torches are warm, soul fire is blue, redstone is red, sea lanterns are cyan, amethyst is purple.\n- **Water that looks like water.** Waves, depth color, reflections, sun glitter and foam on the shore.\n- **Wind.** Grass, flowers, crops and leaves move. Rain makes it stronger.\n- **Nether and End look different.** Nether is hot and hazy, with heat shimmer. End is cold and purple.\n- **29 options.** Everything can be tuned or turned off in game.\n\n## Which version do I take?\n\n- **1.7.1** is for Horizon Nightly 2026-11-18 or newer (the final shader API 0.2).\n- **1.6.1** is for older builds that still serve shader API 0.1. The Nightly no longer loads it.\nThe launcher offers the one your game can run.\n\n## Slow? Try this\n\n- Shadow quality: Low\n- Shadow map size: 1024 or 512\n- Shadow distance: 64\n- Water reflections: off\n- Bloom: off\n- Shadows: off. Biggest gain.\n\n## Known problems\n\n- Horizon's shader API is experimental and can change.\n- Entities, block entities and particles are not shaded yet. There is no stage for them.\n- Nether and End sky is vanilla. The sky stage only draws in the Overworld.\n- Shadow bias may need tuning on some GPUs. If you see stripes on surfaces, change `Shadow bias`.\n",
+      "authors": [
+        "Muurrcc"
+      ],
+      "owners": [
+        "Muurrcc"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Muurrcc/montarc",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/montarc.png?v=e5589d5c703f",
+      "categories": [
+        "semi-realistic",
+        "colored-lighting",
+        "shadows"
+      ],
+      "tags": [
+        "colorful",
+        "shadows",
+        "water",
+        "wind",
+        "bloom",
+        "fxaa",
+        "rain",
+        "puddles",
+        "caustics",
+        "sunbeams"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/6.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/7.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/montarc/8.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.7.1",
+          "published": "2026-11-18",
+          "changelog": "- Final shader API 0.2 (Horizon Nightly 2026-11-18 or newer). It reads the terrain's shaded_tint, fogs with [frame] fog = \"pack\" and uses fog_environment and fog_render. The look is the same as 1.6.1, with the clearer underwater fog.\n- Needs no extra switch in the game. Shader API 0.1 is retired, so 1.6.1 no longer loads in the Nightly.\n- Everything from 1.6.1: portals with coloured light, shadow size and distance options, own rain and snow, puddles, optional sunbeams, seabed light patterns.\n- Screenshots added. Release v1.7.1 of the repository.\n",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "montarc-1.7.1.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/montarc-1.7.1/montarc-1.7.1.hshader",
+            "size": 26409,
+            "sha256": "16c3260987a2ef5794924b6de4ba3c51b9df4f968d130b52f2a7b64cb30f8518"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nethersdelight",
+      "kind": "mod",
+      "name": "Nether's Delight Refabricated",
+      "summary": "Nether foods for Farmer's Delight: stuffed hoglin, Blackstone Stove and furnaces, propelplants, machetes (needs Farmer's Delight 0.5 or later).",
+      "description": "Nether foods for Farmer's Delight: hoglin and strider dishes, the stuffed hoglin feast, the Blackstone Stove and three furnaces, soul compost and rich soul soil, fungus colonies, the mimicarnation, propelplants and machetes.\n\n**Needs** [farmersdelight](https://playhorizon.dev/mods/farmersdelight) 0.5 or later installed too (declared as a dependency, so the game names it if it's missing). Its stove, furnaces, feast, plants, soils, recipes and mob drops run on that package's code.\n\n**Differences from the original:** The Blackstone furnaces give no experience for what they smelt. The propelplant gives no light, and the Blackstone Stove's light doesn't change with its state. A propelplant broken without the right tool or losing its support breaks without exploding. The mimicarnation's trick of copying a meal on rich soul soil is left out. Soul compost isn't sped up by the soul sand valley biome.\n\nA port of [Nether's Delight Refabricated](https://github.com/DragonsPlusMinecraft/NethersDelightRefabricated) 1.20.1-4.1.1 by RaymondBlaze, a Fabric port and fork of [Nether's Delight](https://github.com/Chefs-Delight/NethersDelight_Forge) by Umpaz, SoyTutta and Sammy (MIT). Published under the Refabricated licence, LGPL-2.1-only. The original copyright and licence notices are kept in the file (LICENSE, LICENSE-FORGE, NOTICE), and the package is its own source.\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "RaymondBlaze",
+        "Umpaz",
+        "SoyTutta",
+        "Sammy"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "LGPL-2.1-only",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/nethersdelight",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/nethersdelight.png?v=143d4d562010",
+      "categories": [
+        "food"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "4.1.1-horizon.3",
+          "published": "2026-11-19",
+          "changelog": "A content package for the unified farmersdelight 0.5: the dependency is declared (`farmersdelight = \"^0.5\"`) in place of the retired farmersdelight_native, LICENSE (LGPL-2.1), LICENSE-FORGE (upstream MIT) and NOTICE are inside the package, the netherite machete smithing recipe loads (26.3 ingredient strings), and it was tested with farmersdelight 0.5.1. Supersedes #708.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "nethersdelight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/nethersdelight-4.1.1-horizon.3/nethersdelight.hmod",
+            "size": 226461,
+            "sha256": "f5ba156e9031572108ed9d2d8fb5f36ce66761558e4d3d49090cd0ca935425fe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "netherstarrecipe",
+      "kind": "mod",
+      "name": "Nether Star Crafting",
+      "summary": "Adds a Netherstar Shard and a crafting recipe for the Nether Star.",
+      "description": "Adds a Netherstar Shard and a crafting recipe for the Nether Star.",
+      "authors": [
+        "Mya"
+      ],
+      "owners": [
+        "MyaJP"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/MyaJP/Nether-Star-Crafting-Horizon",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/netherstarrecipe.png?v=97cf70751a21",
+      "categories": [
+        "utility"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/netherstarrecipe/1.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/netherstarrecipe/2.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "published": "2026-11-07",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "netherstarrecipe-1.0.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/netherstarrecipe-1.0.0/netherstarrecipe-1.0.0.hmod",
+            "size": 2726,
+            "sha256": "8ce5770dc39156b64f872938e810e6cc037b8d711a82374eaf4e228adda9b266"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oceansdelight",
+      "kind": "mod",
+      "name": "Ocean's Delight",
+      "summary": "Squid, guardian and pufferfish dishes for Farmer's Delight, and the guardian soup feast (needs Farmer's Delight 0.5 or later).",
+      "description": "Squid, guardian, elder guardian and pufferfish dishes for Farmer's Delight: cooking pot and cutting board recipes, tentacles and guardian meat from knife kills, and the guardian soup feast.\n\n**Needs** [farmersdelight](https://playhorizon.dev/mods/farmersdelight) 0.5 or later installed too (declared as a dependency, so the game names it if it's missing). Its cooking pot and cutting board recipes, the feast and the knife drops run on that package's code.\n\n**Differences from the original:** No food-group tags for the Diet mod, which Horizon doesn't have. Otherwise none known.\n\nA port of [Ocean's Delight](https://github.com/Scouter456/Oceans_Delight) fdrf-fabric-1.0.2-1.20 by Scouter, published under its licence, MIT. The original copyright and licence notices are kept in the file (LICENSE, NOTICE).\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "Scouter"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/oceansdelight",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/oceansdelight.png?v=e16f6d56023b",
+      "categories": [
+        "food"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "1.0.2-horizon.3",
+          "published": "2026-11-19",
+          "changelog": "A content package for the unified farmersdelight 0.5: the dependency is declared (`farmersdelight = \"^0.5\"`) in place of the retired farmersdelight_native, LICENSE and NOTICE are inside the package, and it was tested with farmersdelight 0.5.1. Supersedes #699.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "oceansdelight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/oceansdelight-1.0.2-horizon.3/oceansdelight.hmod",
+            "size": 70629,
+            "sha256": "6be176a2666a0fdda1bf9cdd69136f83c263240faadb28d13914e0679d9e4df2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "petalveil",
+      "kind": "shader",
+      "name": "Petalveil",
+      "summary": "Vanilla's light kept whole: shadows only shade the sky's, so caves, torches and night stay vanilla. Pastel sky, waves, caustics, wind in the leaves, glow.",
+      "description": "Petalveil is a shader pack in Horizon's own format, and its rule is that vanilla's light stays whole: a surface is lit by `albedo * tint * lightmap` first, and the pack only adds to it. The sun and the moon add light, and the shadow map takes back a bounded share of what comes from the sky, so a cave, a cellar, torchlight and the night keep the brightness and the colours vanilla gives them.\n\nWhat it adds:\n- Sun and moon shadows, soft to very soft, 1024 to 4096 texels over 64 to 160 blocks.\n- A pastel sky veil that fades into vanilla's fog colour at the horizon, a rainbow while the rain dries, and a cooler night with its brightness kept.\n- Broad cloud shadows drifting over the land, on their own pattern.\n- Water of its own: a swell and a fine chop on the surface, rain rings, the world mirrored by fresnel, its own refraction so the bed bends with the wave, sun glitter, and caustics on the blocks under the water.\n- Leaves, grass and flowers waving in a gust, the same in the shadow pass so their shadows move with them.\n- Sun rays and moon rays, a soft glow, cloud edge softening, and a gentle colour grade.\n\nEvery effect can be turned off or brought to a neutral value: 59 options on five pages (Lighting, Water, Nature, Sky, Camera) in Options > Horizon Settings > Shader Packs > Shader Options. Shadows off is the cheapest setting; the water's own surface detail has a switch for each part.\n\nThe pack costs about 3.8 ms of GPU time at 2560x1440 with the default settings (budget 3.0 ms). No Minecraft assets, original code.\n\nSource: https://github.com/Givemegitpls/Petalveil — built for shader API 0.2, so it needs a Horizon Nightly from 2026-11-16 or newer.",
+      "authors": [
+        "BarmaleyVIP"
+      ],
+      "owners": [
+        "Givemegitpls"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Givemegitpls/Petalveil",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/petalveil.png?v=59aed0195c16",
+      "categories": [
+        "vanilla-like",
+        "atmosphere",
+        "medium"
+      ],
+      "tags": [
+        "pastel",
+        "shadows",
+        "water",
+        "reflections",
+        "caustics",
+        "waving-plants",
+        "sun-rays",
+        "bloom"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/petalveil/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/petalveil/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/petalveil/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/petalveil/4.jpg"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0",
+          "published": "2026-11-18",
+          "changelog": "Ported to shader API 0.2. The look is the same as 1.29.0: every stage converts at its doors (the engine's own `horizon_encode`/`horizon_decode` powers), so the values the pack's maths was tuned at are untouched, and the options keep their meaning and their defaults.\n\n- Needs a Horizon Nightly from 2026-11-16 or newer (it reads `MaterialInput.shaded_tint`, which arrived that day).\n- Nothing moved on the options pages; all 59 options keep their ids, so saved settings carry over.\n- Full-bright blocks follow the new `emission`: the block's light level over 15 rather than a brightness class, so lamps in the dark are a touch dimmer than in 1.x.\n- No change to the pack's cost on the GPU.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "petalveil-2.0.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/petalveil-2.0.0/petalveil-2.0.0.hshader",
+            "size": 30334,
+            "sha256": "ce89265f785143b87498963e31f6a5be736734c10ab1eed086df4b388ab637e0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "projecte",
+      "kind": "mod",
+      "name": "ProjectE for Horizon (assets)",
+      "summary": "The blocks, items, textures, text and recipes of ProjectE for Horizon. Needs the native mod.",
+      "description": "**This is one of the two parts of [ProjectE for Horizon](https://playhorizon.dev/mods/projecte_core), and does little alone.** Install both: this one, the assets, and the native part.\n\nIt holds the blocks, items, creative tab, textures, text and recipes. It has no code. The code, and the description of what the mod does, are in the native part.\n\nAn unofficial port of [ProjectE](https://github.com/sinkillerj/ProjectE) (MIT, Copyright (c) 2020 Sin Tachikawa); its recipes and names are used under that licence. The textures are original work made for this port, inspired by ProjectE's look; ProjectE's and EE2's art isn't included. No Minecraft assets are included. MIT licensed.",
+      "authors": [
+        "Arthur Black"
+      ],
+      "owners": [
+        "d3xc0"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/d3xc0/projecte-horizon",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/projecte.png?v=035ff464b573",
+      "categories": [
+        "technology",
+        "library"
+      ],
+      "tags": [
+        "emc",
+        "transmutation",
+        "assets"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-06",
+          "changelog": "First release.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "projecte-0.1.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/projecte-0.1.0/projecte-0.1.0.hmod",
+            "size": 344286,
+            "sha256": "da08dffc1d021463e43576db233bc79e943aaf4e76a8a1ea37b66aa8ebab883f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "regions_unexplored",
+      "kind": "mod",
+      "name": "Regions Unexplored",
+      "summary": "Regions Unexplored's 71 biomes with their blocks, signs, leaves, saplings and items, carried as content and upgraded to 26.3's worldgen shapes.",
+      "description": "A Horizon port of [Regions Unexplored](https://github.com/Apollounknowndev/RegionsUnexplored) (MIT), carried as a content-only package.\n\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported**\n\n- **Worldgen is partial**, as the paragraph below states.\n- **Block behaviour** (data tier): the 105 blocks carry no code.\n- **Item components** are not carried: the 41 plain items are stick-like.\n- **Block shapes** follow templates (saguaro_cactus uses stone; dusktrap is approximated).\n- **Wolf variants** (9) are quarantined to `outside/data/minecraft/wolf_variant/`.\n- **The NeoForge compostables data map** and the jar's two vanilla recipe overrides are not carried.\n\nPorted to Horizon 0.2 from the upstream mod as content for game 26.3. The full corresponding source ships in this repository beside the artifact.\n\n**Worldgen.** All 71 biomes are registered with their 26.3 attributes (colours, music, particles, spawns) and all 307 configured features + 343 placed features register, but **136 of the 307 features actually place their block**; the other 171 use the mod's own Java feature types or 1.21.1-only shapes 26.3 has no decoder for. **No biome generates**: TerraBlender's region placement is Java and unported, so the features appear only through `/place feature`.\n",
+      "authors": [
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/regions_unexplored",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/regions_unexplored.png?v=4447739b41e0",
+      "categories": [
+        "technology"
+      ],
+      "tags": [
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "0.5.9",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "regions_unexplored.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/regions_unexplored-0.5.9/regions_unexplored.hmod",
+            "size": 4689397,
+            "sha256": "25a44d072cba73c1947aad4d181bcace57b6ec8e1587045582a9595c54f7ba5a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repurposed_structures",
+      "kind": "mod",
+      "name": "Repurposed Structures",
+      "summary": "18 outposts and 6 witch huts carried whole, with their pools, processors and loot.",
+      "description": "A Horizon port of [Repurposed Structures](https://github.com/TelepathicGrunt/RepurposedStructures) (LGPL-3.0, by **TelepathicGrunt**) for Horizon. Slice 1 carries **two families whole**: 18 outposts (overworld, nether, ocean and end variants) and 6 witch huts — 24 structures, 5 sets, 80 pools, 21 processor lists, 211 templates, 19 loot tables and 45 biome tags.\n\n**Measured in game:** an oak outpost places with a delta of **351 oak planks and 191 oak fences** and a chest holding the mod's loot; an oak witch hut places 84 oak planks; `minecraft:end_city` through the same path writes 1,933 purpur and **zero** oak planks, so the read-back is not generic. Without the content the id is refused.\n\n**Not carried yet:** the other 83 structures (mineshafts next), and **a mod structure's `spawn_overrides` are not read at this target**, so the outposts' pillagers do not spawn — recorded, not faked.\n\nLicence: LGPL-3.0; the full text and a NOTICE naming the author, upstream URL and jar SHA-256 travel inside the package.",
+      "authors": [
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "LGPL-3.0-only",
+      "source": "https://github.com/AdLf0208/repurposed_structures",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/repurposed_structures.png?v=a3acd4735be1",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "port",
+        "horizon"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-10",
+          "changelog": "First release",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "repurposed_structures.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/repurposed_structures-0.1.0/repurposed_structures.hmod",
+            "size": 644576,
+            "sha256": "7391044b6574e3b932d515ccb3145aec2c2f5349d1f6314787e253e801eec3de"
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_click_crops",
+      "kind": "mod",
+      "name": "Right-Click Crops",
+      "summary": "Right-click harvest for 16 plant families, with replanting and individual settings.",
+      "description": "Harvest mature plants with a right-click, replant crops, and keep your garden growing.\n\n### Features\n- Supports 16 plant families.\n- Replants crops using one planting item from the harvest, or from your inventory.\n- Keeps the base of tall plants and the stems of pumpkins and melons.\n- Lets you enable or disable each plant separately in **Options > Mods > Right-Click Crops > Config**.\n\n### Supported plants\nWheat, carrots, potatoes, beetroot, nether wart, cocoa, torchflower, pitcher crop, sugar cane, cactus, bamboo, kelp, twisting vines, weeping vines, pumpkin and melon.\n\n### Good to know\n- Harvesting works in survival, one targeted plant at a time.\n- Without a suitable planting item, the crop is harvested but not replanted.\n- Torchflower needs spare seeds; pitcher crop needs spare pitcher pods.\n- Twisting and weeping vines can drop nothing when harvested by hand. Use shears for guaranteed drops.\n- Bone meal, ordinary breaking and planting, sweet berries and glow berries keep their normal behaviour.\n\n### Compatibility\nFor Minecraft 26.3. A WebAssembly mod: install it on the launcher's Mods page, with nothing to build. Install it on every player's game for LAN play. Settings from the old native versions do not carry over. Tested Horizon builds and results: [Validation](https://github.com/AyanoKaito/horizon-right-click-crops/blob/main/VALIDATION.md).\n\n\n[Watch the demo](https://youtu.be/kll-qvj5s54) · [Harvesting guide](https://github.com/AyanoKaito/horizon-right-click-crops/blob/main/docs/harvesting.md)\n",
+      "authors": [
+        "AyanoKaito"
+      ],
+      "owners": [
+        "AyanoKaito"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AyanoKaito/horizon-right-click-crops",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/right_click_crops.png?v=642842977a77",
+      "categories": [
+        "utility",
+        "food"
+      ],
+      "tags": [
+        "farming",
+        "crops",
+        "harvest",
+        "replant"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/right_click_crops/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/right_click_crops/2.jpg"
+      ],
+      "key": "RWRwbuaByP5mM4VUm4kZEQVPiuw+3IEVJ7CZcEHIjY5fPKf9lhQKUZRy",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "published": "2026-11-19",
+          "changelog": "WebAssembly mod on the new mod SDK: no build needed. Same harvesting for all 16 plant families; settings are on the mod's Config page and start ON. Validated in single-player and for LAN host and guest.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "right_click_crops-2.0.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/right_click_crops-2.0.1/right_click_crops-2.0.1.hmod",
+            "size": 2989232,
+            "sha256": "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1",
+            "signature": "untrusted comment: signature from minisign secret key\r\nRURwbuaByP5mM7xtQdBJT4a0vrR0W9yvbGUZqlzFo19VPyeKp5DHxkv4M56+srvCtnUnAf7V5YCYUPvj53TizfWnTkZLczEX6QA=\r\ntrusted comment: timestamp:1795109643\tfile:right_click_crops-2.0.1.hmod\thashed\r\nkVXL+WCCAkXkY4Hg5TCVRPFHFZTNephWxCW+a7UNN7JjFQdAU3iXxRq0vL0dfMA1/B8cD4oM1n7JFTpa6CtFDg=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "salvage",
+      "kind": "mod",
+      "name": "Salvage",
+      "summary": "The all-recycling mod: smelt leather, wood, stone, diamond gear, shells and the elytra back into useful materials, and break down armour and tools at the crafti",
+      "description": "Nothing in that chest is trash anymore. Salvage — the all-recycling mod — turns old gear back into useful materials.\n\nLeather helmets from zombie drops, stone pickaxes you outgrew, diamond swords you are done with, an elytra you never fly, saddles from horses you never ride — put them in a furnace with any fuel and get leather, charcoal, cobblestone, diamonds, turtle scutes or phantom membrane back, plus a little experience for your trouble.",
+      "authors": [
+        "CGRLabs"
+      ],
+      "owners": [
+        "CGRLabs"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/CGRLabs/salvage",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/salvage.png?v=11ffb5ad5b18",
+      "categories": [
+        "utility",
+        "game-mechanics"
+      ],
+      "tags": [
+        "smelting",
+        "furnace",
+        "crafting",
+        "recycling",
+        "quality-of-life",
+        "survival",
+        "vanilla-friendly",
+        "leather",
+        "scute"
+      ],
+      "key": "RWTDxzLUJVk6XFJWJw1WcVOeEbSCS1OUG9MkdU9b1q08Ynf54O92X64F",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "published": "2026-11-12",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "salvage-1.2.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/salvage-1.2.0/salvage-1.2.0.hmod",
+            "size": 9398,
+            "sha256": "6aa95ed89c3e23f20c47a87543eafa123b96bc3e1c3f231e6fc72359c26726f6",
+            "signature": "untrusted comment: signature from rsign secret key\nRUTDxzLUJVk6XAW7nh3jOcsiCBAZoXCcz/9/F70De53E4q/mCkjpjqlRCRYacQ5ljwuwhlzJg99pqLPDooOAmPTaxC6D3PwTaQs=\ntrusted comment: salvage 1.2.0\n3sPPd3SEjBjNmP4oZ7BGAsY8cCcyH3R6t/35mmwzgCNZmWF/X6mbIwxKTNLHawJ/7sNX1y7525y3Ej3cHdKzDw=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "silentgems",
+      "kind": "mod",
+      "name": "Silent's Gems",
+      "summary": "21 gems with storage blocks and 84 ores, plus overworld, nether and end worldgen.",
+      "description": "A port of [Silent's Gems](https://github.com/SilentChaos512/SilentGems) by SilentChaos512\nfor Horizon: 21 gems, their storage blocks and their ores.\n\nImplemented so far:\n- The 21 gems as items (ruby, carnelian, topaz, citrine, heliodor, moldavite, peridot,\n  turquoise, kyanite, sapphire, iolite, alexandrite, ammolite, rose quartz, garnet,\n  aquamarine, tanzanite, opal, pearl, black diamond and white diamond) with their own\n  textures and rarities.\n- Their 21 storage blocks and 42 compression/decompression recipes, with 105 loot tables\n  and the mod's own textures, models and language file.\n- 84 ore blocks — overworld stone, deepslate, nether and end variants of every gem —\n  with their block/item tags.\n- Ore worldgen: the mod's own overworld, nether and end ore features, placed features\n  and biome modifiers (56 worldgen files).\n- A creative tab listing the 126 items of this slice.\n\nNot yet ported:\n- Slices 1–2 only: glowrose and other plants, tool/armour sets, lamps, glass, bricks and\n  tiles, teleporters, the silver/chaos material line, food and the Silent Gear\n  integration are not registered yet.\n- An ore always drops one gem: silk touch returns the gem rather than the ore block and\n  fortune does not multiply (the pin has no `match_tool`/`apply_bonus`).\n- Ore experience is the template's (lapis, 2–5), not upstream's fixed 1–5 provider.\n- Gem names use per-gem keys (`item.silentgems.ruby`) rather than upstream's shared `%s`\n  template.\n- No tooltip shows a gem's colour or harvest tier.\n\nA content/logic data carry: the 21-gem registry is a test-only Rust module (no injection). MIT — the original copyright and licence notices are kept in\nthe port repository (see LICENSE and LICENSE-NOTICE.md there). Pinned to\nHorizon 1d63e0a and horizon-mixins 5a64af93.\n",
+      "authors": [
+        "SilentChaos512",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/silentgems",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/silentgems.png?v=898b8924fda0",
+      "categories": [
+        "technology",
+        "game-mechanics"
+      ],
+      "tags": [
+        "port",
+        "gems",
+        "ores",
+        "worldgen"
+      ],
+      "versions": [
+        {
+          "version": "5.2.0",
+          "published": "2026-11-09",
+          "changelog": "First release: the slice described above.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "silentgems.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/silentgems-5.2.0/silentgems.hmod",
+            "size": 302704,
+            "sha256": "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "silk_spawners",
+      "kind": "mod",
+      "name": "Silk touch spawners",
+      "summary": "silk touch able to pick up spawners",
+      "description": "you can break spawners with mob in it using silk touch enchanted pickaxe to get the spawner with the mob",
+      "authors": [
+        "Dex"
+      ],
+      "owners": [
+        "Haidar3x3"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Haidar3x3/Silk-spawners",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/silk_spawners.png?v=f0dc6004b71a",
+      "categories": [
+        "game-mechanics"
+      ],
+      "tags": [
+        "enchant"
+      ],
+      "versions": [
+        {
+          "version": "1.3.0",
+          "published": "2026-11-15",
+          "changelog": "able to pick up spawners using silk touch pickaxe",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "silk_spawners-1.3.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/silk_spawners-1.3.0/silk_spawners-1.3.0.hmod",
+            "size": 4710,
+            "sha256": "8e5299ed7459298290303d44cb5f45407f21c0e7fd995a8980457468c55b6f82"
+          }
+        }
+      ]
+    },
+    {
+      "id": "simplylight",
+      "kind": "mod",
+      "name": "Simply Light",
+      "summary": "160 decorative light-emitting blocks and panels in every colour.",
+      "description": "A Horizon port of [Simply Light](https://github.com/Flanks255/simplylight) by **Flanks255** (MIT): the blocks, states, models, textures, recipes and tags are data in the package, and it has no native code and no hooks. 160 blocks in ten families, 2,048 blockstates, the jar's light levels, self-drop loot, six recipes and the climbable/mineable tags.\n\nMIT: the original copyright and licence travel inside the archive (`data/simplylight/license/`), not only in the source repository. Built for mod API 0.2 on Minecraft 26.3.\n",
+      "authors": [
+        "Flanks255",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/simply_light",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/simplylight.png?v=2b35920c5312",
+      "categories": [
+        "decoration"
+      ],
+      "tags": [
+        "port",
+        "decoration",
+        "lighting",
+        "blocks"
+      ],
+      "versions": [
+        {
+          "version": "0.2.1",
+          "published": "2026-11-21",
+          "changelog": "Slice 2, carried-data parity and the waterlogging gap. Every one of the 234 carried recipes is now crafted in a real table and every one of the 160 loot tables is broken and checked: all 234 craft their declared id and count with the grid emptied and the result in the inventory, all 160 blocks drop exactly themselves, and an unknown table is refused. The ten `any_*` tags and the `c:` tags resolve through those recipes. The fluid gap is closed too: 8 of 8 waterloggable families bind `waterlogged=true` from a real placement into water, and 4 of 4 stay false in air, with the stateless illuminant block carrying no such property. No carried-data defect was found and none was invented — the first red run was the harness's own expectation, which counted a dye recipe's result as an ingredient it consumes, and the corrected assertion still catches an unconsumed grid.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "simplylight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/simplylight-0.2.1/simplylight.hmod",
+            "size": 689910,
+            "sha256": "7bbf9c31943b0641ff313178d0ce479426339879b528bdb47c959ef65b99118b"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "published": "2026-11-19",
+          "changelog": "Content-only package for mod API 0.2: assets/ and data/ with a content manifest, no native half. The 160 blocks, 2048 states, light levels, drops, recipes, tags and creative tab are unchanged.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "simplylight.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/simplylight-0.2.0/simplylight.hmod",
+            "size": 689910,
+            "sha256": "433705de1d8467c0ab076ae02a0b7ed447e65b068032414db694dc46992c5c50"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trinketlantern",
+      "kind": "mod",
+      "name": "Wearable lanterns",
+      "summary": "Wearable lanterns for the trinket lantern slot.",
+      "description": "Wearable lanterns for the trinket lantern slot.\n\n**Needs** [trinkets](https://playhorizon.dev/mods/trinkets) 0.4.x installed too (declared as a dependency, so the game names it if it's missing). With [radiantgear](https://playhorizon.dev/mods/radiantgear) 0.4.x (an optional dependency) a worn lantern gives light. Both are native packages for Horizon's exact-build SDK dd67b76: they were tested, with this package, on dd67b76 builds and run only there; this content package itself isn't tied to a build.\n\n**Differences from the original:** The lanterns have their own creative tab and are worn through the Trinkets port's menu on the G key. Their light comes from the radiantgear package, through Horizon Extras' dynamic lights (that option has to be on), and only your own lantern's light is drawn.\n\nA port of [Wearable lanterns](https://github.com/AbsentAbigail/WearableLantern) 1.0.1 by tsuki, Absent Abigail, published under its licence, MIT. The original copyright and licence notices are kept in the file (LICENSE, LICENSE-CC0, NOTICE).\n\nIts textures, models and data come from the original mod. No Minecraft code is included.",
+      "authors": [
+        "lavoide",
+        "tsuki",
+        "Absent Abigail"
+      ],
+      "owners": [
+        "lavoide"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lavoide/horizon-ports/tree/main/trinketlantern",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/trinketlantern.png?v=ac956d4f6683",
+      "categories": [
+        "equipment"
+      ],
+      "tags": [
+        "homestead",
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1-horizon.2",
+          "published": "2026-11-20",
+          "changelog": "Content package with LICENSE, LICENSE-CC0 and NOTICE at the root; depends on the unified trinkets ^0.4 (radiantgear ^0.4 optional for the light).",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "trinketlantern.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/trinketlantern-1.0.1-horizon.2/trinketlantern.hmod",
+            "size": 16736,
+            "sha256": "4ab242bef2f37798d434be16112e4cff131a51d30c38d3091ae7d97f9d21b6c2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla_horizon",
+      "kind": "shader",
+      "name": "Vanilla Horizon",
+      "summary": "Vanilla Minecraft's light, plus real sunrises and sunsets, water and rain.",
+      "description": "Vanilla's own light is the base: the sun and the moon cast shadows on top of it, the blocks the low sun reaches turn warm, rays spill across the horizon, and the air near the ground takes the hour's colour. The water, the rain and the glowing blocks are the pack's own.",
+      "authors": [
+        "PureEvilValera"
+      ],
+      "owners": [
+        "PureEvilValera"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/PureEvilValera/vanilla-horizon-shader",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vanilla_horizon.png?v=42c4c498ce98",
+      "categories": [
+        "vanilla-like",
+        "atmosphere",
+        "shadows"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/3.png",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/6.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vanilla_horizon/7.jpg"
+      ],
+      "versions": [
+        {
+          "version": "2.11.1",
+          "published": "2026-11-19",
+          "changelog": "Sunlight and shadows read again: the direct light and the shade share were converted to linear light\none power too low, so the sun barely showed on the ground and a shadow was a few percent of shade.\nSkyline haze now follows the edge of the loaded terrain instead of the configured render distance, so\na server with a shorter view distance no longer draws the haze beyond the real edge; it mixes toward\nthe sky's colour too, so dusk and night no longer darken the last chunks.\nDefaults retuned to the hand-tuned profile: fog off by default, Shadow edges Sharp, Shadow depth 1.50,\nBlock light colour 0.65, Water transparency 0.70, Far water 0.40 at 124 blocks, Night mist 1.20 and\nMidnight mist 0.25, Wind 0.45.\n",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "vanilla_horizon-2.11.1.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vanilla_horizon-2.11.1/vanilla_horizon-2.11.1.hshader",
+            "size": 31346,
+            "sha256": "a502e6cf3584b732f7e49dec74300b5fcbe051596ee604d387abddce85c7b1e3"
+          }
+        },
+        {
+          "version": "2.11.0",
+          "published": "2026-11-19",
+          "changelog": "Moved to shader API 0.2: linear light, [frame] fog = \"pack\", vanilla_fog(), the face's shade and\nambient occlusion as fields of their own, and a [tonemap] stage with Tone curve and Exposure.\nFixed the doubled sun and moon at a silhouette (Skyline haze no longer samples the picture).\nFar water and Far water distance keep the end of the loaded chunks from cutting a lake off.\nCave fog clears the render-distance fog out of the caves.\nGround mist for the dawn, the dusk and the night, with its own height and distance.\n",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "vanilla_horizon-2.11.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vanilla_horizon-2.11.0/vanilla_horizon-2.11.0.hshader",
+            "size": 30963,
+            "sha256": "f734a1344f058ba54b4a790250d9d85c991c48f8d6a087a88d567180a13149ee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vastcompressed",
+      "kind": "mod",
+      "name": "Vast Compressed",
+      "summary": "The game's blocks packed nine at a time, from I (9 blocks) to IX (387,420,489), and back.",
+      "description": "A content mod: data only, nothing to build.\n\n- **828 compressed blocks:** 92 of the game's blocks (stones, deepslate, netherrack, end stone, obsidian, terracotta and the 16 concretes, dirt, sand, gravel, clay, mud, snow, every log and plank, moss, hay, wart blocks, pumpkin, melon, coal, iron, gold, copper, raw ores, redstone, lapis, diamond, emerald, netherite, glass, glowstone, magma, blue ice and more), each in nine tiers.\n- **Crafting:** nine make the next tier in the 3 × 3 grid; one gives nine of the tier below.\n- **Each tier is marked** by a frame drawn over the block: steel for I–III, brass for IV–VI, violet for VII–IX. The tooltip says how many blocks it holds.\n- Each tier is a quarter harder to mine and to blow up. Glowstone and magma still glow; sand and gravel don't fall.\n- English and Brazilian Portuguese. Tags `vastcompressed:compressed` and `vastcompressed:compressed/<block>`.\n\nThe overlays are hand-drawn pixel art made in the repository; a block shows the game's own texture by name, none is shipped. Inspired by AllTheCompressed by the All The Mods team; not affiliated with or endorsed by All The Mods.",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-compressed",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vastcompressed.png?v=bcd3cc83c117",
+      "categories": [
+        "decoration",
+        "storage",
+        "utility"
+      ],
+      "tags": [
+        "compressed",
+        "storage",
+        "building",
+        "blocks"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "published": "2026-11-18",
+          "changelog": "Fix: compressed blocks drop themselves again. In 0.1.0 every block's loot table used the old condition shape, which the game's 26.3 loot reads as a failed condition, so breaking a compressed block dropped nothing; the tables now use the 26.3 form.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastcompressed-0.1.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastcompressed-0.1.1/vastcompressed-0.1.1.hmod",
+            "size": 2035457,
+            "sha256": "827bacfddf297e32480eb5fce18904dc1724b4470debf5f667f0b6ad67c15cdf"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "published": "2026-11-12",
+          "changelog": "First release (0.1.0): 828 compressed blocks (92 of the game's blocks in nine tiers), compress and decompress recipes, hand-drawn tier overlays, English and Brazilian Portuguese.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastcompressed-0.1.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastcompressed-0.1.0/vastcompressed-0.1.0.hmod",
+            "size": 2037452,
+            "sha256": "6adfe7efd3aa8aaacae918ac014030b15cee51945df8fbd70b320382a3a4712d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vastdepths",
+      "kind": "mod",
+      "name": "Vast Depths",
+      "summary": "Stellarite, infernium and voidium: end-game metals from the deep overworld, the Nether and the End, with tools and alloys. Needs Vast Ores.",
+      "description": "A content mod: data only, nothing to build. **Needs Vast Ores** (its ore hammer crushes these metals too).\n\n| Metal | Where | Mined with |\n| --- | --- | --- |\n| Stellarite | deep overworld, y −64 to −32 | netherite |\n| Infernium | the Nether, y 8 to 40 | stellarite |\n| Voidium | the End, in end stone | infernium |\n\n- Each metal has raw ore, raw block, ingot, nugget, block, dust, plate, gear and rod.\n- A pickaxe, axe, shovel and sword of each (ingots and blaze rods), and a full armour set (ingots). All of it is unbreakable and stronger at each tier. Each has its own hand-drawn look, in the hand and worn.\n\n| Tier | Sword | Axe | Mining speed | Armour (full set) | Toughness (full set) |\n| --- | --- | --- | --- | --- | --- |\n| Netherite (for comparison) | 8 | 10 | 9 | 20 | 12 |\n| Stellarite | 12 | 14 | 12 | 24 | 16 |\n| Infernium | 18 | 20 | 14 | 28 | 24 |\n| Voidium | 30 | 32 | 16 | 34 | 32 |\n\n- Three alloys, each from one ingot of two metals and a netherite ingot.\n- With the Iron Furnaces port, the three metals make its top furnace tiers, named after them here: the Stellarite, Infernium and Voidium Furnaces and their upgrades.\n\nInspired by Allthemodium by the All The Mods team; a clean-room work with no code, data or art from it, not affiliated with or endorsed by All The Mods.",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-ores",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vastdepths.png?v=b4f1ee727db0",
+      "categories": [
+        "worldgen",
+        "equipment",
+        "technology"
+      ],
+      "tags": [
+        "ores",
+        "metals",
+        "tools",
+        "end-game",
+        "progression"
+      ],
+      "versions": [
+        {
+          "version": "0.4.2",
+          "published": "2026-11-11",
+          "changelog": "With the Iron Furnaces port, stellarite, infernium and voidium make its top furnace tiers, and Vast Depths now names them after its metals: the Stellarite, Infernium and Voidium Furnaces and their upgrades, in English and Brazilian Portuguese.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastdepths-0.4.2.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastdepths-0.4.2/vastdepths-0.4.2.hmod",
+            "size": 143710,
+            "sha256": "295bdcfe744f61acbabcdae483f4faa9dab7115b3f8f19f04bba00f740ce0d02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vastores",
+      "kind": "mod",
+      "name": "Vast Ores",
+      "summary": "Ten metals, three gems and nine alloys with dusts, plates, gears, rods and an ore hammer, generated in the overworld.",
+      "description": "A content mod: data only, nothing to build.\n\n- **Ten metals:** aluminum, lead, nickel, osmium, platinum, silver, tin, uranium, zinc and iridium. Each has a stone and a deepslate ore, raw ore, raw block, ingot, nugget, block, dust, plate, gear and rod.\n- **Three gems:** ruby, sapphire and peridot, with ore, gem, block and dust.\n- **Nine alloys:** bronze, brass, constantan, electrum, invar, steel, enderium, lumium and signalum. Mix their dusts in the crafting grid, then smelt the alloy dust.\n- Dust, plate, gear and rod for iron, gold and copper too.\n- **Ore hammer** (three iron ingots, two sticks): hammer + raw ore = two dusts, hammer + ingot = a plate. It isn't used up.\n- Ores generate in the overworld, with a second, richer layer below y 0 for players who dig deep. Only new chunks get them.\n- `c:` convention tags (`c:ingots/tin`, `c:dusts/bronze`...) so other mods' recipes can use them.\n\nEvery texture is hand-drawn pixel art made in the repository. Inspired by AllTheOres by the All The Mods team; a clean-room work with no code, data or art from it, not affiliated with or endorsed by All The Mods.",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-ores",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vastores.png?v=04f7e3cbe4bd",
+      "categories": [
+        "worldgen",
+        "technology",
+        "equipment"
+      ],
+      "tags": [
+        "ores",
+        "metals",
+        "alloys",
+        "gems",
+        "tech"
+      ],
+      "versions": [
+        {
+          "version": "0.4.1",
+          "published": "2026-11-11",
+          "changelog": "- Each .hmod carries the MIT LICENSE notice (review).\n- The description now says the ore hammer takes three iron ingots and two sticks, as its recipe is (review).\n- Since 0.2.0: hand-drawn textures for every item and block.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastores-0.4.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastores-0.4.1/vastores-0.4.1.hmod",
+            "size": 416653,
+            "sha256": "d50a6839ce8f52d0961ba5887431e194a6f7e9756c7958562e2e6d615af36af4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vastpacks",
+      "kind": "mod",
+      "name": "Vast Packs (content)",
+      "summary": "The backpacks of Vast Packs: their items, art, recipes and names. Needs the native mod.",
+      "description": "The content half of Vast Packs: the backpacks (Leather, Iron, Gold, Diamond, Netherite, and Stellarite, Infernium and Voidium whose recipes need Vast Depths) as items, their sprites drawn for this mod, the recipes (and the upgrades, which keep what a backpack holds) and the names in English and Brazilian Portuguese. **The native mod `vastpacks_native` opens them and keeps what they hold**; install both.",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-packs",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vastpacks.png?v=3f9d58129b00",
+      "categories": [
+        "storage",
+        "equipment"
+      ],
+      "tags": [
+        "backpacks",
+        "storage"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-12",
+          "changelog": "First release (0.1.0).",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastpacks-0.1.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastpacks-0.1.0/vastpacks-0.1.0.hmod",
+            "size": 14543,
+            "sha256": "13e5a6fe5eaf6ed9c1f971b8f4665bdbf561fe257c59149ea9fd818b6a9dd595"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaststar",
+      "kind": "mod",
+      "name": "Vast Star",
+      "summary": "The last craft of the Vast family: five cores, a Star Seed and the Vast Star. Needs Vast Depths, Vast Ores, Vast Compressed and Vast Adventures.",
+      "description": "A content mod: data only, nothing to build. The goal at the end of a long game.\n\n- **Core of the Deep** (Vast Depths' Stellarite, Infernium and Voidium blocks), **Core of Alloys** (a block of each of Vast Ores' nine alloys), **Core of Pressure** (Vast Compressed's VI and V tiers), **Core of Valor** (Vast Adventures' gems, seals and a Titan Pearl) and **Core of the Wild** (a totem, a dragon head, a sniffer egg, a heart of the sea, a trident, an enchanted golden apple and more).\n- **Star Seed:** four nether stars, four echo shards and a heavy core.\n- **Vast Star:** the five cores, the Star Seed and four end crystals. Nine make a **Block of Vast Star**, which shines and serves a beacon.\n- English and Brazilian Portuguese; every sprite drawn for this mod, the star shimmering.\n\n**Install Vast Depths, Vast Ores, Vast Compressed and Vast Adventures too.** Inspired by the All The Mods packs' ATM Star; nothing of it is used, not affiliated with or endorsed by All The Mods.",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-star",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vaststar.png?v=d4830fccf638",
+      "categories": [
+        "adventure",
+        "utility"
+      ],
+      "tags": [
+        "endgame",
+        "crafting",
+        "star",
+        "progression"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "published": "2026-11-19",
+          "changelog": "Fix: the Block of Vast Star drops itself again. 0.1.0's loot table used the old condition shape, which 26.3 reads as a failed condition, so breaking the block dropped nothing.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vaststar-0.1.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vaststar-0.1.1/vaststar-0.1.1.hmod",
+            "size": 22423,
+            "sha256": "65fad9ffe488b425dd5ee1ac02c86e5edafb784a57ca2b3fa5f396ae178b6c7c"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "published": "2026-11-12",
+          "changelog": "First release (0.1.0): five cores, the Star Seed, the Vast Star and its block, with hand-drawn sprites, English and Brazilian Portuguese.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vaststar-0.1.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vaststar-0.1.0/vaststar-0.1.0.hmod",
+            "size": 22423,
+            "sha256": "44f33e627369478a5601043f9c46c7dc828ddaf828294b8094b61589bb8b88a9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vastunify",
+      "kind": "mod",
+      "name": "Vast Unify",
+      "summary": "Other mods' metals, dusts, plates and gems made and taken as Vast Ores' own, so a pack has one tin, not five. Needs Vast Ores.",
+      "description": "A content mod: data only, nothing to build. **Install Vast Ores too.**\n\n- Every recipe that made another mod's tin dust, steel ingot or ruby now makes Vast Ores' one, and every recipe that asked for theirs takes the `c:` tag, so ours and theirs both fit.\n- 130 items: what the Horizon ports of Ender IO, Mekanism, Modern Industrialization, Voltz, Big Nukes and Silent's Gems have now, and the ids Create, Mekanism and Tech Reborn use in Java for what their ports will add. A line for a mod that isn't installed does nothing.\n- The game's own iron, gold and copper ingots, nuggets and blocks stay; only their dusts, plates, gears and rods are unified.\n\nUses Horizon's recipe filters, so it reaches every recipe written as data; ore drops and machines that compute their results in code are out of its reach. Made with [Vast Tweaks](https://github.com/voltzz900/vast-tweaks).",
+      "authors": [
+        "voltzz900"
+      ],
+      "owners": [
+        "voltzz900"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/voltzz900/vast-unify",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vastunify.png?v=3b20d7b1b0da",
+      "categories": [
+        "utility",
+        "technology"
+      ],
+      "tags": [
+        "unification",
+        "metals",
+        "recipes",
+        "tech"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-12",
+          "changelog": "First release (0.1.0): 130 items of other mods made and taken as Vast Ores' own.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "vastunify-0.1.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vastunify-0.1.0/vastunify-0.1.0.hmod",
+            "size": 24192,
+            "sha256": "ddd150ec10aacc2b07fc2230056f187999cccf30dcdd746accaf018afce6c411"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vivid_horizon",
+      "kind": "shader",
+      "name": "Vivid Horizon",
+      "summary": "Vivid colours, volumetric clouds, clear water with gentle waves, rain that soaks the ground and warm torch-lit nights.",
+      "description": "An original shader pack in the spirit of the classic vibrant shaders: a soft blue sky with volumetric clouds and the Milky Way, warm sunlight and cool blue shadows, ambient occlusion, god rays, coloured block light, turquoise water with soft reflections, gentle waves and caustics, raindrop rings and wet ground that reflects the world, depth of field and lens flare.\n\nEvery effect can be tuned or turned off in Shader Options (Colour, Light, Sky, Water and plants). About 4.5 ms of GPU at 1440p on an RTX 5070 Ti; on a slower GPU, lower Shadows, Volumetric clouds and Wet ground reflections first.",
+      "authors": [
+        "Evan-lhm"
+      ],
+      "owners": [
+        "Evan-lhm"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Evan-lhm/vivid-horizon",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vivid_horizon.png?v=61e9b1b57c67",
+      "categories": [
+        "semi-realistic",
+        "atmosphere",
+        "reflections"
+      ],
+      "tags": [
+        "vibrant",
+        "volumetric-clouds",
+        "water",
+        "rain",
+        "milky-way"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/5.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon/6.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.2.2",
+          "published": "2026-11-18",
+          "changelog": "Ported to shader API 0.2 (vanilla fog now comes from the pack). Fixes the black picture on 0.2. Much thinner distance haze (no more white film), bluer sky, a more vivid grade, softer water reflections (physical Fresnel) with the gentle animated waves kept, rain and wet ground that fade across biome borders.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "vivid_horizon-1.2.2.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vivid_horizon-1.2.2/vivid_horizon-1.2.2.hshader",
+            "size": 115832,
+            "sha256": "731461533405d0dc65800e43e9bd1b514e392217c5aa72c7c41972a27e9a319d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vivid_horizon_raytracing",
+      "kind": "shader",
+      "name": "Vivid Horizon Raytracing",
+      "summary": "Ray-traced light for Horizon: soft indirect light, sun shadows, light shafts, physical water, painted sky and cubic clouds, vibrant style. Beta.",
+      "description": "**Beta.** A ray-traced shader pack for Horizon's shader API 0.2, written from scratch in WGSL. It is the vibrant-colour style on top of a physically based ray-traced lighting base.\n\n- **Ray-traced indirect light**: two bounces of diffuse light from the sun, the sky and glowing blocks, denoised over time and space. Caves and shade pick up colour from what is around them.\n- **Soft sun shadows** and light shafts through trees, and underwater beams.\n- **Water**: colour follows depth (light loses red first, then green), the seabed shows through in the shallows, waves fade with distance, with sun glitter.\n- **Sky**: a painted gradient with Rayleigh and Mie scattering, stars, a Milky Way, and a moon with its phase.\n- **Clouds**: soft-edged cubic clouds, lit by the sun and shaded underneath.\n- **Image**: glare, bloom, edge anti-aliasing and a tone curve.\n\nEach departure from physics is named in the source comments. For the non-ray-traced vibrant pack, see Vivid Horizon.\n\n## Needs\n\n- Horizon with shader API 0.2 and **ray tracing turned on** (it is opt-in), on a GPU with hardware ray queries.\n- HDR frame format set to float.\n\n## Performance\n\nAbout 150 frames per second in a forest at 1440p on an RTX 5070 Ti (measured by the author, one machine only).\n\n## Known issues\n\n- Vanilla particles (torch smoke, rain splashes) do not get the pack's light and fog fully.\n- Lamps follow the game's light level and cast no shadow of their own yet.\n- Swamp and mangrove water has had little testing.\n- Some flicker remains in caves and on block edges.\n- Water caustics stop on sharp block edges.\n- The cubic clouds are made of rather small cubes.\n",
+      "authors": [
+        "Evan-lhm"
+      ],
+      "owners": [
+        "Evan-lhm"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/Evan-lhm/vivid-horizon-raytracing",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/vivid_horizon_raytracing.png?v=79fb24d6b94e",
+      "categories": [
+        "path-tracing",
+        "semi-realistic",
+        "atmosphere"
+      ],
+      "tags": [
+        "shaders",
+        "ray-tracing",
+        "global-illumination",
+        "water",
+        "sky",
+        "clouds",
+        "vibrant",
+        "beta"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon_raytracing/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon_raytracing/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon_raytracing/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/vivid_horizon_raytracing/4.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.9.1",
+          "published": "2026-11-21",
+          "changelog": "Fixes streaked, stretched bands when the resolution scale is below 100 percent. Water keeps its waves, sky and sun mirror and depth when ray tracing is off (a GPU without ray queries, or a game not restarted after picking the pack).",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "vivid_horizon_raytracing-0.9.1.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vivid_horizon_raytracing-0.9.1/vivid_horizon_raytracing-0.9.1.hshader",
+            "size": 61609,
+            "sha256": "18df11a11e8d7856358657f9ba772a64d9716322ae19ebc1c6c66ebde5a6fad1"
+          }
+        },
+        {
+          "version": "0.9.0",
+          "published": "2026-11-18",
+          "changelog": "First beta release.",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "vivid_horizon_raytracing-0.9.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/vivid_horizon_raytracing-0.9.0/vivid_horizon_raytracing-0.9.0.hshader",
+            "size": 61032,
+            "sha256": "112f9feb66d41930d5eae4917726060fcd1e48161427631f37f1403f13f83071"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voltz",
+      "kind": "mod",
+      "name": "Voltz (assets)",
+      "summary": "The blocks, items, textures, text and recipes of Voltz. Needs the Voltz native mod.",
+      "description": "**This is one of the two parts of [Voltz](https://playhorizon.dev/mods/voltz_core), and does little alone.** Install both: this one, the assets, and the native part.\n\nIt holds the blocks, items, creative tabs, textures, text and recipes of Voltz. It has no code. The code, and the description of what the mod does, are in Voltz.\n\nAll the art is original and drawn for this project. No Minecraft assets and no art from other mods are included. MIT licensed.",
+      "authors": [
+        "Arthur Black"
+      ],
+      "owners": [
+        "d3xc0"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/d3xc0/voltz-horizon",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/voltz.png?v=961cce9ee065",
+      "categories": [
+        "technology",
+        "library"
+      ],
+      "tags": [
+        "machines",
+        "energy",
+        "assets"
+      ],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "published": "2026-11-06",
+          "changelog": "First release in the registry. Pinned to Horizon Nightly 66f3981 and Horizon Mixins e8cd0aa.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "voltz-0.3.0.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/voltz-0.3.0/voltz-0.3.0.hmod",
+            "size": 720920,
+            "sha256": "241548ff66203b4587bdbe5f48d04e8ac24b61ffc8773ea6714b1bd494f96c0a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "world_atlas",
+      "kind": "mod",
+      "name": "World Atlas",
+      "summary": "Minimap, world map with cave and Nether layers, entity radar and waypoints with beams.",
+      "description": "A minimap and a full-screen world map of everything you have explored, with waypoints you can see from afar.\n\n- **Minimap:** square or round, north up or turning with you, in any corner. It shows terrain shading, waypoints, mob faces and structure markers. [ and ] zoom it; hold Z to enlarge it.\n- **World map (M):** drag, zoom about the cursor, and switch between the surface, cave layers and the Nether's roof. The bottom line shows the biome and the matching Nether/Overworld position.\n- **Waypoints (J):** name, exact X Y Z, colour and icon. Each can have a light beam you can see from far away with a fade distance, and can be temporary. You can search, track, share or link them through portals. Your last three deaths are kept as waypoints.\n- **Compass bar** (optional) at the top of the screen, with your waypoints at their bearings.\n- **Overlays from the seed:** chunk grid, slime chunks and structures.\n- **PNG export** of the explored map.\n\nClient-side, API only: no injections and no native code. It sees what your client is shown, nothing more.\nIts source and a picture tour are at [publicusr/atlas](https://github.com/publicusr/atlas).\n",
+      "authors": [
+        "publicusr"
+      ],
+      "owners": [
+        "publicusr"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/publicusr/atlas",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/world_atlas.png?v=50b4684d970c",
+      "categories": [
+        "utility"
+      ],
+      "tags": [
+        "minimap",
+        "map",
+        "waypoints",
+        "radar",
+        "hud"
+      ],
+      "key": "RWSfrB+LO6RDWGlNVn/SbXBUNTz97GFJ4RZbLLTyv/vo0HdDUBPQVchP",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "published": "2026-11-21",
+          "changelog": "First version in the registry, as World Atlas (it was Atlas, id atlas, up to 0.4.0 on GitHub). Built for Nightly 2026-11-20 (0a875da).",
+          "api": "0.2",
+          "side": "client",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "world_atlas-0.4.1.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/world_atlas-0.4.1/world_atlas-0.4.1.hmod",
+            "size": 3241611,
+            "sha256": "67418dede45bed64a8284e9a04011fff43f6bc6b1ba74a89716c8f385ddfe158",
+            "signature": "untrusted comment: signature from minisign secret key\nRUSfrB+LO6RDWPLwgnAdBI2QqAIvaLCJLg/DDMA0tP3a+++6zD04DSPBFmSqso58TM9cVBcrr50ZZXCxa/rm93xXX551GD7ZLw0=\ntrusted comment: timestamp:1795280124\tfile:world_atlas-0.4.1.hmod\thashed\nnmLZ6VefhzJbVocE2+iTgEPeJDdB/RoY3n80S6N6YXW2ppFIF0r7euSfLZuPHoJtIFqFFYxRPbIL9mUTr02hBQ=="
+          }
+        }
+      ]
+    },
+    {
+      "id": "xtonesreworked",
+      "kind": "mod",
+      "name": "Xtones Reworked",
+      "summary": "34 tone families of 16 decorative blocks, the xtone tile and the flat lamp",
+      "description": "A Horizon port of [XTones Reworked](https://github.com/TobsenD/XTones-Reworked) (MIT), carried as a content-only package.\n\n34 tone families of 16 decorative blocks, the xtone tile and the flat lamp\n\n**Implemented so far:** the slice in the package, as described above.\n\n**Not yet ported:** see the repository's notes for the recorded gaps.\n\nPorted to Horizon 0.2 from the upstream mod; pinned to game 26.3, Horizon SDK `0b14f8a` and horizon-mixins `e59da90`. The full corresponding source ships in this repository beside the artifact.\n",
+      "authors": [
+        "TobsenD",
+        "AdLf0208"
+      ],
+      "owners": [
+        "AdLf0208"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/AdLf0208/xtonesreworked",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/xtonesreworked.png?v=3ca0768bfa9e",
+      "categories": [
+        "technology"
+      ],
+      "tags": [
+        "port"
+      ],
+      "versions": [
+        {
+          "version": "1.1.1-1.21.1",
+          "published": "2026-11-18",
+          "changelog": "First publication in the SDK format.",
+          "api": "0.2",
+          "side": "both",
+          "capabilities": [
+            "registries"
+          ],
+          "game": "26.3",
+          "file": {
+            "name": "xtonesreworked.hmod",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/xtonesreworked-1.1.1-1.21.1/xtonesreworked.hmod",
+            "size": 1465028,
+            "sha256": "5952a00793cfc9b1eb999569a3e69be7a5a1cd4e1fb6e4453e3c06ed1198ea00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zenith",
+      "kind": "shader",
+      "name": "Zenith",
+      "summary": "Clean-room PBR shader pack for Horizon 0.2 with PCSS shadows, volumetric light, custom skies, water refraction, GTAO, and AgX tone mapping.",
+      "description": "**Zenith** is a clean-room, MIT-licensed PBR shader pack built natively for **Horizon** (Shader API `0.2`, `schema = 1`).\n\n### Features\n- **Physically-Based Materials:** LabPBR 1.3 support with per-sprite detection and procedural PBR fallback, parallax occlusion mapping (POM) paired with native vertex displacement, copper oxidation finishes, amethyst scatter, foliage subsurface scattering, and rain wetness/puddles.\n- **Lighting & Shadows:** Variable-penumbra PCSS shadows, translucent colored shadows through stained glass, cloud shadows, multi-bounce GTAO, directional interior lamp shading, and colored voxel & dynamic particle lighting.\n- **Water & Underwater Optics:** Multi-swell animated water waves with distance shimmer fade, planar & sky-LUT reflections, depth-aware screen-space refraction, dispersive RGB caustics, cellular rain ripples, Snell-refracted underwater light shafts, and calibrated underwater visibility.\n- **Atmosphere & Weather:** 64x33 Hillaire sky-view LUT with biome climate adaptation, volumetric cumulus and high cirrus clouds, night stars, Milky Way, and northern aurora, 3D domain-warped dawn mist, snowstorms, and powder-snow immersion.\n- **The End & The Nether:** Custom cosmic nebula, dual-scale starfield, and End Warp Rift portal in The End; volcanic ash haze and lava underglow in The Nether.\n- **Post-Processing:** Screen-space reflections (SSR), multi-level bloom pyramid, AgX-inspired HDR tone mapping, log-luminance histogram auto-exposure, FXAA and morphological anti-aliasing, and optional cinematic optics (depth of field, motion blur, lens flare, color moods).\n\n### Performance & Presets\nIncludes **Performance**, **Balanced** (default), and **Quality** presets plus 61 configurable options organized by category in Horizon's shader settings.\n\n### Requirements & Source\n- Built for **Horizon Shader API 0.2** (`schema = 1`, Horizon `nightly-2026-11-21` / `8f83e5c` or compatible builds).\n- Full source code, optional **Zenith RT** hardware ray-tracing overlay (`variants/zenith-rt`), and algorithm citations (`PROVENANCE.md`) are available in the GitHub repository.",
+      "authors": [
+        "Zenith Contributors"
+      ],
+      "owners": [
+        "scomicon"
+      ],
+      "license": "MIT",
+      "source": "https://github.com/scomicon/Zenith",
+      "icon": "https://10yukine.github.io/meridian-mods/icons/zenith.png?v=03bff57ad029",
+      "categories": [
+        "realistic",
+        "pbr",
+        "atmosphere"
+      ],
+      "tags": [
+        "pbr",
+        "shadows",
+        "reflections",
+        "volumetric",
+        "atmosphere",
+        "water",
+        "agx",
+        "gtao"
+      ],
+      "screenshots": [
+        "https://10yukine.github.io/meridian-mods/screenshots/zenith/1.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/zenith/2.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/zenith/3.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/zenith/4.jpg",
+        "https://10yukine.github.io/meridian-mods/screenshots/zenith/5.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-22",
+          "changelog": "Initial release of Zenith 0.1.0 for Horizon Shader API 0.2:\n- Physically-based material shading (LabPBR 1.3 + procedural PBR relief, POM, native vertex displacement, rain wetness and puddles)\n- Variable-penumbra PCSS shadows, translucent colored glass shadows, cloud shadows, and multi-bounce GTAO\n- 4-swell animated water with planar/sky reflections, depth-aware refraction, dispersive caustics, rain ripples, and calibrated underwater visibility\n- Hillaire sky-view LUT atmosphere, volumetric cumulus & cirrus clouds, Milky Way & aurora, volumetric sunlight shafts, dawn river mist, and snowstorms\n- Custom cosmic End sky with End Warp Rift portal and volcanic Nether atmosphere\n- AgX-inspired HDR tone mapping, histogram auto-exposure, bloom pyramid, FXAA / morphological AA, and optional cinematic optics",
+          "api": "0.2",
+          "game": "26.3",
+          "file": {
+            "name": "zenith-0.1.0.hshader",
+            "url": "https://github.com/10yukine/meridian-mods/releases/download/zenith-0.1.0/zenith-0.1.0.hshader",
+            "size": 118695,
+            "sha256": "e64925aeea3d140b11d0a1d5d5f6c1fa0b9d7e3f6e7a596c5f001fc6de8b79a4"
+          }
+        }
+      ]
+    }
+  ],
+  "revoked": []
+}
