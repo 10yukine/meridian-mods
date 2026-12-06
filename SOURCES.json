@@ -423,42 +423,6 @@
   "project_source": "https://github.com/10yukine/meridian-mods/tree/main/sources/fps_overlay"
  },
  {
-  "id": "galaxy_sky",
-  "version": "1.0.0",
-  "file": "galaxy_sky-1.0.0.hshader",
-  "tag": "galaxy_sky-1.0.0",
-  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/galaxy_sky-1.0.0/galaxy_sky-1.0.0.hshader",
-  "source_used": "https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.0.0/galaxy_sky-1.0.0.hshader",
-  "source_kind": "release",
-  "source_repo": "HippedPainter68/hippeds-galaxie-shader",
-  "source_tag": "v1.0.0",
-  "size": 2872830,
-  "sha256": "0ae1c1a858e63710af198bdbb981f749e3e0401c3ca1b9456ae71bc58f21db28",
-  "license": "CC-BY-NC-SA-4.0",
-  "authors": [
-   "HippedPainter68"
-  ],
-  "project_source": "https://github.com/HippedPainter68/hippeds-galaxie-shader"
- },
- {
-  "id": "galaxy_sky",
-  "version": "1.1.0",
-  "file": "galaxy_sky-1.1.0.hshader",
-  "tag": "galaxy_sky-1.1.0",
-  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/galaxy_sky-1.1.0/galaxy_sky-1.1.0.hshader",
-  "source_used": "https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.1.0/galaxy_sky-1.1.0.hshader",
-  "source_kind": "release",
-  "source_repo": "HippedPainter68/hippeds-galaxie-shader",
-  "source_tag": "v1.1.0",
-  "size": 2873712,
-  "sha256": "2ef6c01f0bc508aba4aec90b81b43efe25c94451ed644dbb18407ac9dc97f084",
-  "license": "CC-BY-NC-SA-4.0",
-  "authors": [
-   "HippedPainter68"
-  ],
-  "project_source": "https://github.com/HippedPainter68/hippeds-galaxie-shader"
- },
- {
   "id": "gleaming_ores",
   "version": "1.0.0",
   "file": "gleaming_ores-1.0.0.zip",
@@ -512,24 +476,6 @@
    "CGRLabs"
   ],
   "project_source": "https://github.com/CGRLabs/guard-villagers/tree/v0.8.0-hmod/hmod"
- },
- {
-  "id": "jade_horizon",
-  "version": "0.1.1",
-  "file": "jade_horizon-0.1.1.hmod",
-  "tag": "jade_horizon-0.1.1",
-  "original_url": "https://github.com/horizon-rust/horizon-mods/releases/download/jade_horizon-0.1.1/jade_horizon-0.1.1.hmod",
-  "source_used": "https://github.com/Pierddev/jade-horizon/releases/download/v0.1.1/jade_horizon-0.1.1.hmod",
-  "source_kind": "release",
-  "source_repo": "Pierddev/jade-horizon",
-  "source_tag": "v0.1.1",
-  "size": 2940602,
-  "sha256": "5a5add34467793053d0e59d12e3d3da7efa422f46d99512983213192609a4aa5",
-  "license": "CC-BY-NC-SA-4.0",
-  "authors": [
-   "Pierddev"
-  ],
-  "project_source": "https://github.com/Pierddev/jade-horizon"
  },
  {
   "id": "karak_house",

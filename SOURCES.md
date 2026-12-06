@@ -5,7 +5,7 @@ Every file in this catalogue is a byte-for-byte mirror, checked against the size
 - **Original URL**: where Horizon's mod registry served the file (that registry is offline).
 - **Source used**: where Meridian downloaded the bytes from: the author's own GitHub release asset, or a commit-pinned file in the author's repository.
 
-## Mirrored files (67)
+## Mirrored files (64)
 
 | Entry | Version | File | Licence | Source used | Size | SHA-256 |
 |---|---|---|---|---|---|---|
@@ -30,12 +30,9 @@ Every file in this catalogue is a byte-for-byte mirror, checked against the size
 | fluxxy_pvp | 1.0.0 | fluxxy_pvp-1.0.0.hmod | MIT | [fluxxy33/fluxxy-pvp-pack](https://github.com/fluxxy33/fluxxy-pvp-pack/releases/download/1.0.0/fluxxy_pvp-1.0.0.hmod) | 2901013 | `437aa0fccaf9d39f56d7c3bfaa0b5dd98af56735e9de5a9cbe0848507b77d61c` |
 | fluxxy_pvp | 1.0.1 | fluxxy_pvp-1.0.1.hmod | MIT | [fluxxy33/fluxxy-pvp-pack](https://github.com/fluxxy33/fluxxy-pvp-pack/releases/download/1.0.1/fluxxy_pvp-1.0.1.hmod) | 2901491 | `0c765746ebdfc8737495861af2ea93c4e15cc0c7b3df4049f2fa7047b47bab1b` |
 | founders_journal | 1.1.2-beta.1 | founders_journal-1.1.2-beta.1.zip | MIT | [Fnux8890/chapterloom](https://github.com/Fnux8890/chapterloom/releases/download/v1.1.2-beta.1/founders_journal-1.1.2-beta.1.zip) | 7224 | `e869b78fc0bfd0dec0b17bad5c228b9034a48c19b0abf15de68b2580702205b5` |
-| galaxy_sky | 1.0.0 | galaxy_sky-1.0.0.hshader | CC-BY-NC-SA-4.0 | [HippedPainter68/hippeds-galaxie-shader](https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.0.0/galaxy_sky-1.0.0.hshader) | 2872830 | `0ae1c1a858e63710af198bdbb981f749e3e0401c3ca1b9456ae71bc58f21db28` |
-| galaxy_sky | 1.1.0 | galaxy_sky-1.1.0.hshader | CC-BY-NC-SA-4.0 | [HippedPainter68/hippeds-galaxie-shader](https://github.com/HippedPainter68/hippeds-galaxie-shader/releases/download/v1.1.0/galaxy_sky-1.1.0.hshader) | 2873712 | `2ef6c01f0bc508aba4aec90b81b43efe25c94451ed644dbb18407ac9dc97f084` |
 | gleaming_ores | 1.0.0 | gleaming_ores-1.0.0.zip | MIT | [selfmonoraque5/gleaming-ores](https://github.com/selfmonoraque5/gleaming-ores/releases/download/v1.0.0/gleaming_ores-1.0.0.zip) | 60224 | `22674c39067cbe136c947640765c5514c75433b00abf39bd466f056926abe517` |
 | gravestone | 1.0.0 | gravestone-1.0.0.hmod | MIT | [author repository](https://raw.githubusercontent.com/wareal-nah/gravestone-horizon/cfc44f447ba4fb137193e676faf40c1fd18acbee/gravestone.hmod) | 8018 | `2695c4885fedfe252271229cc33e771720c44b3c9b5f9230cb10b0b20e9da78f` |
 | guard_villagers | 0.8.0 | guard_villagers-0.8.0.hmod | MIT | [CGRLabs/guard-villagers](https://github.com/CGR-Labs/guard-villagers/releases/download/v0.8.0-hmod/guard_villagers-0.8.0.hmod) | 2671202 | `733c371035aa40b148abdaace7c5979b9e3f2314c4aab67e4b3e3545cc1922f7` |
-| jade_horizon | 0.1.1 | jade_horizon-0.1.1.hmod | CC-BY-NC-SA-4.0 | [Pierddev/jade-horizon](https://github.com/Pierddev/jade-horizon/releases/download/v0.1.1/jade_horizon-0.1.1.hmod) | 2940602 | `5a5add34467793053d0e59d12e3d3da7efa422f46d99512983213192609a4aa5` |
 | karak_house | 0.2.0 | karak_house-0.2.0.hmod | MIT | [Kian-hdr/karak-tea-minecraft](https://github.com/Kian-hdr/karak-tea-minecraft/releases/download/v0.2.0/Karak_Tea_0.2.0.hmod) | 104846 | `ea0db324ecfab441994811829cd3cd544b522576438a2f597a9f956b71f57b64` |
 | kotost_gems | 0.2.0 | kotost_gems-0.2.0.hmod | GPL-3.0-or-later | [Leks2000/kotost-skilltree](https://github.com/Leks2000/kotost-skilltree/releases/download/v0.2.0/kotost_gems-0.2.0.hmod) | 60790 | `e3aad2eebf6d82ffdd367e28db1f76f56d3c5339bf019175a12893d1fd11412c` |
 | kotost_mage_items | 0.6.2 | kotost_mage_items-0.6.2.hmod | MIT | [author repository](https://raw.githubusercontent.com/Leks2000/kotost-mage/2a4e5327acec0fba74df5d85b29cb70f6c1cddab/catalog/kotost_mage_items-0.6.2.hmod) | 8749 | `30ac207a97283ec84af6cc49dc4e5494c183aad2e568e1568560a535e8f121ce` |
@@ -99,6 +96,8 @@ Horizon's four official WebAssembly mods. Their files died with Horizon's regist
 | deepbore_quarry | every version file is gone (authors replaced or removed the release assets) |
 | flesh_to_leather | every version file is gone (authors replaced or removed the release assets) |
 | fluxxy_shader | LicenseRef-Chocapic13-Shaders: redistribution requires the original's title scheme and that download links go through Chocapic13's official thread; not met by a mirror |
+| galaxy_sky | CC-BY-NC-SA-4.0: Meridian's catalogue lists only licences that allow any use (delisted; copies players already installed are not revoked) |
+| jade_horizon | CC-BY-NC-SA-4.0: Meridian's catalogue lists only licences that allow any use (delisted; copies players already installed are not revoked) |
 | mcwdoors | every version file is gone (authors replaced or removed the release assets) |
 | mcwpaths | every version file is gone (authors replaced or removed the release assets) |
 | mvs | every version file is gone (authors replaced or removed the release assets) |
