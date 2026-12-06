@@ -466,21 +466,21 @@ Allowed licence, not yet in the catalogue. None is listed yet: listing needs a r
 | id | runtime | licence | rank | api | icon in archive | source URL | ready? | needs |
 |---|---|---|---|---|---|---|---|---|
 | speedometer | wasm | MIT | S | 0.2 | yes | https://github.com/abuzar310/horizon-mod-ports/tree/main/mods/speedometer | ready | nothing but publishing |
-| alvorada | shader | MIT | B | 0.2 | yes | https://github.com/Fooyer/alvorada | ready | nothing but publishing |
-| nocturne | shader | MIT | B | 0.2 | yes | https://github.com/mikolajlabuda17-lang/nocturne | ready | nothing but publishing |
+| alvorada | shader | MIT | B | 0.2 | yes | https://github.com/Fooyer/alvorada (unconfirmed: found by search, not stated in the mod) | ready | nothing but publishing |
+| nocturne | shader | MIT | B | 0.2 | yes | https://github.com/mikolajlabuda17-lang/nocturne (unconfirmed: found by search, not stated in the mod) | ready | nothing but publishing |
 | scriptura_1 | datapack | MIT | B | n/a | yes | https://github.com/JRMcodegit/Scriptura-B-blia-Cat-lica-para-Minecraft | ready | nothing but publishing |
-| solis_pbr | shader | MIT | Skip | 0.2 | yes | https://github.com/mikolajlabuda17-lang/solis-pbr | ready | nothing but publishing |
+| solis_pbr | shader | MIT | Skip | 0.2 | yes | https://github.com/mikolajlabuda17-lang/solis-pbr (unconfirmed: found by search, not stated in the mod) | ready | nothing but publishing |
 | clumps | wasm | MIT | S | 0.2 | no | https://github.com/jaredlll08/Clumps | not ready | icon; Horizon wasm port source not located (archive has no src/); upstream link is the Java original |
 | day_counter | content | MIT | S | 0.2 | no | https://github.com/CGRLabs/day-counter | not ready | icon; LICENSES/MIT.txt (archive has no licence file) |
 | flesh_to_leather | content | MIT | S | 0.2 | no | https://github.com/CGRLabs/flesh-to-leather | not ready | icon; LICENSES/MIT.txt |
-| clickthrough | wasm | MIT | A | 0.2 | no | https://github.com/RaggedyBlueBox/horizon-clickthrough | not ready | icon |
+| clickthrough | wasm | MIT | A | 0.2 | no | https://github.com/RaggedyBlueBox/horizon-clickthrough (unconfirmed: found by search, not stated in the mod) | not ready | icon |
 | mvs | content | LGPL-3.0-only | A | 0.2 | no | https://github.com/AdLf0208/mvs | not ready | icon; maintainer approval: manifest says "for local use only" |
 | mcwdoors | content | MIT | B | 0.2 | no | https://github.com/AdLf0208/mcwdoors | not ready | icon; maintainer approval: manifest says "local-only until the maintainer approves publishing" |
 | mcwpaths | content | MIT | B | 0.2 | no | https://github.com/AdLf0208/mcwpaths | not ready | icon; LICENSES/MIT.txt; maintainer approval: manifest says "for local use only" |
 | deepbore_quarry | content | MIT | C | 0.2 | no | https://github.com/Bioneisme/deepbore-quarry | not ready | icon; LICENSES/MIT.txt; native deepbore_quarry_native (assets only: list only together with it) |
-| finteredit | wasm | MIT | C | 0.2 | no | https://github.com/sinvides/finteredit | not ready | icon; file dialog engine blocker (rank C) |
+| finteredit | wasm | MIT | C | 0.2 | no | https://github.com/sinvides/finteredit (unconfirmed: found by search, not stated in the mod) | not ready | icon; file dialog engine blocker (rank C) |
 | item_scroller | wasm | LGPL-3.0-only | C | 0.2 | yes | https://github.com/caskh/item-scroller | not ready | LGPL-3.0: ship a source link; rank C (wheel and drag, no touch path) |
-| mifa | content | MIT | C | 0.2 | no | https://github.com/AdLf0208/mifa | not ready | icon; native industrialforegoing (Tier 3): assets only |
+| mifa | content | MIT | C | 0.2 | no | https://github.com/AdLf0208/mifa (unconfirmed: found by search, not stated in the mod) | not ready | icon; native industrialforegoing (Tier 3): assets only |
 | wayfarer_stones | content | MIT | C | 0.2 | no | https://github.com/Bioneisme/wayfarer-stones | not ready | icon; LICENSES/MIT.txt; native wayfarer_stones_native (assets only: list only together with it) |
 
 5 of 17 are ready apart from publishing; 12 need something first. Source URLs for `alvorada`, `nocturne`, `solis_pbr`, `clickthrough`, `finteredit` and `mifa` were found by searching GitHub for the manifest author and are not named in the archives: confirm each is the author's own repository before listing. `solis_pbr` is ready to list but ranked Skip (too heavy for the target phones); `item_scroller` is LGPL-3.0 and ranked C.

@@ -121,7 +121,8 @@
    "has_icon": true,
    "needs": [],
    "note": "source found by author name (MIT on GitHub)"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "appleskin_hzn",
@@ -638,7 +639,8 @@
     "icon"
    ],
    "note": "upstream Java idea: gbl/ClickThrough"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "client_seed_loader",
@@ -1760,7 +1762,8 @@
     "file dialog engine blocker (rank C)"
    ],
    "note": "GitHub reports no detected licence; archive LICENSE is MIT (c) 2026 sinvides"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "first_person_body",
@@ -3146,7 +3149,8 @@
     "native industrialforegoing (Tier 3): assets only"
    ],
    "note": "GitHub reports no detected licence; archive LICENSE is MIT (c) 2024 Christofmeg (upstream author)"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "mininggadgets",
@@ -3538,7 +3542,8 @@
    "has_icon": true,
    "needs": [],
    "note": "source found by author name (MIT on GitHub)"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "obsidianequipmentrework",
@@ -4536,7 +4541,8 @@
    "has_icon": true,
    "needs": [],
    "note": "source found by author name (MIT on GitHub); rank Skip on target phones"
-  }
+  },
+  "source_confirmed": false
  },
  {
   "id": "sootychimneys",
